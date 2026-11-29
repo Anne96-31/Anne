@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:49:56+08:00",
+ "updated": "2026-11-30T05:51:52+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -644,6 +644,7 @@
   "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log": "2026-11-29",
   "https://simonwillison.net/2026/Nov/27/datasette-mcp": "2026-11-29",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": "2026-11-29",
-  "https://simonwillison.net/2026/Nov/27/datasette-charts": "2026-11-29"
+  "https://simonwillison.net/2026/Nov/27/datasette-charts": "2026-11-29",
+  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": "2026-11-30"
  }
 }
