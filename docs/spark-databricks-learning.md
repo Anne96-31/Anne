@@ -1,12 +1,12 @@
 # ⚡ Spark & Databricks 學習指南
 
-> 給 Data Engineer 往 AI Engineer 發展的學習路線。目標：**8 週**內能獨立用 Databricks 建一條 Medallion 資料管線，並考取 Databricks Data Engineer Associate 認證。
+> 給 Data Engineer 往 AI Engineer 發展的學習路線。目標：大約 **12 週**內能獨立用 Databricks 建一條 Medallion 資料管線，並考取 Databricks Data Engineer Associate 認證。
 
 ---
 
 ## 目錄
 
-1. [學習路線（8 週）](#1-學習路線8-週)
+1. [學習路線](#1-學習路線)
 2. [學習資源](#2-學習資源)
 3. [第 1 課：Spark 的心智模型](#第-1-課spark-的心智模型)
 4. [第 2 課：DataFrame 實戰](#第-2-課dataframe-實戰)
@@ -17,7 +17,7 @@
 
 ---
 
-## 1. 學習路線（8 週）
+## 1. 學習路線
 
 | 週 | 主題 | 產出 |
 |---|---|---|
@@ -30,7 +30,7 @@
 | 7 | 排程與治理：Lakeflow Jobs、Unity Catalog 權限、Databricks SQL Dashboard | 管線每天自動跑 |
 | 8 | AI on Databricks：MLflow、Vector Search、Model Serving、Agent 開發 + 認證衝刺 | 期末專案 + 報名考試 |
 
-**每天建議：** 30 分鐘讀概念 + 30 分鐘寫程式。週末做一次小專案整合。
+**節奏：** 每週一、三晚上各 45 分鐘（跟行事曆一致），週五和週末休息。表格裡的「週」是主題順序，一個主題花 1～2 週上完都可以，大約 12 週完成。寧可慢慢來，也不要因為落後就放棄。
 
 ---
 
