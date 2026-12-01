@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:51:52+08:00",
+ "updated": "2026-12-01T12:50:10+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -645,6 +645,20 @@
   "https://simonwillison.net/2026/Nov/27/datasette-mcp": "2026-11-29",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": "2026-11-29",
   "https://simonwillison.net/2026/Nov/27/datasette-charts": "2026-11-29",
-  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": "2026-11-30"
+  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": "2026-11-30",
+  "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc": "2026-12-01",
+  "https://techorange.com/2026/12/01/ericsson-ai-networks-smart-glasses-robots": "2026-12-01",
+  "https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention": "2026-12-01",
+  "https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-november-2026": "2026-12-01",
+  "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent": "2026-12-01",
+  "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": "2026-12-01",
+  "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": "2026-12-01",
+  "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": "2026-12-01",
+  "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed": "2026-12-01",
+  "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security": "2026-12-01",
+  "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact": "2026-12-01",
+  "https://openai.com/business/customer-stories/netomi-2026": "2026-12-01",
+  "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model": "2026-12-01",
+  "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic": "2026-12-01"
  }
 }
