@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:50:10+08:00",
+ "updated": "2026-12-02T20:34:09+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -659,6 +659,20 @@
   "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact": "2026-12-01",
   "https://openai.com/business/customer-stories/netomi-2026": "2026-12-01",
   "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model": "2026-12-01",
-  "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic": "2026-12-01"
+  "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic": "2026-12-01",
+  "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model": "2026-12-02",
+  "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline": "2026-12-02",
+  "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries": "2026-12-02",
+  "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027": "2026-12-02",
+  "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026": "2026-12-02",
+  "https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop": "2026-12-02",
+  "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": "2026-12-02",
+  "https://huggingface.co/blog/allenai/dr-tulu2": "2026-12-02",
+  "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills": "2026-12-02",
+  "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert": "2026-12-02",
+  "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": "2026-12-02",
+  "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": "2026-12-02",
+  "https://www.analyticsvidhya.com/blog/2026/12/open-weight-llm-architectures": "2026-12-02",
+  "https://www.analyticsvidhya.com/blog/2026/12/understanding-ai-governance-frameworks-principles": "2026-12-02"
  }
 }

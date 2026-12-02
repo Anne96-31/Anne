@@ -1,155 +1,155 @@
-# AI & Data 每日摘要 2026-12-01（二）
+# AI & Data 每日摘要 2026-12-02（三）
 
-> 今天這批文章的共同主軸是「Agent 從 demo 走向可規模化的生產系統」：GitHub Copilot code review 用多個獨立 AI reviewer 降噪、Netomi 把 agent 推進企業客服、Agent Harnesses 與 Python agent 腳本則補上 tool use／memory／安全機制的工程底層。第二條線是「落地的非模型因素」：Qualcomm Dragonwing 的 Edge AI PoC-to-Production 落差、愛立信談確定性低延遲網路、AWS 談 EU AI Act 的 FLOPs 合規追蹤，都提醒 AI Engineer 的價值在成本、延遲、可維運與合規，而不只是模型分數。第三條線回到資料工程老本行：Databricks 的 observability 與 security lakehouse、UPS 用 260 億筆配送數據餵 LLM 做風險預測，正是 DE 轉職最有優勢的切入點——把既有 pipeline 變成 AI 的 context 與監控來源。最後兩篇 TDS 實證文提醒：baseline 與可解釋性永遠要先做，別被新模型敘事牽著走。
+> 今天的主軸很清楚：Agent 正式從實驗走向 production。AWS 推出 1.1 兆參數的開放權重 Ergo，主打程式與 agent 任務，呼應地緣政治下「模型來源」也成為架構選型因素；KDnuggets 同時盤點 agentic 框架（LangGraph、MCP）與 Rust 生態，顯示 agent 工程化正在分層成熟。另一條線是「資料與治理決定 agent 上限」：Databricks Marketplace skills 與 Lakehouse//RT 把 agent 能力直接綁在資料平台上，而 AI 治理與 A/B testing 則補上評估與風險管理的另一半。對 DE 轉 AI Engineer 來說，今天最有價值的是 Enterprise RAG 24 天 pipeline 清單——它把你熟悉的 pipeline 思維直接對應到 RAG 的 parsing／retrieval／validated generation／controlled agent 四段。
 
 ## 🔥 今日必讀（4）
 
 *直接補上你轉職缺的能力*
 
-### [UPS、FedEx 如何用 AI 提前預防配送風險](https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-11-30 · 相關度 13.22 · 必讀*
+### [企業級 RAG 24 天 Pipeline 養成曆](https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/)
+*Towards Data Science · 2026-12-01 · 相關度 13.4 · 必讀*
 
-- **內容**：UPS CommerceShield 以 LLM 分析 1.5 億個地址與 260 億筆配送數據，在出貨前算出配送成功率，再結合裝置、VPN、email 等多訊號評分自動攔截高風險訂單。
-- **對你的意義**：這是「大規模資料 + LLM + 即時決策」的教科書案例，架構幾乎全在 DE 的舒適圈，是你最容易遷移經驗、也最好拿來說故事的轉職切入點。
-- **今天可以做**：用 30 分鐘畫出這套系統的資料流圖（批次特徵表、即時訊號、模型推論、商家規則引擎），並標出你現有技能可直接負責的區塊。
-- **原文標題**：包裹顯示送達卻不見？糟糕配送讓 6 成消費者不回購，UPS、FedEx 如何用 AI 提前預防
-- `#LLM 應用` `#風險評分` `#資料管線`
+- **內容**：以 24 天行事曆形式帶過企業 RAG 全流程：文件 parsing、retrieval（從 keyword search 談起）、可驗證的生成、以及受控的 agent。
+- **對你的意義**：這是把你的 ETL pipeline 心智模型直接平移到 RAG 的最佳橋樑，而且特別從 keyword search 切入，提醒不要一上來就迷信 embedding。
+- **今天可以做**：照文章四階段畫出自己的 RAG 架構圖，並針對 retrieval 那段先實作一個 BM25 + vector 的 hybrid 最小範例。
+- **原文標題**：Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline
+- `#RAG` `#retrieval` `#pipeline` `#hybrid search`
 
-### [打造第一個 AI Agent 的 5 個 Python 腳本](https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent)
-*KDnuggets · 2026-11-30 · 相關度 11.73 · 必讀*
+### [2027 定義 Agentic AI 開發的框架](https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027)
+*KDnuggets · 2026-12-01 · 相關度 11.28 · 必讀*
 
-- **內容**：用五段實作程式涵蓋 agent 的核心要素：tool use、planning、memory、error recovery 與 safety。
-- **對你的意義**：這五塊正是 DE 最缺的 agent 工程直覺，尤其 error recovery 與 safety 對應你熟悉的 retry／資料品質控管，可直接類比學習。
-- **今天可以做**：今天先動手跑 tool use 與 memory 兩段程式，並把 error recovery 改成你熟悉的 Airflow retry 思維寫成對照筆記。
-- **原文標題**：5 Useful Python Scripts for Building Your First AI Agent
-- `#Agent` `#Python` `#實作`
+- **內容**：盤點從 LangGraph 到 MCP 的工具與協定，說明什麼區分了 production 級 agent 系統與昂貴的實驗品。
+- **對你的意義**：轉職面試最常被問「你怎麼讓 agent 可靠上線」，這篇直接給你框架層的詞彙與選型邏輯。
+- **今天可以做**：建立一份 agent 技術棧對照筆記，標出 orchestration、tool protocol、memory、observability 各自你會用什麼。
+- **原文標題**：Frameworks That Will Define Agentic AI Development in 2027
+- `#Agent` `#LangGraph` `#MCP` `#框架選型`
 
-### [Agent Harness 視覺化指南](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
-*Maarten Grootendorst (Visual Guides) · 2026-11-30 · 相關度 11.3 · 必讀*
+### [A/B 測試三種方法實戰解析](https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/)
+*Towards Data Science · 2026-12-01 · 相關度 8.82 · 必讀*
 
-- **內容**：以視覺化方式拆解 Pi、OpenCode、Hermes、OpenClaw 等 agent harness 的設計差異（摘要資訊有限，細節需看原文）。
-- **對你的意義**：harness 是把 LLM 包成可用 agent 的那層骨架，理解它才知道自己該自建還是用框架，是 DE 轉 AI Engineer 的架構思維關鍵一躍。
-- **今天可以做**：讀完後畫一張自己的 agent harness 架構圖，標出 loop、tool registry、context 管理與中止條件。
-- **原文標題**：A Visual Guide to Agent Harnesses
-- `#Agent 架構` `#框架比較`
+- **內容**：用 Cookie Cats 合成資料的 Python 案例，從 SRM 檢查、離群值處理到 bootstrap 信賴區間與 power analysis。
+- **對你的意義**：LLM 應用上線後的改版效果要靠線上實驗驗證，這塊統計能力是 DE 轉 AI Engineer 常見的盲點。
+- **今天可以做**：把 SRM check 與 power analysis 兩個步驟寫成可重用的 Python 函式骨架存進筆記。
+- **原文標題**：A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop
+- `#A/B testing` `#評估` `#統計`
 
-### [把 observability 資料轉成商業價值](https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact)
-*Databricks Blog · 2026-11-30 · 相關度 7.6 · 必讀*
+### [2026 年十大開放權重 LLM 架構](https://www.analyticsvidhya.com/blog/2026/12/open-weight-llm-architectures/)
+*Analytics Vidhya · 2026-12-01 · 相關度 6.04 · 必讀*
 
-- **內容**：從凌晨兩點 checkout 服務出錯的場景切入，談資料保留、上下文與信任如何讓 observability 真正產生商業影響（摘要資訊有限）。
-- **對你的意義**：LLMOps 本質就是 observability 的延伸；你在 DE 累積的監控與資料保留經驗，可直接轉成 LLM 上線後的 trace、成本與品質監控能力。
-- **今天可以做**：列出三個你會放進 LLM 應用監控儀表板的指標與對應的資料保留策略，寫成半頁規格。
-- **原文標題**：Retention, context, trust: turning observability data into business impact
-- `#observability` `#LLMOps` `#監控`
+- **內容**：回顧 2026 年十月「Open October」的十個開放權重模型釋出，重點不在 benchmark 而在架構演進：attention memory、稀疏啟用參數、層重用等推論效率手法。
+- **對你的意義**：DE 常只會呼叫 API，這篇能補上「為什麼這個模型比較便宜／快」的底層直覺，對成本與部署決策很關鍵。
+- **今天可以做**：挑其中兩個架構技巧（如 MoE 稀疏啟用、KV cache 優化）各寫三行筆記解釋它如何降低推論成本。
+- **原文標題**：Top 10 Open-Weight LLM Architectures of 2026
+- `#LLM 架構` `#推論效率` `#開放權重`
 
-## 👀 值得快速瀏覽（5）
+## 👀 值得快速瀏覽（6）
 
 *掃過標題與重點即可*
 
-### [工業 Edge AI 為何 PoC 成功卻難規模部署](https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-11-30 · 相關度 16.73 · 快速瀏覽*
+### [AWS 推 1.1 兆參數開放權重模型 Ergo](https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-02 · 相關度 15.22 · 快速瀏覽*
 
-- **內容**：談企業 AI 從 PoC 走向多廠區規模部署時，真正的瓶頸是成本、功耗、系統整合與長期維運，而非模型表現；Qualcomm Dragonwing 以平台與生態系補這段落差。
-- **對你的意義**：DE 很習慣「跑得出結果」，但 AI Engineer 被考核的是上線後的 TCO 與維運；這篇具體列出 PoC-to-Production 的非模型因素清單，正好是你面試時最常被追問的部分。
-- **今天可以做**：把文中提到的規模部署考量（成本／功耗／相容性／整合／維運）整理成一張 checklist，套用到你現有一條 pipeline 想像若加上模型推論會卡在哪。
-- **原文標題**：工業 Edge AI PoC 成功，為何仍難規模部署？Qualcomm Dragonwing 從平台到生態系破解落地挑戰
-- `#Edge AI` `#部署` `#PoC-to-Production`
+- **內容**：AWS 在 re:Invent 2026 發表美國製開放權重模型 Ergo，MoE 架構、1.1 兆總參數、每 token 啟用 550 億、100 萬 token 上下文，主打程式開發與 agent 任務。
+- **對你的意義**：AI Engineer 的選型除了 benchmark，還要考慮供應鏈與法規風險（中國模型可能被列實體清單）；這是 DE 很少碰到但上線後必問的決策維度。
+- **今天可以做**：花 10 分鐘列一張自己的模型選型表：成本、上下文長度、開放權重與否、來源地緣風險，各填 3 個候選模型。
+- **原文標題**：中國模型恐遭美管制，Amazon 推 1.1 兆參數開放權重模型 Ergo，主攻程式與 AI 代理
+- `#開放權重` `#MoE` `#模型選型` `#AWS`
 
-### [2026 年 11 月 GitHub 熱門專案 Top 10](https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-november-2026/)
-*Analytics Vidhya · 2026-11-30 · 相關度 12.38 · 快速瀏覽*
+### [逾半美企評估用 AI 輔助核薪與調薪](https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-02 · 相關度 13.2 · 快速瀏覽*
 
-- **內容**：盤點當月竄紅的開源專案，重點已從新模型轉向讓 AI agent 自主工作、管理 coding 任務、整合既有開發環境的工具（含 agent orchestration 與自動化安全測試）。
-- **對你的意義**：快速校準現在業界真正在用的 agent 工具鏈，避免只停留在 LangChain 一條路；選工具的品味是 AI Engineer 面試的隱性評分項。
-- **今天可以做**：挑清單中一個 agent orchestration 專案，花 15 分鐘讀其 README 與架構圖，記下它如何處理 tool calling 與狀態管理。
-- **原文標題**：Top 10 GitHub Repositories Trending in November 2026
-- `#開源` `#Agent` `#工具選型`
+- **內容**：Marsh 調查 450 家美企，超過半數正研究用 AI 協助薪資決策；IBM 有 Compensation Advisor、Booking.com 用 agent 分析面試回饋。
+- **對你的意義**：這是高風險場景的 AI 應用案例，提醒你上線 LLM 系統時必須設計 human-in-the-loop 與公平性稽核，不只是準確率。
+- **今天可以做**：寫一段 100 字筆記：若由你設計薪酬建議系統，需要哪三個 guardrail 與哪兩個監控指標。
+- **原文標題**：逾半受訪美企評估用 AI 輔助核薪與調薪，IBM、Reddit 已上路，能讓薪酬更公平嗎？
+- `#AI 治理` `#human-in-the-loop` `#產業動態`
 
-### [多 agent 協作的 Copilot code review 內部設計](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
-*GitHub Blog – AI & ML · 2026-11-30 · 相關度 8.8 · 快速瀏覽*
+### [GitHub Copilot Code Review 的多 agent 設計](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+*GitHub Blog – AI & ML · 2026-11-30 · 相關度 8.01 · 快速瀏覽*
 
-- **內容**：GitHub 說明 Copilot code review 如何結合多個獨立 AI reviewer，在找出更多 bug 的同時降低雜訊。
-- **對你的意義**：這是 multi-agent 真正上線且有降噪需求的案例，示範如何用多模型投票／專職分工控制 false positive——你未來做 LLM 品質把關會直接用到。
-- **今天可以做**：記下文中降噪的做法，並設計一個你自己的 multi-reviewer 評估實驗：同一輸入讓兩個 prompt 角色審查後再彙整。
+- **內容**：說明 Copilot code review 如何結合多個獨立 AI reviewer，在找出更多 bug 的同時降低雜訊。
+- **對你的意義**：是「multi-agent 降低誤報」的真實 production 案例，可直接借用到你未來做 LLM 輸出品質把關的設計。
+- **今天可以做**：讀完後寫下 multi-agent 投票／交叉驗證如何套用在 RAG 答案驗證上的一個具體構想。
 - **原文標題**：More agents, fewer blind spots: Inside GitHub Copilot code review
-- `#multi-agent` `#code review` `#評估`
+- `#multi-agent` `#code review` `#production`
 
-### [2026 年成為資料科學家的路線圖（角色已改變）](https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed)
-*KDnuggets · 2026-11-30 · 相關度 8.51 · 快速瀏覽*
+### [用 Databricks Marketplace skills 強化 Agent](https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills)
+*Databricks Blog · 2026-12-01 · 相關度 7.2 · 快速瀏覽*
 
-- **內容**：指出 Data Scientist 的職務內容在兩年內大幅改變，並提供新的能力養成路線（摘要資訊有限）。
-- **對你的意義**：可用來對照你自己的 DE→AI Engineer 路線，確認哪些傳統技能仍保值、哪些要補 LLM 相關能力。
-- **今天可以做**：讀完後更新自己的技能缺口表，標出三個本季要補的 AI Engineer 能力項目。
-- **原文標題**：The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)
-- `#職涯` `#學習路徑`
+- **內容**：介紹透過 Databricks Marketplace 的 skills 讓 agent 取得領域知識，核心論點是 agent 的能力上限取決於它知道什麼。
+- **對你的意義**：對熟悉 Lakehouse 的 DE 是最短路徑：把既有資料資產包裝成 agent 可呼叫的 skill／tool，就是你的差異化優勢。
+- **今天可以做**：挑一張自己維護過的核心資料表，寫出它若要變成 agent tool 的介面定義（輸入參數、回傳格式、使用說明）。
+- **原文標題**：Make your agents experts with Databricks Marketplace skills
+- `#Databricks` `#Agent tools` `#資料平台`
 
-### [為何 weekday 平均值打敗 SARIMAX](https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/)
-*Towards Data Science · 2026-11-30 · 相關度 5.0 · 快速瀏覽*
+### [Aurasell 用 Lakehouse//RT 跑毫秒級銷售 Agent](https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert)
+*Databricks Blog · 2026-12-01 · 相關度 6.8 · 快速瀏覽*
 
-- **內容**：在維基流量預測上 SARIMAX 系統性高估、LightGBM 修正幫助有限，最後 TimesFM 2.5 與 Chronos-2 才勝過簡單的 weekday baseline。
-- **對你的意義**：直接示範 baseline 的重要性與 foundation model 在時序上的實際價值，對你建立「先做 baseline 再談模型」的評估紀律非常有用。
-- **今天可以做**：挑一組你手上的時序資料，先算出 weekday 平均 baseline 的 MAE，當作日後任何模型的對照基準。
-- **原文標題**：Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic
-- `#時序預測` `#baseline` `#評估`
+- **內容**：案例介紹 Aurasell 如何以 Databricks Lakehouse//RT 支撐毫秒延遲的 AI 銷售 agent。
+- **對你的意義**：直接把即時資料工程（你的強項）與 agent 延遲需求綁在一起，是 DE 背景最容易說服面試官的應用場景。
+- **今天可以做**：對照自己做過的串流架構，寫下一個「即時特徵餵給 agent」的應用點與延遲預算。
+- **原文標題**：Aurasell runs millisecond AI sales agents with Lakehouse//RT
+- `#即時資料` `#Lakehouse` `#Agent 部署`
 
-## 🗂️ 存起來參考（5）
+### [理解 AI 治理：框架、原則與最佳實踐](https://www.analyticsvidhya.com/blog/2026/12/understanding-ai-governance-frameworks-principles/)
+*Analytics Vidhya · 2026-12-02 · 相關度 5.41 · 快速瀏覽*
+
+- **內容**：概述 AI governance 的必要性與做法，透過政策、防護機制與明確問責來管理隱私外洩、不公平對待等風險。
+- **對你的意義**：企業導入 LLM 時，治理文件往往是 AI Engineer 要一起產出的交付物，懂這套語言能讓你從工程師升級為可對話的系統負責人。
+- **今天可以做**：把文中提到的治理原則濃縮成五條 checklist，貼到自己的 RAG 專案 README 當作上線前檢查。
+- **原文標題**：Understanding AI Governance: Frameworks, Principles, and Best Practices
+- `#AI 治理` `#合規` `#風險管理`
+
+## 🗂️ 存起來參考（4）
 
 *之後需要時再回頭看*
 
-### [AI 眼鏡與機器人需要什麼樣的網路](https://techorange.com/2026/12/01/ericsson-ai-networks-smart-glasses-robots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-01 · 相關度 16.0 · 存參考*
+### [2026 年打造 AI Agent 的 7 個 Rust 套件](https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026)
+*KDnuggets · 2026-12-01 · 相關度 10.7 · 存參考*
 
-- **內容**：愛立信專家指出 AI 代理、XR、自駕等應用讓上行傳輸與確定性低延遲（deterministic latency）成為網路關鍵，網路需從 best effort 走向差異化連接。
-- **對你的意義**：提醒你 agent 系統的延遲預算不只來自 LLM，還有資料傳輸鏈路；設計 real-time agent 時要學會把 latency budget 拆解到每一段。
-- **今天可以做**：為你想做的一個 agent 應用寫下端到端 latency budget 表（網路、retrieval、LLM 推論、工具呼叫各佔多少 ms）。
-- **原文標題**：AI 智慧眼鏡、機器人需要什麼樣的網路？愛立信高階技術專家：上行傳輸、確定性低延遲是關鍵
-- `#延遲` `#邊緣運算` `#系統設計`
+- **內容**：介紹 7 個 Rust 生態的 agent 相關函式庫，涵蓋 LLM 整合、MCP tools、multi-agent、RAG、memory 與 production workflow。
+- **對你的意義**：對 Python 背景的 DE 不是必修，但顯示 agent runtime 正往高效能語言下沉，未來做低延遲推論服務時值得參考。
+- **今天可以做**：收藏文章，僅掃一眼各套件對應的功能分類，確認你的 Python 技術棧有沒有缺哪一塊。
+- **原文標題**：7 Best Rust Packages for Building AI Agents in 2026
+- `#Rust` `#Agent` `#MCP`
 
-### [在 SageMaker 上滿足 EU AI Act 的 fine-tuning 要求](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
-*AWS Machine Learning Blog · 2026-11-30 · 相關度 9.17 · 存參考*
+### [DR Tulu 2：開源深度研究 Agent](https://huggingface.co/blog/allenai/dr-tulu2)
+*Hugging Face Blog · 2026-12-01 · 相關度 7.4 · 存參考*
 
-- **內容**：示範用開源 Fine-Tuning FLOPs Meter 在 SageMaker 上追蹤訓練 FLOPs，以單一設定旗標判定合規狀態並產出可稽核文件。
-- **對你的意義**：合規與可稽核性是企業 AI 團隊的實際日常，也是 DE 的 metadata／lineage 強項可延伸的領域；懂這塊能明顯拉開與一般應用開發者的差距。
-- **今天可以做**：把「訓練 FLOPs 追蹤」類比成你熟悉的 pipeline metadata 記錄，寫下三個你會額外記錄的稽核欄位。
-- **原文標題**：Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI
-- `#合規` `#fine-tuning` `#MLOps`
+- **內容**：摘要資訊有限；僅知 AllenAI 發布 DR Tulu 2，是在多樣化模擬環境中訓練的開源 deep research agent。
+- **對你的意義**：deep research agent 是目前 RAG 的進階形態（多輪檢索＋推理），開源版本讓你能實際讀程式碼理解其迴圈設計。
+- **今天可以做**：打開 Hugging Face 頁面掃一下模型卡與訓練環境說明，記下它的 search-reason 迴圈大致幾步。
+- **原文標題**：Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments
+- `#deep research` `#Agent` `#開源`
 
-### [Databricks Ventures 投資 Empirical Security](https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security)
-*Databricks Blog · 2026-11-30 · 相關度 7.71 · 存參考*
+### [GitHub 私密漏洞回報改變開源安全](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
+*GitHub Blog – AI & ML · 2026-11-30 · 相關度 6.54 · 存參考*
 
-- **內容**：Databricks 投資 Empirical Security，將漏洞被利用的預測能力帶進 security lakehouse（摘要資訊有限）。
-- **對你的意義**：顯示 lakehouse 正往垂直領域的預測性應用延伸，是 DE 既有平台技能加值到 AI 產品的明確方向。
-- **今天可以做**：存成書籤，花 5 分鐘想一個「你現有資料平台 + 預測模型」的垂直應用點並記下來。
-- **原文標題**：Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse
-- `#Databricks` `#lakehouse` `#產業動態`
+- **內容**：GitHub 數據顯示越來越多 repo 開啟私密漏洞回報通道，分析採用率、回應時間與 advisory metadata。
+- **對你的意義**：與 AI 轉職能力關聯較弱，但你未來引入大量開源 LLM 套件時，供應鏈安全是必備的基本意識。
+- **今天可以做**：花 5 分鐘確認自己 side project repo 是否已啟用 private vulnerability reporting 與 Dependabot。
+- **原文標題**：Private vulnerability reporting is reshaping open source security on GitHub
+- `#開源安全` `#GitHub`
 
-### [Netomi 為企業打開 agentic web](https://openai.com/business/customer-stories/netomi-2026)
-*OpenAI News · 2026-11-30 · 相關度 7.6 · 存參考*
+### [Netflix 用 GlowNet 把低畫質素材轉 HDR](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4)
+*Netflix TechBlog · 2026-11-30 · 相關度 6.39 · 存參考*
 
-- **內容**：Netomi 的 Agentic Digital Experience Studio 以 OpenAI 模型，依每位顧客的瀏覽行為即時形塑品牌數位體驗（摘要資訊有限）。
-- **對你的意義**：是企業端 agent 商業化的案例，可觀察他們如何把個人化 context 餵給模型——context 來源正是 DE 的核心產出。
-- **今天可以做**：快速讀完案例，記下其中一個「個人化 context 的資料來源」並想想你會怎麼建那張表。
-- **原文標題**：Netomi unlocks the agentic web for the enterprise
-- `#Agent` `#企業應用` `#OpenAI`
-
-### [40 神經元玩具模型中的 superposition 實驗](https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/)
-*Towards Data Science · 2026-11-30 · 相關度 5.0 · 存參考*
-
-- **內容**：在三個合成資料世界中，同一個 40 神經元絕對值網路對相關特徵的分組表現分別低於、等於與 2.2 倍於隨機水準。
-- **對你的意義**：可解釋性（interpretability）是評估模型行為、除錯 LLM 的底層知識；用小模型建立直覺比直接啃論文划算。
-- **今天可以做**：花 10 分鐘讀結論段，用自己的話寫下「superposition 是什麼、為何會影響模型除錯」三句筆記。
-- **原文標題**：Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model
-- `#interpretability` `#研究` `#基礎`
+- **內容**：GlowNet 是影像／影片增強模型，能把壓縮過的低保真 SDR 素材重建為可進 production 的高位元深度 HDR 內容。
+- **對你的意義**：示範大廠如何把深度學習模型嵌進既有媒體 pipeline 並滿足 production 品質門檻，這種「模型即 pipeline 元件」的思維可直接類比到 LLM 系統。
+- **今天可以做**：快速瀏覽文章中模型如何定義品質驗收標準，記下一句可套用到 LLM 評估的啟發。
+- **原文標題**：How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet
+- `#Netflix` `#模型上線` `#媒體 AI`
 
 ## 🎯 今天的 30 分鐘學習計畫
 
-1. 先讀 [6] Agent Harnesses 視覺指南，畫出一張自己的 agent 架構圖（LLM core／tool layer／memory／safety guard），並對照 [5] 的五個 Python 腳本標出你還缺哪一塊。
-2. 花 15 分鐘把 [3] UPS CommerceShield 的做法逆向拆解成一條你熟悉的資料管線：哪些是特徵表、哪些是 LLM 推論節點、哪些是即時風險分數輸出，寫成一頁筆記當作面試用的案例。
-3. 掃讀 [11] 與 [8]，列出三個可以直接搬到 LLM 應用的監控指標（錯誤率、context 命中、人工覆核率），作為你未來 LLMOps dashboard 的第一版規格。
+1. 先讀 [2] Enterprise RAG Advent Calendar，把 24 天目錄抄成一張四階段（parsing → retrieval → generation 驗證 → agent 控制）檢查表，並在每格標註「我現有 pipeline 已經會 / 完全不會」。
+2. 再掃 [4] agentic 框架文，整理 LangGraph 與 MCP 的角色差異筆記（誰負責 state/流程、誰負責工具介面），用一句話寫下你下一個 side project 要選哪個。
+3. 最後花 10 分鐘看 [6] A/B testing 文中的 SRM check 與 power analysis 流程，寫下「如果要上線一個新 retrieval 策略，我會怎麼設計線上實驗」。
 
 ---
 
-掃描 44 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 3、KDnuggets × 2、Databricks Blog × 2、Towards Data Science × 2、Analytics Vidhya × 1、Maarten Grootendorst (Visual Guides) × 1、AWS Machine Learning Blog × 1、GitHub Blog – AI & ML × 1、OpenAI News × 1
+掃描 65 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 2、Towards Data Science × 2、KDnuggets × 2、GitHub Blog – AI & ML × 2、Databricks Blog × 2、Analytics Vidhya × 2、Hugging Face Blog × 1、Netflix TechBlog × 1
 
 > ⚠️ [Uber Engineering Blog](https://www.uber.com/en-US/blog/engineering/)：官方無 RSS（robots.txt 禁止 API 抓取），請人工瀏覽；同性質內容已由 Netflix / Meta / Pinterest / Airbnb 工程部落格補上。
 
-*由 ai-data-digest 於 2026-12-01 12:48 自動產生 · 摘要引擎：Claude（claude-opus-5）*
+*由 ai-data-digest 於 2026-12-02 20:32 自動產生 · 摘要引擎：Claude（claude-opus-5）*
