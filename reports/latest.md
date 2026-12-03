@@ -19,10 +19,10 @@
 | 上證指數 | 3,667.75 | 🔺 +0.40% | 🔺 +5.50% | 12/02 |
 | VIX 恐慌指數 | 18.46 | 🔺 +0.44% | 🔻 -31.12% | 12/03 |
 | 美國 10 年債殖利率 | 5.08 | 🔻 -0.00% | 🔺 +4.70% | 12/03 |
-| 美元指數 | 105.07 | 🔺 +0.22% | 🔺 +1.35% | 12/03 |
-| 美元/新台幣 | 32.93 | 🔺 +0.08% | 🔻 -0.79% | 12/03 |
-| WTI 原油 | 84.37 | 🔻 -3.01% | 🔺 +0.82% | 12/03 |
-| 黃金 | 3,758.80 | 🔺 +2.16% | 🔺 +6.31% | 12/03 |
+| 美元指數 | 105.05 | 🔺 +0.20% | 🔺 +1.33% | 12/03 |
+| 美元/新台幣 | 32.92 | 🔺 +0.05% | 🔻 -0.82% | 12/03 |
+| WTI 原油 | 84.35 | 🔻 -3.03% | 🔺 +0.80% | 12/03 |
+| 黃金 | 3,752.60 | 🔺 +1.99% | 🔺 +6.13% | 12/03 |
 
 ## 2. 三大法人買賣超（上市）
 
@@ -106,47 +106,47 @@
 
 ### 🇹🇼 台股盤勢與法人動向
 
-- [友達ADR3日上漲0.23美元漲幅2.97%折台股26.29元](https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr3%E6%97%A5%E4%B8%8A%E6%BC%B20-23%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-97-%E6%8A%98%E5%8F%B0%E8%82%A126-29%E5%85%83-215158199.html) `12/04 05:51`
-- [中華電信ADR3日下跌0.67美元跌幅1.36%折台股160.41元](https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1adr3%E6%97%A5%E4%B8%8B%E8%B7%8C0-67%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%851-36-%E6%8A%98%E5%8F%B0%E8%82%A1160-41%E5%85%83-215154234.html) `12/04 05:51`
-- [聯電ADR3日上漲0.51美元漲幅3.65%折台股95.35元](https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr3%E6%97%A5%E4%B8%8A%E6%BC%B20-51%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%853-65-%E6%8A%98%E5%8F%B0%E8%82%A195-35%E5%85%83-215152998.html) `12/04 05:51`
-- [台股4檔股今「抓去關」！兆赫6天狂漲46%關到14日　其餘關到10日](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A14%E6%AA%94%E8%82%A1%E4%BB%8A-%E6%8A%93%E5%8E%BB%E9%97%9C-%E5%85%86%E8%B5%AB6%E5%A4%A9%E7%8B%82%E6%BC%B246-%E9%97%9C%E5%88%B014%E6%97%A5-%E5%85%B6%E9%A4%98%E9%97%9C%E5%88%B010%E6%97%A5-215000691.html) `12/04 05:50`
-- [台積電ADR3日上漲5.44美元漲幅1.47%折台股2477.87元](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr3%E6%97%A5%E4%B8%8A%E6%BC%B25-44%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%851-47-%E6%8A%98%E5%8F%B0%E8%82%A12477-87%E5%85%83-214648896.html) `12/04 05:46`
-- [【盤前】外資連2日砍「這檔」9.8萬張 投信反擊！股東看著螢幕發呆 - 娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE02X1NZU2QwZDdyZ0xWVUFmRW94d045Wi02UTVfaS1oUWg0WEdEUXUwYnBub0M0TWtNTU1JU1hzNkEwZWFzUl96R2h3?oc=5) — 娛樂星聞 `12/04 05:38`
-- [外資連2日砍這檔9.8萬張 它反擊股東愣住 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbDlYM0VuMF9wMEV2N1VWSFlYRUlIRlFYVUR0cHd2dk1YcV80N0V3WVB1R0tjaGJkVm1QZEo0eVNUVTBJZG9BNGU0eHdKNVB5Vk5qcWhmVE9VakJ0?oc=5) — 鏡週刊Mirror Media `12/04 05:30`
-- [盤勢分析》量價背離 下週變數多 - 自由時報](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNzBVRW1vR3c5Q0MtRlFqT2kwaFFBV2I1OHhiTVJobjZ4bEpRM0lqUnJFZTRJbzlZRE9jcWEwNERweldCQWhwRmd0ZzlLd29RLTg3MGlidl8?oc=5) — 自由時報 `12/04 05:30`
+- [2026-12-04 早報：費半狂飆3.90%重返萬點、美光噴5.8%，道瓊終結連7紅、美元創21個月新高，台股開高後緊盯非農 - 鉅亨號](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYVlp3a2dEbFpLSF94YjNDTXRxaG02R2lVajd5eFg2WTljOXpwY3FqVWt2aUpwczRmTUY5ZXBXVEdUWW1PcWNkcQ?oc=5) — 鉅亨號 `12/04 07:33`
+- [AI威脅加密技術！比特幣暴跌近14% 美股費半漲3.9％、台積電ADR漲逾1%](https://tw.news.yahoo.com/ai%E5%A8%81%E8%84%85%E5%8A%A0%E5%AF%86%E6%8A%80%E8%A1%93-%E6%AF%94%E7%89%B9%E5%B9%A3%E6%9A%B4%E8%B7%8C%E8%BF%9114-%E7%BE%8E%E8%82%A1%E8%B2%BB%E5%8D%8A%E6%BC%B23-9-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B2%E9%80%BE1-232235362.html) `12/04 07:22`
+- [Ayar Labs與聯發科攜手合作，完成台積電COUPE光學引擎設計定案](https://tw.stock.yahoo.com/news/ayar-labs%E8%88%87%E8%81%AF%E7%99%BC%E7%A7%91%E6%94%9C%E6%89%8B%E5%90%88%E4%BD%9C-%E5%AE%8C%E6%88%90%E5%8F%B0%E7%A9%8D%E9%9B%BBcoupe%E5%85%89%E5%AD%B8%E5%BC%95%E6%93%8E%E8%A8%AD%E8%A8%88%E5%AE%9A%E6%A1%88-231644114.html) `12/04 07:16`
+- [台股電子全線彈升，權值及跌深股輪彈向季線挺進](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%9B%BB%E5%AD%90%E5%85%A8%E7%B7%9A%E5%BD%88%E5%8D%87-%E6%AC%8A%E5%80%BC%E5%8F%8A%E8%B7%8C%E6%B7%B1%E8%82%A1%E8%BC%AA%E5%BD%88%E5%90%91%E5%AD%A3%E7%B7%9A%E6%8C%BA%E9%80%B2-231027818.html) `12/04 07:10`
+- [錢鏡你家2／巴菲特是神，我們是凡人！　朱岳中點名台股震盪5檔布局標的](https://tw.news.yahoo.com/%E9%8C%A2%E9%8F%A1%E4%BD%A0%E5%AE%B62-%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%98%AF%E7%A5%9E-%E6%88%91%E5%80%91%E6%98%AF%E5%87%A1%E4%BA%BA-%E6%9C%B1%E5%B2%B3%E4%B8%AD%E9%BB%9E%E5%90%8D%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA5%E6%AA%94%E5%B8%83%E5%B1%80%E6%A8%99%E7%9A%84-230000960.html) `12/04 07:00`
+- [聯發科ASIC戰力大進化 有助爭取更多訂單](https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91asic%E6%88%B0%E5%8A%9B%E5%A4%A7%E9%80%B2%E5%8C%96-%E6%9C%89%E5%8A%A9%E7%88%AD%E5%8F%96%E6%9B%B4%E5%A4%9A%E8%A8%82%E5%96%AE-224530825.html) `12/04 06:45`
+- [聯發科壯大夥伴陣容 最佳策略](https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E5%A3%AF%E5%A4%A7%E5%A4%A5%E4%BC%B4%E9%99%A3%E5%AE%B9-%E6%9C%80%E4%BD%B3%E7%AD%96%E7%95%A5-224530329.html) `12/04 06:45`
+- [聯發科攜手愛立信、T-Mobile…6G布局也傳來好消息](https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E6%94%9C%E6%89%8B%E6%84%9B%E7%AB%8B%E4%BF%A1-t-mobile-6g%E5%B8%83%E5%B1%80%E4%B9%9F%E5%82%B3%E4%BE%86%E5%A5%BD%E6%B6%88%E6%81%AF-224530199.html) `12/04 06:45`
 
 ### 🔬 產業趨勢：半導體 / AI / 電子供應鏈
 
-- [【即時新聞】南亞科11月營收連13月創高達473億，AI需求強勁帶動業績狂飆 - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQV05QTmVyYnozTDNzUjJyTDh6OGhpekdTaXhUMkxyVlJ5YUxJbDJ0WmhOdHlEVExIbEZoeGFFMG1Vd19NcXdxYm1xdVdXWk56T2ZFbGMxSmtpMDZLUXBMWDd4dTJSZkprQXRNblJZdzctZjlFZkdNRDd0MU5vUDRydVQ0RVlYWmlKQjJDWHl5RUM?oc=5) — CMoney投資網誌 `12/04 06:04`
-- [半導體、資安帶頭衝！美股費半收高破萬點　台指期夜盤漲239點 - ETtoday財經雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SMTVETkxBWms0REZvcTg2am9qLUhxNHhpZTgydTdiTGs5bDhXdVItR0ZkUnN4eTVnbUpxcEo4eDRIeHRTeENycU1Va0xMN1pYSlHSAVBBVV95cUxPN0FPdmxuRFctT1YtNHVULV9INExldlN0M09ma1VvNUt0VjVseUtsZHRqSDAwMVRkaVJjdDFET1ZId2Y5QWM1S0ZXUDhnelF6OA?oc=5) — ETtoday財經雲 `12/04 06:01`
-- [鴻海在尋求「1+1＞2」的代工帝國 - 日經中文網](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFVHNVM2RFMzOTJZR3kzeG8zSFlFdTJrTTlyaDROOE1aMS1GdFBPYjZ0bGtlWXJyeERuanBPRUdwV0ZkZ0ZPWERkX3puVEdtSVpNOTNDazNEdVFRQTJqVDZRdHJxYVYtWVNQcVRsS0FKN1R3TjdpQXdTazAwLURVM0xRSG0?oc=5) — 日經中文網 `12/04 05:03`
-- [00830 國泰費城半導體- CoreWeave債券認購倍數達2倍。 - 股市爆料同學會 - CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iX0NhTExuN3RLcTB0bXFETGtJYTAzdXhFaDBNcHdpOFY5b0ZQS2pkRDllSnNLSGctcGFtaG1sZEdWY3lYUmM0dkZOUUtRaXRtb0RmUkRTSm4?oc=5) — CMoney `12/04 04:50`
-- [台中攜手日本九州拓展商機！宮崎姊妹市串聯工商訪團半導體、新創與觀光成合作焦點- 生活新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPODZaR1hXRjF6OEpFbFQ3YVp2a0pRblh5aHNNWTJXaGlMaFVibF84QVd0N1c3ZHZfcERKNlRiY1RINERDZEZSbjd6V1BjS0pUME0xS1d6UHNpQUMxNjlkYzVTNE1wei1lNFpSZ0tQLU45SzFWSGRxNHdHLUdxc2g4WEMxb1lRYWRF?oc=5) — PChome Online新聞 `12/04 04:48`
-- [台積電擴美廠動土葉俊顯再赴美- 財經要聞- 工商時報 - 中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMekxYWG5iN1luZnBhWE5qXzhDa0hPQWN1Z3p2VUN0XzY2ODRrcFA2TkpvN3RRa2t4LXdjMF9qR29DUU1kM1ktYk5BT0ZyNmpKRzlIWG5MU3R1VjFuQkw1V1V3QU5hZW9wY3Y0?oc=5) — 中時新聞網 `12/04 04:10`
-- [AMD 超微半導體- 參議員逼問黃仁勳爆地緣疑雲、加密警報引爆資安股Nvidia下挫、AMD與Micron大彈升- 股市爆料同學會 - CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sMk9IUFRzZFViMkR1LW52dURZUF9oLWhFUWRLMHRzcVBlSkpvZExPRk1HZVlteVl1dU1mcExYTmtrYmZMMjNvTGdFcE0zYmVZWmxEMnhuYXo?oc=5) — CMoney `12/04 03:38`
-- [輝達攜手SpaceX！2散熱廠搶太空水冷商機 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sZkpKVU9pWG9pR05WcWdWRVpqQW9jYklYX2lJWGJha2RUcHBqVjZoWkJkTnRUSkdvVGpydnJwanRnRlEwdjlSWEVKOVBucjlrellsalBKRy1TN2l3?oc=5) — 鏡週刊Mirror Media `12/04 03:30`
+- [輝達攜SpaceX算力上太空 台廠28強者出列 - 三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BeXFwME1QRldFRmdvMkczQVE2OGNMc0ItNmhHeXBQdm9MQ1ZNWnlKNkx5LURQbjJUWGN6YVZtMjFHQlVvT2FZZGJhTQ?oc=5) — 三立新聞 `12/04 07:48`
+- [法人觀點：野村稱中國半導體設備商2027年訂單近滿，估全年設備市場成長32% - 富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2FnSWh5Qnpadmp2WEtoZURpS1FHTDN5NEtZcHZRZTVZYUZHdWZSTWZSemUtRWdweHpUQlBZSDd5RUNmVUxfRmUyR05JNGtSR0FZYUdlNUxYakM3VWhxdXY2TmZJbGJpUjFqWGlWV0p1VXpaTUMwR0NUNDNESHhDQU9XNjdaZ0VQ?oc=5) — 富聯網 `12/04 07:40`
+- [瑞薩傳收購夏普龜山第2工廠、生產AI半導體 - MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWZna2prZ2RxODgwS1YzU3ozTVdjWXhWajFrQlRJTmVsOTRoZy1uYk1tcThVWDlRQUtBamcySWpzVm1Eb2V6UWhLZVhlVW9yVHJJd0NqcHF5eWhqLXlNV3F2bTRRZXRNTVBoRnMxZmxGQVJBdXlJLTVyX1Q0eC1veVo1LVR0Q0stTzRTZHZxTUxPZw?oc=5) — MoneyDJ `12/04 07:24`
+- [早安世界》台積電用地有解龍潭園區擴建計畫拍板拚2028年底進駐建廠| 生活 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fN25aY3pwdVN3dDljRnZJR0VmSUZLZXBhWmx6RWxCenlBMTFYbEZQdGdOdUtEUkNZb3dKMjJadFZabXFLQk9GZEJkSWRreEFaTDdFUXZNN1JhTGc4MGhr?oc=5) — 中央社 CNA `12/04 07:14`
+- [風評：黃仁勳「上海門」燒向台灣AI倉庫！ | 主筆室 | 評論 - 風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wTkZsUFlSRnBZajRZQmxDU2pNZDE3U3VpLVdQMmpiOHB0Zzd4X3ZWd2R2ZHhHaGpnVHd2Wm5VX1FRa0V6OU9MSE1yWWtUdw?oc=5) — 風傳媒 `12/04 07:10`
+- [半導體、資安帶頭衝！美股費半收高破萬點　台指期夜盤漲239點 - ETtoday財經雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SMTVETkxBWms0REZvcTg2am9qLUhxNHhpZTgydTdiTGs5bDhXdVItR0ZkUnN4eTVnbUpxcEo4eDRIeHRTeENycU1Va0xMN1pYSlHSAVBBVV95cUxPN0FPdmxuRFctT1YtNHVULV9INExldlN0M09ma1VvNUt0VjVseUtsZHRqSDAwMVRkaVJjdDFET1ZId2Y5QWM1S0ZXUDhnelF6OA?oc=5) — ETtoday財經雲 `12/04 07:09`
+- [錢鏡你家1／不要再說基本面不變了！ 朱岳中揭黃仁勳風暴下AI三大變局 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE91YkJOb05WT1NJM0FkLTdndHJlMzJPeFJfS184SksyVmd3WE0tUi1HRTNjTV9nTTdwMkRFeTVSbHI3QjBJdGZTaEJ1OUdmMEtGWjVHd2hGNUJuLVU0eGZ1WUtDSXd5QQ?oc=5) — 鏡週刊Mirror Media `12/04 07:00`
+- [中國管制出口進補台廠 機器人15強籌碼曝 - 三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rODg2bkxTWnZnVmFjM3N6OVdRbEIzdEpiT0FSc2VkWU0yRDJrTzR5aDdyV0ZHQ0xRM002QTRXVVd4UEpucktOZGR2Yw?oc=5) — 三立新聞 `12/04 06:47`
 
 ### 🏭 傳產・金融・航運・能源
 
+- [【即時新聞】精測11月營收破8億元年增逾101%，連九個月創歷史新高展現強勁動能！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnNXbFI0WkFoSDdpX3ZKcmp4ZW1JYlFEb3JkckZRZm5faUJlMDRHekc5VmZCVnRCNjcwemUzcTh4YWtZN3lwelZIb3MyQ2pfQzlSaXY2RFlQSXNnY1Q5MHd6VjN3OWtUamZld1B3U29LUHNyZ05tU3J4MUJpcWVuWXFHYzRGTFV6TUlxaktmNC0?oc=5) — CMoney投資網誌 `12/04 06:17`
 - [【即時新聞】貿聯-KY受惠輝達Rubin帶動800VDC升級，10月營收年增80%創新高！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkxUOGlhSzhFSFktX2xnQ040MG1kYkZhQ2RyUUE5QVcwOHdWMU5ucDRKeW5INXhvc1NNNVJnTEl2S2EtUlI2Wi03UHFpblRTU2dxTzVZMmNGVGtBWHVETDhBeUNVZjdXSzAwT2s0cmd5T2NRQTFuUXhkOTJkY082QjB2OGRNSUhYaEJfa3I0UGU?oc=5) — CMoney投資網誌 `12/04 06:12`
-- [【即時新聞】慧洋-KY受惠旺季帶動11月營收年增逾30％，單月每股稅前盈餘達1.4元！ - CMoney](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GYkRHTnNXU0kwX3VhNFJyOENYOGkzZjl1S2kzckdxcmRuXzEtcVJ4eWRWY3J6RzJCNXBidmpFQktPR2dNT3g3ak1STm1jZEV2dDhjeVhwNTFnbGhkNVNXUkJCYU9MU3M?oc=5) — CMoney `12/04 06:08`
+- [【即時新聞】慧洋-KY受惠旺季帶動11月營收年增逾30%，單月每股稅前盈餘達1.4元！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1owdzk0WVM1Q2xZZ1lmVE55WUVmSDY4eGJTekdCNG1oVE5GT2Q3YUFncjlvUkF6TjJzN1Njd1lGaXhuZGo0akxfSXZSY0JKdndnODJWblhrSGtwOWhxbFVHNDh4Y1IwdWtqOVNxUE9GM2p6em1zOTFvdVFPN0ZjY0lZY1Z1UTEyMjRYbkFyMU0?oc=5) — CMoney投資網誌 `12/04 06:08`
 - [AI熱度不減 帶動供應鏈／南亞科 精測 11月營收再創高 - 自由時報](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5raTd1OXhac0J4Q1RZanRwQ0FCNjhzQUhaTEMtUGNDelZ5UnhYVnl4YXhWT0VRR0E2QWxoc2NKanBsbjlWd3hNUHJtTF9KZ01lLXlSU3JKUGE?oc=5) — 自由時報 `12/04 05:30`
 - [〈台股盤前要聞〉黃仁勳出席參院聽證會、南亞科11月營收473億元續創單月新高 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XSkp6bktlLXJBNzhjY1VfcXVpWDNsc0dDeXJkR2RDV0lQZDVSOVZzYmJtZFJYUnRCSlFvYjJXc3RCcXJuM0pjVWhrdUtLclk?oc=5) — 鉅亨網 `12/04 05:10`
 - [11月營收衝 中砂、勤凱剽悍 - 中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE53TjVWcUZXZXVrNmMxOTBBRlVEVy1XM2ItMHdZWjV1c2g4S3N1VkNRRC0tWFh0RTd2WU10M0RnekszbXk4b0pLZ3RzOVo0cmtrRFgyQS05enJpR01WRFNXQm5oTkp3NHZhOVFj?oc=5) — 中時新聞網 `12/04 04:10`
 - [貨櫃航運運價爆發式彈升，背後真正原因是什麼？ - CMoney](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDLS1KbVlRRVQwOGRudHhtTU1oUl9DemVMODQ4ODd3bHl0UG9fWWpqSWNOUVlNRFh0bmwxd2ttV0JWVFRibVpsNFk3a2FZQXIxb05NZFlaeGhLYTdqeUZnYklXYnhCM0lrVVMwQ0tvM1BhQTc3N3JpbzhlUQ?oc=5) — CMoney `12/04 03:36`
 - [慧洋11月稅前盈餘10.44億 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SSVBTbUlZVkNMNDd3OXE4cTBiaUtCbmdLZjFzVnlvS2N5Sm9JZU5WX1dEZFRYUmxRR3ZVck9LOU4ya2NhajRyWlF4ODJBbl9fVXhOUHBKalU0amhiYS1n?oc=5) — 工商時報 `12/04 03:00`
-- [11月營收衝中砂、勤凱剽悍- 日報 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByZGZPdEE5MWJZV25VTHBPMWlldU9ZNkJNV1lRbmtkaTJzdVROVllTc1hCZG1Zb2x6OHpWdHZmMkdzWE9jY0o4alA4T056OGdKZEVxai0tX0RkLXZaanFZ?oc=5) — 工商時報 `12/04 03:00`
 
 ### 🌐 國際財經：Fed・美股・匯率・地緣政治
 
-- [美股收盤／輝達跌0.8%、費半逆勢漲3.9% 資安三強飆逾13%，道瓊跌百點 - 優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6Y0N3QjQ5Y3pEWFRvUGpuQm9ZUTRJSV84SmotUTFwSURzUzE3a1d2OFVHeUc5a2dNYzlYWUZ0UUoxZ0ZJWFc0ZDM3UDF6MDF0RE1wOUpR?oc=5) — 優分析 UAnalyze `12/04 06:06`
+- [聯準會利率展望偏鴿，金價躍升至3,700美元上方，美國非農就業數據即將公布 - www.tmgm.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxNU080Q1hXd1RLWGRvbnBJN1BPR3RaYnNpTGJDNXZpYkNvTDVfSnpDM1c4OERJMDZPNWgzMlBRUzVFTmNPb3lDU0lDcGRqVzRnaU85NDczUk1ZaXM4dWNWV0UwVVhHRU9nTWJWRnE5d3Nxd3BaZDFoS1E3aTM3TnlndXEwcTlnRl9OVWo3M09FNVY2bndsUmw1LVVBU0RJcWZiV1FFYmsyOVVaWkx1QjFFblJUejAtMDdoUDdOQTJJc3FfZFBFdTBDbERRSmJMN3M?oc=5) — www.tmgm.com `12/04 07:27`
+- [因美聯儲利率前景趨軟，美國非農就業數據即將公布，金價躍升至3,700美元上方 - FXStreet](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcndMLW1BU3JJYXdTY0x1SDZyNU5QNTUxRTBqMm5WR3FCTHU0dW45Sml6WnRRRVZzRndVSWRndG9hNnJHYlNjYTEwbm1lbzBvaXhYWWMzdTNZdDIzdHRJb1RRNTNxTzVLTlNVdWgyZ1hUZFUwX1QzVWVRYS1pVlktWDFJNWtjYmt1WEd0T3htVXNWSlp4UXBPcGFvSlZaLW01TFRKRV9JaWN3M00yRTNQV3hMNkkxWEpiSFU5ZENSMHdkbzVPR3VYRHhMYnFIczJ1TW1FTjB2eG5EbkRfaFJnYm5FSC1ybDVUMXhMMXk3UUM4Zldoek5uQThFaW9wbS1SdjNua2JoSFl5UQ?oc=5) — FXStreet `12/04 07:21`
+- [《美債》靜待非農就業報告 10年債殖利率守穩5% - MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxOREREMEFfdzFtVlFNTFc3RUFnOEJVVlBDWFlGdXRNV3luS2JHZHNjX3FEdU82NG9Vczc0OHBWcm1ib3ZxajNOejhpYklOSHhpTW02a1JJbi03VlV1Q2Z3TlFBdGxVSlB2ZVMwMkdVaUJJcHN0aHo2Mmt2MDgtR1JhNmJ3M1gzZFBKNVpFbXJTTWU1QQ?oc=5) — MoneyDJ `12/04 06:59`
+- [美股收盤／輝達跌0.8%、費半逆勢漲3.9%資安三強飆逾13%，道瓊跌百點 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVLXpiem9peTBMVldQRjdyUElwVWxmRzJ3STNrRkRWdzRHRGVSN3ppSTJnc3U5YzB1NTA0WVRKSHUtUTBXdGQ4ZkpGY0VKQXc?oc=5) — 鉅亨網 `12/04 06:31`
+- [Bitcoin slides after encryption alert, Nvidia dips as CEO grilled - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOHZMVTcwS3RrTGJuWER3dWdfd0NDdEVZZmQwcElCZjhGaW9mV05FYkhTbTBiYXFjMmlMZGNRbkdKXy1ZSmZscjJVTjVOemZ3d3ppWnhXU1VTNnpOM25PTzBEZGtNQkY1TTh1bkEtdjQxTUVXVFdKRWdnVGlGM1NFSGFOWFg?oc=5) — Yahoo Finance Singapore `12/04 06:20`
 - [美股收盤》道瓊中止連7紅！費半勁揚3.9％ 台積電ADR漲逾1％ - 自由財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ya3oyWERfenQyS1YyTHB4dmFqRmJkYWlrZ3FMRF94R2ZxMVQyZUZCTjhTaDZrbGxRN251bHFwM2Y1YW1OT1hqUFp0U1pid0hfLXcxTUpyU0FtM0o1Y0o00gFkQVVfeXFMTTZDSk5Bam5sdmZDMXBmTDh0c3diemZ3bnZqUzE5Y2Y4WmNPLW5iS09idjAySjlzd19ZRlB5TUlQTWFncXBkUmRNb3BqZ0JhZlQ5RmgzeU1UQ0ExNTFkaWtpcjVUQg?oc=5) — 自由財經 `12/04 06:04`
 - [黃仁勳赴聽證會輝達走跌！道瓊跌100點 費半大漲3.9%重返萬點 - 三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xOEdPSFJpeS14c1Z5NVBZY1VTY19DUFRBQlVJSjJfbEJVeEZ4MHNyWFhOX3FRX1VuWWpWX1d5YTNPczJKbjdhUGdvNA?oc=5) — 三立新聞 `12/04 06:03`
-- [晶片股支撐市場！美股多收漲、費半重返1萬點　Anthropic飆逾8% - NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KSmN1NHBiWnpZTkQzLWZBdkZ1TmtURlBCbTdmUHRTLVRPeU5DaHE2TmozOExtYWxmNzI3bUJOblFyaXoxdVRLbVAwRV_SAVJBVV95cUxPWVpzR3dnVlRqUmtyNjhNZkNKVUlFa1hpWlYtSHJfNE1RN0xqQTNsQlUxV1g3ZHZoZEpkUXZ3OVNnRU5JMDlueHJfUmlXeVpWQ05B?oc=5) — NOWnews今日新聞 `12/04 05:59`
-- [聽證會輝達走跌！費半大漲3.9% 重返萬點 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oaXhSTWNGYzF6MkpuSGdnT0xBTkU0ZU5xMWFhd2MxTnllUDRMcmprSEhoeVZqUGlKTVp4YjZUbm5zSEFfVEdPSzlHek5PSDROR0dKS05tVnlNaTdo?oc=5) — 鏡週刊Mirror Media `12/04 05:50`
-- [川普稱聯準會主席沃什在利率決策前致電給他 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFB3OTJHcUZjS19Sa0MxRlRYWGQwZWRwVGVaYVl0UmxnNE9qM1pNR19qcC1zemZicmpwZTR2MjR4UjAyVU1YRzVEVTN3Y3hVb1FHeWdFR2xscm9CNDVVaEJCd0RDQzA5Rl9MeUE?oc=5) — Investing.com 香港 - 股市報價& 財經新聞 `12/04 05:45`
-- [川普曝與聯準會主席通話談經濟 喊話應調降利率 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUEdJUFBlOHhxc1BxMUJRSERjWU5SdGNXT3Q2UzNiSkh4UEJUN0xyWllzRzZqZUxuZDZ2eGJqZmZUNWFlMzhtR2J0SWRHeHVFRG5hbjd3?oc=5) — LINE TODAY `12/04 05:30`
-- [黃仁勳赴美參院聽證輝達收黑 美股漲跌互見費半勁揚 - 民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SbERvS0stQW9kTjlQTWJvMURvc0lscUJLOUdxb0lFY2hyNWY0SnljbGJpZ09yOXo1YXZDVHBuSTc1cXBDZDVHN0NDNEZ0YVpPaEZibEhIXzgzTTVjQk1DZzZTb1Q4QQ?oc=5) — 民視財經網 `12/04 05:20`
+- [Stock Market Closing Report – December 3, 2026, at 5:01 PM ET - www.stl.news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBPRE95NE5GWDlrQ1lOZFdfeW5FRE52aTJmYmVTQlJ0RDFIa2R4cURRdzBjT2VGQ2N4bmtfZS1Fck1MclFwSkJ3YXZiUEhmOHBZUDg0dzRjOGRORmktdHpsb2tzdlZhQ2hGQWJSTC1SaWxHLW8?oc=5) — www.stl.news `12/04 06:01`
 
 
 ## 5. ✅ 每日盤後檢查清單
