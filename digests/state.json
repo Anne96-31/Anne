@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:34:09+08:00",
+ "updated": "2026-12-04T00:43:30+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -673,6 +673,20 @@
   "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": "2026-12-02",
   "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": "2026-12-02",
   "https://www.analyticsvidhya.com/blog/2026/12/open-weight-llm-architectures": "2026-12-02",
-  "https://www.analyticsvidhya.com/blog/2026/12/understanding-ai-governance-frameworks-principles": "2026-12-02"
+  "https://www.analyticsvidhya.com/blog/2026/12/understanding-ai-governance-frameworks-principles": "2026-12-02",
+  "https://arxiv.org/abs/2612.04106": "2026-12-04",
+  "https://techorange.com/2026/12/03/perplexity-autonomous-ai-hacker-defense": "2026-12-04",
+  "https://techorange.com/2026/12/03/ai-makes-individuals-faster-teams-slower": "2026-12-04",
+  "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge": "2026-12-04",
+  "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan": "2026-12-04",
+  "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu": "2026-12-04",
+  "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api": "2026-12-04",
+  "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science": "2026-12-04",
+  "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster": "2026-12-04",
+  "https://openai.com/business/customer-stories/intuit": "2026-12-04",
+  "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines": "2026-12-04",
+  "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai": "2026-12-04",
+  "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": "2026-12-04",
+  "https://towardsdatascience.com/the-quantum-computing-stack-explained": "2026-12-04"
  }
 }
