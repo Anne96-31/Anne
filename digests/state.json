@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:43:30+08:00",
+ "updated": "2026-12-05T06:05:27+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -687,6 +687,20 @@
   "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines": "2026-12-04",
   "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai": "2026-12-04",
   "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": "2026-12-04",
-  "https://towardsdatascience.com/the-quantum-computing-stack-explained": "2026-12-04"
+  "https://towardsdatascience.com/the-quantum-computing-stack-explained": "2026-12-04",
+  "https://techorange.com/2026/12/04/minimax-m4-new-frontier-model-optimized-nvidia-chips": "2026-12-05",
+  "https://machinelearning.apple.com/research/fastframes-video-generation": "2026-12-05",
+  "https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu": "2026-12-05",
+  "https://techorange.com/2026/12/04/mistral-crashtral-crash-simulation": "2026-12-05",
+  "https://techorange.com/2026/12/04/china-ai-chips-openai-cybersecurity-test": "2026-12-05",
+  "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts": "2026-12-05",
+  "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp": "2026-12-05",
+  "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration": "2026-12-05",
+  "https://openai.com/index/how-we-measure-alignment": "2026-12-05",
+  "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows": "2026-12-05",
+  "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code": "2026-12-05",
+  "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": "2026-12-05",
+  "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever": "2026-12-05",
+  "https://www.analyticsvidhya.com/blog/2026/12/can-ai-break-encryption": "2026-12-05"
  }
 }
