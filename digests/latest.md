@@ -1,155 +1,155 @@
-# AI & Data 每日摘要 2026-12-05（六）
+# AI & Data 每日摘要 2026-12-06（日）
 
-> 今天這批文章的共同訊號有三條：一是「算力受限下的效率工程」成為主旋律——MiniMax M4 用軟硬體協同設計在非 NVIDIA 晶片上拉高吞吐、QLoRA 在單張 4090 上微調 27B、FastFrames 把 VAE decode 與 KV cache 這些被忽略的實作細節當成效能瓶頸來剖析，顯示 AI Engineer 的核心價值正從「會呼叫 API」轉向「會做 inference 成本與延遲的工程取捨」。二是 RAG 的概念正在外溢到非 LLM 場域：Meta 把 RAG 的 retrieval 思路搬去做廣告推薦的長期行為歷史檢索，證明「索引 + 檢索 + 排序」這套你熟悉的資料工程能力就是 RAG 系統的底層。三是評估與治理開始制度化：OpenAI 公開 alignment 的量測方法（static evals、訓練與部署期監控、adversarial auditing），這正好對應 DE 熟悉的 data quality 監控思維，是轉職最容易複用既有經驗的切入點。
+> 今天這批文章有三條主線。第一，企業級 Agent 落地已從 PoC 走向流程重構：國泰人壽的 APEX 以 Human-in-the-Loop 把 AI 嵌進既有業務平台模組，Databricks Lakebase 則提供在真實資料上安全 debug agent 的分支機制——兩者都在說「Agent 的瓶頸是資料與流程治理，不是模型」。第二，AI 產出暴增後的驗證與風險控管成為新瓶頸：LeadDev 報告指出只有 26% 工程師真正看懂自己審查的 AI 程式碼，DeepSeek 替開放權重模型劃風險紅線，NVIDIA 聽證會則顯示供應鏈法遵壓力上升。第三，技術面重點落在「模型何時該說不知道」：Softmax 分類器若沒訓練 no-answer 樣本就不會拒答，這直接對應 RAG 系統的 abstain 設計。對 DE 轉 AI Engineer 來說，今天最可遷移的能力是 evaluation 與多租戶資源治理。
 
-## 🔥 今日必讀（6）
+## 🔥 今日必讀（3）
 
 *直接補上你轉職缺的能力*
 
-### [MiniMax M4 用 13% 算力跑出 3 倍吞吐](https://techorange.com/2026/12/04/minimax-m4-new-frontier-model-optimized-nvidia-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-04 · 相關度 20.77 · 必讀*
+### [國泰人壽 APEX：AI 做準備、人做判斷的人機協作](https://techorange.com/2026/12/04/cathaylife-apex-nap-agenticai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-04 · 相關度 8.97 · 必讀*
 
-- **內容**：MiniMax 發表 2.74 兆參數、每 token 啟用 660 億的原生多模態 MoE 模型 M4，透過軟硬體協同設計在非 NVIDIA 晶片上拉高運算使用率，並以多步驟工具使用的 agent 工作流為設計核心。
-- **對你的意義**：文中提到 RL 與評測就占研發總算力 30-40%，且 agent 要在數百輪互動中維持上下文並自我驗證——這正是 AI Engineer 要處理的 context 管理與評估基礎設施，和 DE 的資源排程經驗高度相通。
-- **今天可以做**：花 10 分鐘筆記 MoE 的「總參數 vs 啟用參數」差異，並寫下它對推論成本與記憶體需求的影響。
-- **原文標題**：算力只有 GB300 的 13%，MiniMax 如何讓 M4 在華為晶片上的處理量達到 Kimi K3.1 的 3 倍？
-- `#MoE` `#agent` `#推論效率` `#模型發布`
+- **內容**：國泰人壽把 AI 嵌進業務員平台 NAP 的銷售模組，以 Human-in-the-Loop 串起商機挖掘、拜訪前演練到需求分析的完整作業線。
+- **對你的意義**：這是少數講清楚「Agent 如何嫁接既有企業系統與資料」的中文案例，正好補上 DE 缺乏的產品化視角：模型只是其中一塊，流程拆解與第一線信任才是落地關鍵。
+- **今天可以做**：挑一條你熟悉的業務流程，列出 3 個「AI 準備資料、人做決策」的切入點與各自需要的資料來源。
+- **原文標題**：年度保費成長 30%、成交縮短 5.5 天，國泰人壽如何以 APEX 人機協作模式放大業務價值？
+- `#Agent` `#Human-in-the-Loop` `#企業落地` `#金融`
 
-### [用 Gradio 與 ZeroGPU 打造 PDF 聊天機器人](https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/)
-*Towards Data Science · 2026-12-04 · 相關度 11.94 · 必讀*
+### [Databricks 多租戶系統的公平自適應准入控制](https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems)
+*Databricks Blog · 2026-12-04 · 相關度 5.41 · 必讀*
 
-- **內容**：教學示範以 MiniLM embeddings 做 retrieval-augmented generation，不使用 vector database 也能回答訪客關於營業時間與服務的問題。
-- **對你的意義**：這是最低門檻的 RAG 實作入口，能讓你在一次練習中走完 PDF 解析、chunking、embedding、檢索、生成的全鏈路，建立之後做正式 RAG 的心智模型。
-- **今天可以做**：今天用自家一份 PDF 照做一次，並記錄 chunk 大小改變時回答品質的差異。
-- **原文標題**：Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU
-- `#RAG` `#embedding` `#Gradio` `#實作教學`
+- **內容**：介紹 Databricks 在大規模共享平台上如何做公平且可自適應的 admission control。摘要資訊有限。
+- **對你的意義**：這是你 DE 既有優勢可直接延伸的題目：LLM 推論同樣是昂貴共享資源，租戶配額、排隊與降級策略正是 LLM serving 的核心工程。
+- **今天可以做**：讀完後用 10 分鐘草擬一個 LLM API gateway 的限流設計：per-tenant 配額、優先級、超載降級三件事各怎麼做。
+- **原文標題**：Fair and adaptive admission control for multi-tenant systems
+- `#多租戶` `#系統設計` `#serving` `#限流`
 
-### [單張 4090 用 QLoRA 微調 Qwen 27B](https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/)
-*Towards Data Science · 2026-12-04 · 相關度 9.9 · 必讀*
+### [為何 Softmax 分類器不會說「沒有答案」](https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/)
+*Towards Data Science · 2026-12-05 · 相關度 5.0 · 必讀*
 
-- **內容**：文章說明如何用 QLoRA、gradient checkpointing 與 loss chunking 把 27B 模型微調塞進 24GiB 顯卡，以 2,000 筆 Sonnet 生成的 Blender 腳本訓練一晚，讓可執行腳本數翻倍。
-- **對你的意義**：這是 DE 最缺的 fine-tuning 實戰能力，而且示範了「用強模型合成訓練資料」的 data pipeline 思路——正好是你能發揮既有專長的切入點。
-- **今天可以做**：花 15 分鐘讀懂 QLoRA 的 4-bit 量化 + LoRA adapter 原理，筆記記憶體省在哪三個環節。
-- **原文標題**：QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts
-- `#fine-tuning` `#QLoRA` `#合成資料` `#GPU 記憶體`
+- **內容**：7,537 筆案例的消融實驗顯示，單純 softmax 加門檻只有 61% 正確決策，而有訓練 no-answer 案例的模型可達約 69%。
+- **對你的意義**：這正是 RAG 系統「檢索不到就該拒答」的核心問題：abstain 能力要靠訓練資料與評估設計來造，不是調個 threshold 就好，是 DE 最容易忽略的評估直覺。
+- **今天可以做**：在你的評估集中刻意加入 10 筆「無正確答案」的問題，量測系統的拒答率與誤答率。
+- **原文標題**：Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases
+- `#RAG` `#拒答` `#評估` `#分類`
 
-### [OpenAI：我們如何量測 alignment](https://openai.com/index/how-we-measure-alignment)
-*OpenAI News · 2026-12-03 · 相關度 7.43 · 必讀*
-
-- **內容**：OpenAI 說明以 static evals、訓練與部署期間的監控、以及 adversarial auditing 三種方式量測 alignment，並坦言各自的侷限。
-- **對你的意義**：評估與上線監控是 AI Engineer 最被低估也最難補的能力，而它的骨架跟你熟悉的 data quality 測試與監控高度同構，是你最有優勢的切入角度。
-- **今天可以做**：讀完後畫一張對照表，把三種 alignment 量測法映射到你現行 pipeline 的測試/監控機制。
-- **原文標題**：How we measure alignment
-- `#evaluation` `#LLMOps` `#alignment` `#監控`
-
-### [5 個自動化本機 Ollama 工作流的 Python 腳本](https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows)
-*KDnuggets · 2026-12-04 · 相關度 7.03 · 必讀*
-
-- **內容**：提供五個無外部相依的小型 Python 腳本，用於本機 Ollama：打包筆記、批次續跑 prompt、驗證抽取結果、搜尋筆記、以及模型更換時的 smoke test，每個都會留下可檢視的檔案。
-- **對你的意義**：其中的「批次 prompt」與「輸出結果驗證」「換模型 smoke test」根本就是 DE 的 batch job 與 regression test 思維搬到 LLM，是把你的既有習慣轉成 LLMOps 的最佳練習。
-- **今天可以做**：在本機裝 Ollama 拉一個小模型，實作那支「換模型 smoke test」腳本，比較兩個模型對同組 prompt 的輸出差異。
-- **原文標題**：5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama
-- `#Ollama` `#本地 LLM` `#自動化` `#smoke test`
-
-### [Meta 用 RAG 思路擴展廣告推薦的長期歷史](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/)
-*Engineering at Meta · 2026-12-04 · 相關度 6.74 · 必讀*
-
-- **內容**：Meta 的 Long Memory Search Modeling 把使用者互動歷史當成可索引的集合，將 LLM 的 RAG 檢索技術移植到廣告推薦，以運用更長的行為歷史。
-- **對你的意義**：這篇最能讓你把 DE 專長直接變現：RAG 的本質就是 index/retrieve/rank 的大規模資料系統，Meta 證明這套能力跨得出 LLM 領域，面試時是絕佳的論述素材。
-- **今天可以做**：花 15 分鐘讀完並寫 3 行筆記，對照出你現有特徵管線中哪一段等同 RAG 的 indexing 與 retrieval。
-- **原文標題**：Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
-- `#RAG` `#推薦系統` `#檢索` `#Meta`
-
-## 👀 值得快速瀏覽（5）
+## 👀 值得快速瀏覽（7）
 
 *掃過標題與重點即可*
 
-### [FastFrames：互動式延遲的影片生成](https://machinelearning.apple.com/research/fastframes-video-generation)
-*Apple Machine Learning Research · 2026-12-03 · 相關度 12.33 · 快速瀏覽*
+### [2026 AI 程式碼審查報告：產出暴增、審查成瓶頸](https://techorange.com/2026/12/05/ai-code-review-report/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-04 · 相關度 8.45 · 快速瀏覽*
 
-- **內容**：Apple 提出自迴歸 video diffusion 模型家族 FastFrames，剖析推論管線後發現 VAE decoding 與 KV cache 更新這些常被當成實作細節的操作，其實佔了主要耗時。
-- **對你的意義**：示範了「profile 整條 inference pipeline 再找瓶頸」的方法論，與你在 Spark 作業做效能剖析的思路一致，是 DE 可直接遷移到 LLM serving 的技能。
-- **今天可以做**：用 Python 的 time 或 torch profiler，對你跑過的任一模型推論加上分段計時，練習找出非模型本體的隱藏瓶頸。
-- **原文標題**：FastFrames: Video Generation at Interactive Latency
-- `#inference 優化` `#KV cache` `#diffusion` `#Apple`
+- **內容**：LeadDev 訪談 377 位工程師，95% 組織已導入 AI 開發工具，但僅 26% 完全看懂自己審查的 AI 程式碼，56% 認為更難維護。
+- **對你的意義**：AI Engineer 的日常就是大量用 Claude Code／Copilot 產碼，這份報告點出可驗證性與維護成本的風險，也是你未來主導 AI 導入時要回答的治理問題。
+- **今天可以做**：為自己定一條規則（例如 AI 產出的 PR 必須附測試與一段自述邏輯），今天就套用在一次 commit 上。
+- **原文標題**：【2026 AI 程式碼審查報告】僅 26% 工程師完全看懂自己審查的 AI 程式碼，56% 認為它們更難維護
+- `#AI coding` `#code review` `#工程治理`
 
-### [Mistral 推物理基礎模型 Crashtral](https://techorange.com/2026/12/04/mistral-crashtral-crash-simulation/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-04 · 相關度 10.88 · 快速瀏覽*
+### [DeepSeek 為開放權重劃風險紅線](https://techorange.com/2026/12/04/deepseek-could-limit-most-powerful-models-citing-cyberattacks/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-04 · 相關度 7.18 · 快速瀏覽*
 
-- **內容**：Mistral 發表首款物理基礎模型 Crashtral，以 8 款車、超過 4 萬次 FEA 碰撞模擬預訓練（最大 15 億參數），可在幾秒內達毫米級精度預測車體變形。
-- **對你的意義**：展示「用模擬資料建訓練集」的資料工程價值，以及多任務共訓優於單任務專用模型的實證（誤差降低 2.7%/4.8%），提醒你訓練資料策展本身就是 AI Engineer 的核心工作。
-- **今天可以做**：花 10 分鐘思考並寫下：你手上哪一類數值型管線資料，有機會被訓練成取代昂貴計算的 surrogate model。
-- **原文標題**：整車碰撞預測從數小時縮到幾秒？Mistral 推實體 AI 模型 Crashtral，Stellantis 已用自家資料評估
-- `#physical AI` `#foundation model` `#訓練資料` `#Mistral`
+- **內容**：DeepSeek 公布系統性風險政策，將風險分四大領域三個等級，若最先進模型能力超過門檻且安全餘裕不足，可能不再開放下載。
+- **對你的意義**：開源權重模型是你做本地部署與 fine-tuning 的主要選項，供給政策一變會影響技術選型；同時這套分級評估方法也是 model evaluation 的實務範本。
+- **今天可以做**：花 10 分鐘看它的風險分級邏輯，並把「能力評估 → 發佈決策」這個框架改寫成你自己 LLM 上線前的 checklist 草稿。
+- **原文標題**：DeepSeek 為開放權重劃下風險紅線，最先進模型未來可能不開放下載
+- `#open-weight` `#model governance` `#評估`
 
-### [科技早餐：中國三巨頭加碼國產 AI 晶片](https://techorange.com/2026/12/04/china-ai-chips-openai-cybersecurity-test/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-03 · 相關度 10.46 · 快速瀏覽*
+### [Commitment tuning：不用標註推理過程訓練推理模型](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/)
+*Google Research Blog · 2026-12-04 · 相關度 5.36 · 快速瀏覽*
 
-- **內容**：Reuters 報導騰訊、阿里、字節調整 2027 年算力採購預算轉向國產晶片；另 OpenAI 模型最快 5 小時 18 分完成英國 AISI 最難的模擬企業網路資安測試。
-- **對你的意義**：算力供應鏈與模型資安能力會直接影響你未來選型（API vs 自架）與企業導入的合規要求，屬於面試時能展現產業視野的背景知識。
-- **今天可以做**：快速掃過，記下「AI 模型資安評測」這個關鍵字，之後查 AISI 的評測框架。
-- **原文標題**：【科技早餐】中國科技三巨頭傳加碼國產 AI 晶片！OpenAI 最快約 5 小時完成英國最難資安測試
-- `#產業動態` `#AI 晶片` `#資安評測`
+- **內容**：Google Research 提出 commitment tuning，在沒有人工標註 rationale 的情況下訓練推理模型。摘要資訊有限，需看原文細節。
+- **對你的意義**：推理模型的訓練資料成本是落地瓶頸，了解免標註做法能讓你在評估「要不要自己 fine-tune」時有更準確的判斷。
+- **今天可以做**：開原文讀方法段 10 分鐘，記下它用什麼訊號取代人工 rationale 標註。
+- **原文標題**：Commitment tuning: Training reasoning models without annotated rationales
+- `#reasoning` `#fine-tuning` `#Google Research`
 
-### [用 Genie Code 建立端到端 ML 工作流](https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code)
-*Databricks Blog · 2026-12-03 · 相關度 6.83 · 快速瀏覽*
+### [Simon Willison 談 Python 3.15 與 Datasette Agent](https://simonwillison.net/2026/Dec/4/talk-python/)
+*Simon Willison's Weblog · 2026-12-04 · 相關度 5.32 · 快速瀏覽*
 
-- **內容**：Databricks 指出建模只是 ML 上線的一部分，介紹以 Genie Code 串起端到端 ML 工作流。摘要資訊有限。
-- **對你的意義**：對照你熟悉的 Airflow 編排，可觀察平台廠如何把 ML 生命週期（訓練、註冊、部署、監控）產品化，有助建立 MLOps 全貌。
-- **今天可以做**：快速掃標題與章節，記下 ML 上線流程中你目前還沒接觸過的環節名稱。
-- **原文標題**：Build end-to-end ML workflows with Genie Code
-- `#MLOps` `#Databricks` `#工作流編排`
+- **內容**：Simon Willison 上 Talk Python podcast，聊 Datasette Lite、Datasette Agent 以及為何 Python 3.15 讓他能開始用 3.11。
+- **對你的意義**：Datasette Agent 是「讓 LLM 查詢結構化資料」的典型案例，和你 SQL／資料管線背景高度互補，是 DE 轉 AI 最順的切入主題。
+- **今天可以做**：花 15 分鐘看 Datasette Agent 的 repo 或文件，記下它如何把 SQL 查詢安全地交給 LLM 執行。
+- **原文標題**：Talk Python: Hello Python 3.15, now we can use 3.11
+- `#Datasette` `#text-to-SQL` `#Agent` `#Python`
 
-### [Next-Concept Modeling 可能顛覆 LLM？](https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever)
-*KDnuggets · 2026-12-04 · 相關度 6.54 · 快速瀏覽*
+### [監控組織內 AWS Quick 與 Kiro 的使用狀況](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/)
+*AWS Machine Learning Blog · 2026-12-04 · 相關度 5.06 · 快速瀏覽*
 
-- **內容**：介紹 Next-Concept Modeling（NCM）這種由粗到細的文字生成路線，宣稱可帶來更快推論與更低成本，挑戰傳統 next-token LLM 與 diffusion 模型。
-- **對你的意義**：幫你跳脫「LLM 只能 next-token」的框架，理解生成範式與推論成本之間的關係，但目前仍屬前瞻概念，不影響近期實作。
-- **今天可以做**：快速掃過，記下 NCM 與 next-token prediction 的一句話差異即可。
-- **原文標題**：Forget LLMs: Next-Concept Modeling Could Change AI Forever
-- `#研究趨勢` `#生成範式` `#推論成本`
+- **內容**：說明如何設定四組原生 usage dataset，追蹤誰在用 Quick／Kiro、用了多少、agent hours 花在哪，並用自然語言查詢與權限控管。
+- **對你的意義**：agent hours 的計量與歸因，就是 LLMOps 的成本可觀測性；這塊和你做資料管線 metrics 的經驗可直接對接。
+- **今天可以做**：對照這篇的欄位設計，列出你若要監控自家 LLM Agent 需要哪 5 個指標（token、latency、成本、失敗率、人工介入率）。
+- **原文標題**：Monitor AWS Quick and Kiro usage and adoption across your organization
+- `#LLMOps` `#可觀測性` `#成本監控` `#AWS`
 
-## 🗂️ 存起來參考（3）
+### [年底前值得一試的 12 個 Python 套件](https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end)
+*KDnuggets · 2026-12-05 · 相關度 5.0 · 快速瀏覽*
+
+- **內容**：KDnuggets 盤點近三個月值得關注的 12 個 Python 新套件，涵蓋資料、AI agents 與開發者工具。
+- **對你的意義**：快速補齊 AI agent 生態的工具地圖，對剛切入 LLM 開發的 DE 來說是省時的選型參考。
+- **今天可以做**：掃過清單，挑其中 1 個 agent 相關套件，花 15 分鐘跑出官方的 hello world 範例。
+- **原文標題**：12 Python Libraries You Need to Try by Year End
+- `#Python` `#工具` `#agent 生態`
+
+### [夥伴如何在 Azure Databricks 使用 Lakebase Postgres 分支](https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks)
+*Databricks Blog · 2026-12-04 · 相關度 4.43 · 快速瀏覽*
+
+- **內容**：介紹 Lakebase 的 Postgres branching 讓合作夥伴能在真實客戶資料上安全地建置與除錯 AI agent。摘要資訊有限。
+- **對你的意義**：把資料庫分支（類 Git）用在 agent 開發，等於替 LLM 系統建立可重現的測試環境，是你從 DE 經驗延伸到 AI 測試基建的絕佳切入點。
+- **今天可以做**：讀完後寫 5 句筆記：若要讓 agent 在近似正式資料的環境做回歸測試，你的現有資料平台需要補哪些能力。
+- **原文標題**：How partners use Lakebase Postgres branching on Azure Databricks
+- `#Databricks` `#Lakebase` `#agent 測試` `#資料基礎建設`
+
+## 🗂️ 存起來參考（4）
 
 *之後需要時再回頭看*
 
-### [在 GCP 上讀取 Unity Catalog Iceberg 表](https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp)
-*Databricks Blog · 2026-12-04 · 相關度 9.07 · 存參考*
+### [黃仁勳國會作證：晶片外流責任歸屬爭議](https://techorange.com/2026/12/04/nvidia-huang-senate-chip-smuggling/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-04 · 相關度 7.71 · 存參考*
 
-- **內容**：Databricks 說明 Unity Catalog 託管的 Iceberg 表採標準 Apache Iceberg metadata 與 Parquet，可在 GCP 上被外部引擎讀取。摘要資訊有限。
-- **對你的意義**：屬於你既有 DE 強項的延伸，開放表格式是未來 AI 資料層（含 RAG 語料來源）的基礎，但對轉職能力落差幫助較小。
-- **今天可以做**：存起來，待你需要設計 AI 應用的資料來源層時再回頭看 Iceberg 的 catalog 互通設計。
-- **原文標題**：How to read Unity Catalog Iceberg tables on GCP
-- `#Iceberg` `#Unity Catalog` `#資料平台`
+- **內容**：NVIDIA 執行長在參議院聽證會承認有搭載其晶片的電腦被走私，但主張外流發生在下游「客戶的客戶的客戶」，兩黨參議員質疑其法遵責任。
+- **對你的意義**：屬於產業地緣政治背景知識，影響未來 GPU 供給與雲端推論成本，但對你日常的 RAG／Agent 技能建構沒有直接幫助。
+- **今天可以做**：用 3 分鐘掃過，記下「GPU 出口管制趨嚴」這個變數，之後評估自建 vs API 推論成本時納入考量。
+- **原文標題**：黃仁勳稱 NVIDIA 晶片外流發生在「客戶的客戶的客戶」，兩黨參議員追問法遵責任
+- `#NVIDIA` `#出口管制` `#產業動態`
 
-### [廣告科技資料協作的工具選擇指南](https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration)
-*Databricks Blog · 2026-12-03 · 相關度 8.7 · 存參考*
+### [Robust PCA 不能只看共變異數](https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/)
+*Towards Data Science · 2026-12-05 · 相關度 6.12 · 存參考*
 
-- **內容**：Databricks 談資料協作情境下 clean room 等工具的選型實務。摘要資訊有限。
-- **對你的意義**：跟 LLM 能力無直接關聯，但資料隱私與 clean room 概念在企業導入 AI 時會成為合規前提，值得知道名詞。
-- **今天可以做**：存檔，只需記下 data clean room 這個關鍵字即可。
-- **原文標題**：Reaching for the right tool: A practitioner's guide to ad-tech data collaboration
-- `#data clean room` `#隱私` `#ad-tech`
+- **內容**：以 2026 年 infinity-Wasserstein PCA 論文為例，說明平均絕對距離而非僅變異數決定最壞情況的擬合，0.25 度誤差就可能翻轉主軸。
+- **對你的意義**：對 DE 轉 AI Engineer 的優先序偏低，但若你要處理 embedding 降維或向量異常值，理解最壞情況穩健性有幫助。
+- **今天可以做**：收藏即可；若今天有空，只讀結論段並記下「outlier 對降維結果的影響需用 robust 指標檢查」。
+- **原文標題**：Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line
+- `#PCA` `#穩健統計` `#降維`
 
-### [AI 能破解加密嗎？拆解 Anthropic 的後量子研究](https://www.analyticsvidhya.com/blog/2026/12/can-ai-break-encryption/)
-*Analytics Vidhya · 2026-12-04 · 相關度 5.06 · 存參考*
+### [OpenAI 擴大對加州公部門的 AI 存取](https://openai.com/index/expanding-ai-access-california-government)
+*OpenAI News · 2026-12-04 · 相關度 5.9 · 存參考*
 
-- **內容**：文章說明 Anthropic 的 AI 輔助研究提出了研究某些後量子密碼問題的理論途徑，但並未展示實際破解；同時業界正加速轉向後量子加密。
-- **對你的意義**：與日常 LLM 應用開發關聯較低，但示範了「AI 作為數學研究助手」的能力邊界，有助你在溝通時區分理論成果與可用成果。
-- **今天可以做**：存檔備查，只需記住「理論途徑 ≠ 實際破解」這個判讀原則。
-- **原文標題**：Can AI Break Encryption? Anthropic’s Post-Quantum Research Explained
-- `#AI for science` `#密碼學` `#Anthropic`
+- **內容**：符合資格的加州州與地方機關可取得免平台月費、用量五折的 ChatGPT Enterprise。摘要資訊有限。
+- **對你的意義**：反映企業／公部門 LLM 採購正在規模化，是你理解 AI Engineer 需求來源的市場訊號，但技術含量低。
+- **今天可以做**：略讀標題即可，記下「公部門／大型組織導入是未來職缺來源」這一點。
+- **原文標題**：Expanding AI access for California’s public servants
+- `#產業動態` `#企業採用`
+
+### [Apple CoRe：理解與生成共用的上下文表示](https://machinelearning.apple.com/research/core-contextual-representations)
+*Apple Machine Learning Research · 2026-12-05 · 相關度 5.49 · 存參考*
+
+- **內容**：Apple 提出 CoRe，從零訓練 383M 參數模型，讓圖像與文字各自形成同時服務理解與生成的上下文表示，COCO-30K FID 達 10.10。
+- **對你的意義**：展示 representation 設計如何同時支撐檢索式理解與生成，概念上與 RAG 的 embedding 空間設計相通，可擴充你對多模態系統的認知。
+- **今天可以做**：只讀 abstract 與結果表，寫下一句話回答：統一表示相比 contrastive-only 的取捨是什麼。
+- **原文標題**：CoRe: Jointly Learning Contextual Representations for Understanding and Generation
+- `#多模態` `#representation` `#研究`
 
 ## 🎯 今天的 30 分鐘學習計畫
 
-1. 先讀 OpenAI〈How we measure alignment〉，用 15 分鐘畫一張對照表：把 static evals / 線上監控 / adversarial auditing 分別對應到你 pipeline 裡的 unit test / data quality 監控 / 異常注入測試，這是 DE 轉 AI Engineer 最短的橋。
-2. 照 Towards Data Science 的 Gradio + ZeroGPU PDF Chatbot 教學，花 10-15 分鐘用自家一份 PDF 跑出一個「無 vector DB」的最小 RAG，親手感受 chunking 與 embedding 檢索的行為。
-3. 掃過 Meta Long Memory Search 那篇，寫下 3 行筆記：RAG 的 index/retrieve/rank 三段如何對應你現有的批次特徵管線，並想一個自家資料可做的檢索式應用點。
+1. 先讀 [13] no-answer / abstain 那篇，並把你現有的 RAG 或分類構想補上「無答案」類別與評估指標（含拒答正確率），寫成一頁筆記。
+2. 花 10 分鐘讀 [1] 國泰 APEX，用它的 Human-in-the-Loop 與模組拆解方式，畫出一張你自己公司某條流程的 Agent 介入點草圖（AI 做準備、人做判斷）。
+3. 掃 [2] AI code review 報告與 [8] admission control，整理出「AI 產出暴增後需要哪些守門機制」的清單，對照你熟悉的 Airflow/Spark 資源配額經驗找共通點。
 
 ---
 
-掃描 63 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 3、Databricks Blog × 3、Towards Data Science × 2、KDnuggets × 2、Apple Machine Learning Research × 1、OpenAI News × 1、Engineering at Meta × 1、Analytics Vidhya × 1
+掃描 37 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 4、Towards Data Science × 2、Databricks Blog × 2、OpenAI News × 1、Apple Machine Learning Research × 1、Google Research Blog × 1、Simon Willison's Weblog × 1、AWS Machine Learning Blog × 1、KDnuggets × 1
 
 > ⚠️ [Uber Engineering Blog](https://www.uber.com/en-US/blog/engineering/)：官方無 RSS（robots.txt 禁止 API 抓取），請人工瀏覽；同性質內容已由 Netflix / Meta / Pinterest / Airbnb 工程部落格補上。
 
-*由 ai-data-digest 於 2026-12-05 06:04 自動產生 · 摘要引擎：Claude（claude-opus-5）*
+*由 ai-data-digest 於 2026-12-06 05:57 自動產生 · 摘要引擎：Claude（claude-opus-5）*

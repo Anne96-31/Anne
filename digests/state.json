@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:05:27+08:00",
+ "updated": "2026-12-06T05:59:01+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -701,6 +701,20 @@
   "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code": "2026-12-05",
   "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": "2026-12-05",
   "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever": "2026-12-05",
-  "https://www.analyticsvidhya.com/blog/2026/12/can-ai-break-encryption": "2026-12-05"
+  "https://www.analyticsvidhya.com/blog/2026/12/can-ai-break-encryption": "2026-12-05",
+  "https://techorange.com/2026/12/04/cathaylife-apex-nap-agenticai": "2026-12-06",
+  "https://techorange.com/2026/12/05/ai-code-review-report": "2026-12-06",
+  "https://techorange.com/2026/12/04/nvidia-huang-senate-chip-smuggling": "2026-12-06",
+  "https://techorange.com/2026/12/04/deepseek-could-limit-most-powerful-models-citing-cyberattacks": "2026-12-06",
+  "https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line": "2026-12-06",
+  "https://openai.com/index/expanding-ai-access-california-government": "2026-12-06",
+  "https://machinelearning.apple.com/research/core-contextual-representations": "2026-12-06",
+  "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems": "2026-12-06",
+  "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": "2026-12-06",
+  "https://simonwillison.net/2026/Dec/4/talk-python": "2026-12-06",
+  "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization": "2026-12-06",
+  "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end": "2026-12-06",
+  "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases": "2026-12-06",
+  "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks": "2026-12-06"
  }
 }
