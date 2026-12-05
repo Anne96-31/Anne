@@ -1,4 +1,4 @@
-# 📈 台股每日投資日報 — 2026-12-05
+# 📈 台股每日投資日報 — 2026-12-06
 
 價格資料日：**2026-12-04**｜掃描 800 檔高流動性上市櫃股票｜入選 **96** 檔
 
@@ -8,21 +8,21 @@
 
 | 指標 | 最新 | 日漲跌 | 5日漲跌 | 資料日 |
 |---|---:|---:|---:|---|
-| 台股加權指數 | 42,043.09 | 🔺 +1.92% | 🔺 +7.38% | 12/03 |
+| 台股加權指數 | 40,963.46 | 🔻 -2.57% | 🔺 +4.21% | 12/04 |
 | 台積電 ADR | 358.41 | 🔻 -4.69% | 🔺 +1.43% | 12/04 |
 | 費城半導體 | 9,362.48 | 🔻 -6.40% | 🔺 +1.91% | 12/04 |
 | 那斯達克 | 24,186.78 | 🔻 -2.37% | 🔺 +0.24% | 12/04 |
 | 標普 500 | 7,297.07 | 🔻 -1.47% | 🔻 -0.01% | 12/04 |
 | 道瓊工業 | 50,760.79 | 🔻 -0.77% | 🔻 -0.03% | 12/04 |
-| 日經 225 | 61,609.90 | 🔺 +1.61% | 🔺 +7.15% | 12/03 |
-| 韓國 KOSPI | 5,518.27 | 🔺 +3.17% | 🔺 +17.13% | 12/03 |
-| 上證指數 | 3,664.02 | 🔻 -0.10% | 🔺 +5.38% | 12/03 |
+| 日經 225 | 59,944.73 | 🔻 -2.70% | 🔺 +2.10% | 12/04 |
+| 韓國 KOSPI | 5,241.55 | 🔻 -5.01% | 🔺 +6.63% | 12/04 |
+| 上證指數 | 3,618.69 | 🔻 -1.24% | 🔺 +0.34% | 12/04 |
 | VIX 恐慌指數 | 21.67 | 🔺 +17.39% | 🔻 -8.99% | 12/04 |
 | 美國 10 年債殖利率 | 5.02 | 🔻 -1.06% | 🔺 +1.74% | 12/04 |
-| 美元指數 | 104.94 | 🔻 -0.09% | 🔺 +0.90% | 12/04 |
-| 美元/新台幣 | 33.04 | 🔺 +0.23% | 🔺 +0.37% | 12/04 |
-| WTI 原油 | 83.07 | 🔻 -1.53% | 🔻 -0.01% | 12/04 |
-| 黃金 | 3,820.10 | 🔺 +1.30% | 🔺 +4.96% | 12/04 |
+| 美元指數 | 104.90 | 🔻 -0.13% | 🔺 +0.86% | 12/04 |
+| 美元/新台幣 | 32.92 | 🔻 -0.14% | 🔺 +0.00% | 12/04 |
+| WTI 原油 | 83.15 | 🔻 -1.43% | 🔺 +0.08% | 12/04 |
+| 黃金 | 3,783.30 | 🔺 +0.33% | 🔺 +3.95% | 12/04 |
 
 ## 2. 三大法人買賣超（上市）
 
@@ -106,47 +106,47 @@
 
 ### 🇹🇼 台股盤勢與法人動向
 
-- [憂美出口管制緊箍咒 台股週五重挫 1079 點失守 4.1 萬關卡](https://tw.stock.yahoo.com/news/%E6%86%82%E7%BE%8E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E7%B7%8A%E7%AE%8D%E5%92%92-%E5%8F%B0%E8%82%A1%E9%80%B1%E4%BA%94%E9%87%8D%E6%8C%AB-1079-%E9%BB%9E%E5%A4%B1%E5%AE%88-4-234641899.html) `12/05 07:46`
-- [台股盤前／輝達挫近8%費半崩6.4%！台積電盤後下跌12元　台股週一拼止跌](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E6%8C%AB%E8%BF%918-%E8%B2%BB%E5%8D%8A%E5%B4%A96-4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%9B%A4%E5%BE%8C%E4%B8%8B%E8%B7%8C12%E5%85%83-232600867.html) `12/05 07:26`
-- [友達ADR4日下跌0.439美元跌幅5.50%折台股24.87元](https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr4%E6%97%A5%E4%B8%8B%E8%B7%8C0-439%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%855-50-%E6%8A%98%E5%8F%B0%E8%82%A124-87%E5%85%83-232141015.html) `12/05 07:21`
-- [中華電信ADR4日上漲0.52美元漲幅1.07%折台股162.30元](https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1adr4%E6%97%A5%E4%B8%8A%E6%BC%B20-52%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%851-07-%E6%8A%98%E5%8F%B0%E8%82%A1162-30%E5%85%83-232137369.html) `12/05 07:21`
-- [聯電ADR4日下跌0.63美元跌幅4.35%折台股91.29元](https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr4%E6%97%A5%E4%B8%8B%E8%B7%8C0-63%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%854-35-%E6%8A%98%E5%8F%B0%E8%82%A191-29%E5%85%83-232135479.html) `12/05 07:21`
-- [台積電ADR4日下跌17.64美元跌幅4.69%折台股2364.14元](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr4%E6%97%A5%E4%B8%8B%E8%B7%8C17-64%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%854-69-%E6%8A%98%E5%8F%B0%E8%82%A12364-14%E5%85%83-232133386.html) `12/05 07:21`
-- [台股年底行情看三道關卡！從記憶體到低軌衛星五大族群等買盤驗證- 證券 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaMnU0bHhucWFWWVhpVzNvLWJWYmZmQXhNU2RRWFdCN3JqRGlpUGRhaGtrVHR6UVMySEphUUo4OWZ0Ri1iR0NTQVZQQ01yYWsta0Y0WDdFN2VnTDMySFU4?oc=5) — 工商時報 `12/05 07:12`
-- [黃仁勳缺席台積電亞利桑那擴建典禮仍發聲　喊AI是美國再工業化良機：一切才剛開始](https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%BC%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E6%93%B4%E5%BB%BA%E5%85%B8%E7%A6%AE%E4%BB%8D%E7%99%BC%E8%81%B2-%E5%96%8Aai%E6%98%AF%E7%BE%8E%E5%9C%8B%E5%86%8D%E5%B7%A5%E6%A5%AD%E5%8C%96%E8%89%AF%E6%A9%9F-%E5%88%87%E6%89%8D%E5%89%9B%E9%96%8B%E5%A7%8B-230400480.html) `12/05 07:04`
+- [台股籌碼大換手真相只有一個| 雜誌 - UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE92R3hKZ1VkTk5fRlRUUU5sdFFBQjRuNTJYNWhLRGk2ZGxJTHVfaXVCZW1CQzRBMHA5ejhoR21wdDJqVHUxaHdzbTdNSUE4RE5Z?oc=5) — UDN `12/06 07:41`
+- [台積電亞利桑那五期動土！川普喊投資3650億美元　官方澄清](https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E4%BA%94%E6%9C%9F%E5%8B%95%E5%9C%9F-%E5%B7%9D%E6%99%AE%E5%96%8A%E6%8A%95%E8%B3%873650%E5%84%84%E7%BE%8E%E5%85%83-%E5%AE%98%E6%96%B9%E6%BE%84%E6%B8%85-232708802.html) `12/06 07:27`
+- [【黃天鵝風暴】川普又TACO？黃仁勳聽證會「只是開始」　法人揭台股下周攻防點位、選股策略](https://tw.news.yahoo.com/%E9%BB%83%E5%A4%A9%E9%B5%9D%E9%A2%A8%E6%9A%B4-%E5%B7%9D%E6%99%AE%E5%8F%88taco-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83-%E5%8F%AA%E6%98%AF%E9%96%8B%E5%A7%8B-%E6%B3%95%E4%BA%BA%E6%8F%AD%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8%E6%94%BB%E9%98%B2%E9%BB%9E%E4%BD%8D-230000330.html) `12/06 07:00`
+- [台積電亞利桑那州廠動土 在美茁壯五大挑戰](https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%BB%A0%E5%8B%95%E5%9C%9F-%E5%9C%A8%E7%BE%8E%E8%8C%81%E5%A3%AF%E4%BA%94%E5%A4%A7%E6%8C%91%E6%88%B0-225136262.html) `12/06 06:51`
+- [台積電董座魏哲家：沒有多餘晶圓了 幽默點名 ASML 、應材等給足設備](https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%91%A3%E5%BA%A7%E9%AD%8F%E5%93%B2%E5%AE%B6-%E6%B2%92%E6%9C%89%E5%A4%9A%E9%A4%98%E6%99%B6%E5%9C%93%E4%BA%86-%E5%B9%BD%E9%BB%98%E9%BB%9E%E5%90%8D-asml-%E6%87%89%E6%9D%90%E7%AD%89%E7%B5%A6%E8%B6%B3%E8%A8%AD%E5%82%99-225136810.html) `12/06 06:51`
+- [台灣企業第一家！鴻海前11月營收站上10兆 本季有望寫季增、年增佳績](https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%E7%AC%AC-%E5%AE%B6-%E9%B4%BB%E6%B5%B7%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E7%AB%99%E4%B8%8A10%E5%85%86-%E6%9C%AC%E5%AD%A3%E6%9C%89%E6%9C%9B%E5%AF%AB%E5%AD%A3%E5%A2%9E-%E5%B9%B4%E5%A2%9E%E4%BD%B3%E7%B8%BE-225136707.html) `12/06 06:51`
+- [費半指數重挫免驚！投信：台股逢低都是買點](https://tw.news.yahoo.com/%E8%B2%BB%E5%8D%8A%E6%8C%87%E6%95%B8%E9%87%8D%E6%8C%AB%E5%85%8D%E9%A9%9A-%E6%8A%95%E4%BF%A1-%E5%8F%B0%E8%82%A1%E9%80%A2%E4%BD%8E%E9%83%BD%E6%98%AF%E8%B2%B7%E9%BB%9E-224928845.html) `12/06 06:49`
+- [台積電12月10日除息秀 外界關注能否第24度當日達陣](https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB12%E6%9C%8810%E6%97%A5%E9%99%A4%E6%81%AF%E7%A7%80-%E5%A4%96%E7%95%8C%E9%97%9C%E6%B3%A8%E8%83%BD%E5%90%A6%E7%AC%AC24%E5%BA%A6%E7%95%B6%E6%97%A5%E9%81%94%E9%99%A3-224606161.html) `12/06 06:46`
 
 ### 🔬 產業趨勢：半導體 / AI / 電子供應鏈
 
-- [川普宣稱對美投資承諾「追加1千億美元」 台積電澄清目前總額仍為2650億 - Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sWFppSXZGRmRQMU92dGt2X1I0YmVwYnE0QmR0NUxkWU84M2dYTFRLREx0RUQxeWlUMVotYk9yamxNVkdWTHZmV0pMOVpOeE9CVVo2bTRuaVR3SkU?oc=5) — Newtalk新聞 `12/05 07:42`
-- [台積電再加碼美國1,000億美元投資，總額達3,650億美元，川普稱第五座晶圓廠將生產1.4nm晶片 - XFastest News](https://news.google.com/rss/articles/CBMihgJBVV95cUxQY29HdnFpdy11ampZaHJibl91T1paMUcwRFNzb1kyUmdXTFVZTDVHcmNoM09PME9KLXRxTzRXZXZqcHJkbEs1b05CMW05c3FiNmUzMlBKTlFodmg0dVp5RUJORjlwMHh4ZVB5VWQxM3Bsdnk3UnROa0VlZGl6cDlTUFJNemlUcHVHdVF1MDRaRFV0UVoyb1FETE5YWlBQcndObEJuMTAwRnVQbklGN0lMUnV0azRkM1NVWmJSRG5lSk5iREtLb3ZJTjlLRl9tbUhEbkJYelZ1M2w5YkN2bUwxNlRCZE4tYjBxdU5TYnBvX3JmVGRyVS03Y2tvNTlYeEV1VmdiMnBR?oc=5) — XFastest News `12/05 07:36`
-- [「台積電美國投資」再加碼1000億美元！總額達3650億、川普出席動土 - TEEPR 亮新聞](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPYzVGQnZQbDdaQURBWDlkdGl4RHRPRkNIai1PUFRZSGxjVXppVWFVZzYtR3g5XzNydEtrblZHd1BMWnd2OUM2azFPY3RlQkRTaTBBQUwzOUJZS3VZemR1YU1oeHBEOHE5amhpYWg1RUJfaGl0aWZIZmFOLTAta0NVdFY0RnBYdXFSbWVtaVdpMUhsbk9ob3pMeXRrLWs3RVIxa0ltR2FzZnRQRUlweHRQRjd3Q28tUkpWOXF5TW03WGw1RGtvdWJDYnVKVUtubXNJUV9aTUdzLUk3YXlUQ0ZSYUhQeF9CVHQ0X1VMUk5MNTl0amgxanZtelcxcTJyanJ1UkRSd3ZlY25HamRfQnRDc2hWcjJQaDFjdHlmblE4c1RLVzhNbFFUMXVDdFdfNHJZUGxVQVNiYWQxbE90RUdZUkZUSklXQWdKcGZ6TS16dlZueVNhaWc?oc=5) — TEEPR 亮新聞 `12/05 07:29`
-- [台股盤前／輝達挫近8%費半崩6.4%！台積電盤後下跌12元 台股週一拼止跌 - Yahoo新聞](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPeEEwN0pVNnF3QnNSMDZXT2xqT3hOTmZQbFgweVdBWm9GdGZFUDBfLVNTU3l4LWlSZS1HU2RkdXUtQ0ZQN2puUE9EZ21ZZHVGclAzellGcXZQQVZVZGZDYzVfVTBXcWpRckFqUy1PWWQ3cXN3SXNmblNILVd1WlJ6aXVjM0RNTVZ1bG1KcnB0Si05bzdCV3daN2REdTF3eWcxWlZ2cWVvaUhKd25iallBTERLU1NseHlRZ2hYUFFZekt3S2hKQ2xadGpOdFA4emlhS1ROaklEd0xRa3BaWVFhc3JITWYtYmFzcW15XzB6WkgyTWwyNEg5M2pweDQ1LVFQUGxBT1NYaGs1Sl9YdHZzUU1hZFBaampaLTg2bHlaX3doeUNVN2MyaW9RLWsxcENHNkVvdF9Sc0VROEEtRGlxbFAzRQ?oc=5) — Yahoo新聞 `12/05 07:26`
-- [魏哲家與川普並肩拿鏟！台積電鳳凰城第五座晶圓廠動土魏哲家笑催設備商交貨，川普想帶走金鏟子 - 放言Fount Media](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zV05hV1B3TnlXRmRUWFR5XzlBRGprbzVwWVhkTTJscUN1el9GYTF4V00wOXNZR256bE94YXdWV1VfYVQxQzNkWUs0dHAxY0xvUkE?oc=5) — 放言Fount Media `12/05 07:24`
-- [早安世界》台積電獲准赴日投資18.8億美元與Sony合攻影像感測器| 生活 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JbHZBMjZJb1kwOVAzclUtN1hqWjZkOElESVVmZk8zZVVZSmxybktWRXMyRFhzLXFIMUJnNVdLREZqRFBaX3dwYWU1ZS1vQWNmMEVjX3Y3dlNqaGMyMVRJ?oc=5) — 中央社 CNA `12/05 07:22`
-- [【美股盤勢】輝達延交10-Q急跌，半導體卻逆勢大反攻（2026.12.05） - CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxNYm1fRXJ5T0xBRjdSU2h1NndFeXZxV1NQbERRdlhVNUJ3bHlRSDl1TEtfbUhQS1pDM1V1U0c2dDZQNV80RURlRFlkSm5zQnFsd2dFR0pXRnlDcEtadl9qMDdHU2hRMmdwMzV6T1UyMzlRdEhiSE4tOTJxc2twTjhkNURTMWVBUWp5SG5iSmJn?oc=5) — CMoney投資網誌 `12/05 07:04`
-- [川普訪台積電亞利桑那廠！盛讚投資規模勝五大建設　德州也會有？ - NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE81emNXdFhPU1pQZm5oS243MlJITUpBU1oyc3ozb2lyVDhrNXNUdzRiRzhNOXVJQ3YwVnF6MlB3TWxwb29QeVUzcU4yT0vSAVJBVV95cUxPNWV0TGItQXpEWER6WlVoV0c4M0xWWWt2dS04aUIza0RQTXJKbklxTlBfOEtTNTZPaXAwc01BcTRGQ2JrbmFpNEZaVjhEQXhyTjZ3?oc=5) — NOWnews今日新聞 `12/05 07:04`
+- [輝達出口管制再升級！嚴查台灣AI伺服器供應鏈「2大廠」傳暫停出貨 - Yahoo股市](https://news.google.com/rss/articles/CBMimwNBVV95cUxPXzM2SXBTOEl1WjNVaHk5dTNYMF85MHNmWURkUFVKNG01WmNEYjRXanpiNXhGelFMMkVUZnluaVBXd25ENVZTWEYwSTRtVWN2YTkxR3NGSDZwVnJJOXpRcW1pbkRRLUx6b3QxNVdGNC1wZnEtdkZXS1NNMVVhMFJia0ZBX1Y4SGFfRkZLNVBRSnNFMmJNNWZyb1RvT1BkdEhlcVZ4Y3lrUzQwVmVYNGVoVmw2UC01LS1yckxDVXhDMnZDT3JxVDhiMmpxYTJ1ZnRmUGRsZFBEZExfZ19QdmF3TEIzVGlYb2VhRkZ3OTdTczZMUEpLa2liN0l1Q1drcWxLNDZhc3RpTVlsNHJsVVZUUWVsSGdjV2lnWFBfNjhhaUdHcnRYMFJEdl9WeHV2THVmUFlFeFFSVnFmQmtxMU1TUnRWalJCcmlESkNUZGIxdlF5dy15aFkzMmZVTlh3TmI1OXNuLVRnbkFUcUFQRTR4MDVvMXR6X252am9DMllES1VRZzg1T3AtZFFodUt4Vk1wSU11V3lwU0c2Skk?oc=5) — Yahoo股市 `12/06 07:30`
+- [首爾半導體推出 WICOP Pixel 技術！LCD 亮度衝上 OLED 三倍、 壽命翻倍搶攻高階電視 - T客邦](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjU0Y0Q4MUN4dk1Jc2VCUmxqT3pveHU4eld5aEVSMjNxak1KUFJQQzRsUEhJRlVzSlBYSEZENHRUU29nQTFqYXA1UEhDVnp0N21fWkVsR2k4VlVZZnhpVUo4NTdZZ1Z3YThFZ0ktS243VFRFVC1hXzh1SGxSOWhNT2tobUw?oc=5) — T客邦 `12/06 07:30`
+- [台積電亞利桑那五期動土！川普喊投資3650億美元 官方澄清 - Yahoo股市](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNblh1dDduT0hYUVZyUDZtbGp3ZkRkX3pEVTU3Vll1aDdjUk5KZ0RtVHc1OTBJYzVpQjY2alpVSUNwa21fdmpibV9GcG51R3F5aXNQSXEwOEtPY2hUcWd5VDdTelhPdkFtV3hLb3hucXlLakVpWmFydERvQ1M0Z2txQXpVbUpnem40WWNacDFSb19kUkMwVjFReVcwX0hjeS1oSUJZRFJ6MXE1UHlWblcxb1NGeFZ2Umg5VEhFdWI1Ri1wcXFjbC1tQTJkOUpqcUIyeGZjMjFuUlZnLXVrRl93UEp4MXkzQ2x6bnpUUktKTFVUXzZ1bnhvOG1MLS0td0pZRV9MM0dNalRfREtoSHh1U184UWZOTDRRUUtKX1lCa0h3ajlRWVEzVUlmajI1UmFwWmxvUE02ZGRZMEYxSXlzcnBpbkVWb0RWQ01FQWVhSW9jeG1pbWRvRHFlVHV4c1MwU0xUU0Y0Q2hiclNvdHMybm1wNzFqS0U?oc=5) — Yahoo股市 `12/06 07:27`
+- [早安世界》川普出席台積電擴廠典禮魏哲家承諾在美打造最先進生態系| 生活 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WdXVQb1FpRy1ZYUhFQWZrMmM4UkRadk96QXFtbkVjOGdjNk14ZG1ZQjlsd3VpcDdIT0V6ODUzMXlZVzl2VFA1ZVlxZTQxRjNRd1FxdjRfR2pMNUlVaFpV?oc=5) — 中央社 CNA `12/06 07:24`
+- [輝達黑鍋台廠背？　股民憂兆元宴恐成「最後的晚餐」 - ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xTFJoekFLcHRHZkx1QzNqRnVGRE5Td3NGa2I2Zkl6R0g1WGcwTTN1WXZlSmhORzdLTW94SVNndHpEUXMyUFFxUTd1Z29mRkVmT2U3cmJQSXRwWXpDeEHSAUtBVV95cUxQQXM5Tm5LcGZ5Zk1rRFNOTjh5bVhpWFFWYURCRXVjV3prLTBLNzBPdXAxVUJYWWFlRXpNbFRMWlBJQ0ZxbXI1d252RWc?oc=5) — ETtoday新聞雲 `12/06 07:17`
+- [台積美廠擴產 美媒：無法改變對台灣依賴 - 自由財經](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ua3dfd3lIVTlka0pjZ3E3MGhYODJhOTMxdk9nVy1Eb0JGcXlybFltR3ZkeTczRDJUN3lFSEJPTDJ5Mk1STkNZSWU0b1h3RHl3eVNYMDdn0gFbQVVfeXFMUGRnUnBMREI3eDlGQXRGdFNmdU5tSlg1Y2xtaERlbm85eG1INGlqSV9BVENmZE1VeGdaMGRtUm9RbGhidXY0dVNjNmZILUFrdFkyQmQ2VXE3OUIyMA?oc=5) — 自由財經 `12/06 05:30`
+- [自由共和國》劉佩真／算力時代的台灣新巔峰 解構今年半導體產業突破9兆元的超級循環 - 自由評論網](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yTWc4VUdMMVFUa3J3UE5ER3dFUXNKWmEyNFNYSUFYeWw2bE5Ha0dhQzlRX3d6T0NSMEFDa1p4WS10eE1kM2IxUkZ5OExhbkRCYWtGSHlndG3SAV5BVV95cUxQQkM3WUIxbElMUlBUOExkb3Njd1lXTV9jMi00eUJrZ1VOeE43eGwtSUpGNWUxdF9udV91eFBjbXk4YVZhZnB6RmdlOVpqa3YwbExLYnRZUkN5bVV5UnB3?oc=5) — 自由評論網 `12/06 05:30`
+- [台積台灣擴廠馳援 風電鋼構空窗有解 - 自由時報](https://news.google.com/rss/articles/CBMiWEFVX3lxTE10aU9nTGNsOUhCRkdYN2tud0hQWWYtb1BuMW9JeUVMMTkxemd3bjlGSVp3NDBYc0x1LXZxNVBXRDFZSm1VV1ZiYTBHdmhfQlZuVE1KUUJ5ZmE?oc=5) — 自由時報 `12/06 05:30`
 
 ### 🏭 傳產・金融・航運・能源
 
-- [本土法人逆風下修ABF漲幅！「載板三雄」的它　營收連2月新高目標價曝 - 三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoWVFfWGJYNE1mVjBFRHlScldYMi11QkdjSm9qLXVGaE8yd3B3NkJTT0xyWWFGNDhpLVRDQTNSa0tYTHQ0LTBMUtIBTEFVX3lxTE5sTE4ybVRQbWF4OGFsQ3VYVHVFYkVZVHVvQXhMMVFhVG5RWjl6Szc2THZlOS01ZHljNmY5R1FQWUJyd2RJem5tX09vd2s?oc=5) — 三立新聞 `12/05 04:45`
-- [歐洲、地中海線漲SCFI連二紅- 日報 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE40bVdfekV5UkZiNTVWRTJ0YTZfb1poOV80WTZlNEIzV3hoTUdDd2dpWGttQXdad3ZQWWppMjI3eUt2Mkh4ZTBpWm43TWdWWHdyQ0pHaV9MVU5WYzNWWU9v?oc=5) — 工商時報 `12/05 03:00`
-- [股王信驊11月營收突破21億、連13個月創新高 明年出貨看增 - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JRHJjTmpNVEk5Q3NQVUdOdHROTGljeUhrZlRxRWt2UC1SQ0ZkMURPby0wcnNwUzAxTzZ2eENBb0tkWDRYM3IyclRwWTBuSXF1ZkpBcVlTcnZod9IBX0FVX3lxTFBQZWdrRDBKUHVRM1NSZTVYTmdLeUhpWGlwTUJqdVMwUGlob0R3TGpQQzhGR0RrNHJMbHZmMUJuckhxS3FxeGNlbDBWU0pES0t5ZG5vck5UU0Y2WVVaWFRj?oc=5) — 經濟日報 `12/05 02:19`
-- [股王信驊營收連13個月創新高 明年出貨看增 - UDN](https://news.google.com/rss/articles/CBMidEFVX3lxTE5ybVB0YjVGelplb1hpekF4Z2V3d0xwaTUwVGFrR3JUNG80OGdNb1pFclZ4LW5SZHBUbGN0WDVQY2NZR2I3c2k5UjFjOFRUSGprOVVZUEVUVHNMa0NVdnc2SGp6SmpUdTZ6c3d2TXJSQW1KNEV50gFWQVVfeXFMUFVXam9XcDFmbE1EMVFsM2VlcUFSOTQ0LWxGYks1MlRRYklJSTlOQm5IRnA2aU1hUmxhTGhTMjZHYUpIektydUlOUkVhQ3g2NXJXRld3R1E?oc=5) — UDN `12/05 02:19`
-- [聯亞業績創高 11月營收月增11%站上6億元 - UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jVEpITUUwZzZHaTI3U3FyNks0SlY2NGYxQUVHek1pVlg5b1BwT0NCNjdxVENNNTQxNHdTaWhZNlhLWk9vYWVMSmxtLVNUeUVFLWhjXzlB0gFWQVVfeXFMTmNUSkhNRTBnNkdpMjdTcXI2SzRKVjY0ZjFBRUd6TWlWWDlvUHBPQ0I2N3FUQ001NDE0d1NpaFk2WEtaT29hZUxKbG0tU1R5RUUtaGNfOUE?oc=5) — UDN `12/05 01:45`
-- [AES 11月營收月成長4% 出貨強強滾 - UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SbVlwOGRTOHh0ai1aazFFV09zMEE5T2pFSGpIWFI5NkhvdFdyaDlQN2U3anliOFZOT196eHBMZEdsQjBsbjhMRy14Q0U3ODdFMXY5MDdn0gFWQVVfeXFMTVJtWXA4ZFM4eHRqLVprMUVXT3MwQTlPakVIakhYUjk2SG90V3JoOVA3ZTdqeWI4Vk5PX3p4cExkR2xCMGxuOExHLXhDRTc4N0UxdjkwN2c?oc=5) — UDN `12/05 01:40`
-- [中環轉型有成 業績看俏 - UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YZjFfcVU4bmdrRk5JQnhfdEdhTEZYSFJObVlKdnZXaXQyZVI1aUJZMEoxenhVUFpCTVpoMDFJQUlYbTc1bUd0bVZZYUttQU1X0gFWQVVfeXFMTlprTGVYeXQwRFB0ZF94RkxtRThJeklIYWlHTHM2WDFBZndsNmotV2NPcURLQjAzbngwVVVvUUNublVsSVBpTEJWVm95Z21mdC1Oejg4UVE?oc=5) — UDN `12/05 00:32`
-- [聯亞業績創高 11月營收月增11% 站上6億元 - 經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5odWFkNktsSnBvSGN0bWJYVnhKTGMtNTJYNm9tUXVQNGhSTUZYWF9zanktcDVXUkliUG9pZlJaaHZMeGdzZkZCOENJOFdQa3lFS3l0UGlDb0R6dnfSAWBBVV95cUxQckN1NHJ5akZnRUV0MEFIbzhQQWVVR3U3d0U5RExrYnpWOVJxUzM3dVpOQkQzM1VjbzBEdGl3YmxNMXN5Nk5RbEl4cTFMQ0FMSnFiQm5MTmFYNWYxck4wYks?oc=5) — 經濟日報 `12/05 00:10`
+- [台光電 月營收創新高 - 中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xTWIxMDl2S01sS0xpY1dmZERYU25jOW1mYTd5WHhheEdDa1BWSmFWRnNHVWhqN1dVX1NodmJnRlNYbDBMeWs0UjA0b0VVZ0FsREYxU1daOHNSUWxQdHBwaWNXUHczSXdHVFJz?oc=5) — 中時新聞網 `12/06 04:10`
+- [「10兆俱樂部」再添一員！「這檔」11月營收年增49.33％創同期新高 AI需求助攻Q4續旺 - FTNN新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE43TVAzdmVHWEUwRUJTSmZ0WHVneDRvaXA0M25NRV8zWWhtN0VfLWFrWXlhYy1PWVZOYklySFExY2RHVjFrWWZ0a1NPQQ?oc=5) — FTNN新聞 `12/05 22:45`
+- [旺季反常延長！東南亞貨櫃海運熱度延續數月 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QMkVGdk1weTFydmxYQ2lJWHJST2FONmpyWE1Db1Q3MDdrazFqekxTdVIyd3lIek5Wc1NzcDRhMmNmZVEwN2ZFNHkyTHdIZ1k?oc=5) — 鉅亨網 `12/05 21:52`
+- [CCL三雄11月營收為何全翻倍？台光電、聯茂雙創高 - CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dVBsSzNnbDNoZEpJdWt1SjR6VDc3dkdMOTdaQ1g2T19WTzJHTWtSa2JNNXBsV0RBQUNHOExIMlhOa25hWkVabUNRb2U4WUdPc0JnZGFzRHU?oc=5) — CMoney `12/05 21:50`
+- [股票套牢3~5成不敢看？大戶私下都在做這招！分析師公開「小資金期貨避險術」：不砍股票也能把錢賺回來！ - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EclYyaXZnQXNjb2xjSTVMZm93VFBUSXNJSjQyQnJJLXpSSXhpUDJ5UmVPZ05ucFBBVThBNW9QX0RSVXdDVnRYbEpXeDJERGM?oc=5) — 鉅亨網 `12/05 20:30`
+- [11月營收3.19億連4月創高！「高階半導體檢測設備廠」自研AI系統助攻 在手訂單明朗Q4看俏 - FTNN新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGZzROOXFXRXNhRUc4c1l4cFV0cVh5cVp6QzItMHVCTkpjekZRVmhBU2pNMFN1TUFUZ1pYTDJScFVZTTFxZWM5WlVKaw?oc=5) — FTNN新聞 `12/05 18:45`
+- [鴻海11月營收年增49%，AI需求推動創歷史新高 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTE1abWdQOVRxVkRpdW9FUFNSYW8wSEFfU1Axc0U4WDZJTm1HTVNNbjhlNVNWcjhRXzJwMTZQM3RZWjl4MkNESW1vbUNuZjUtN2FESUtZVXIzMF9tRHVaaVJUZW9VZDk1TnRLbWc?oc=5) — Investing.com 香港 - 股市報價& 財經新聞 `12/05 18:31`
+- [【即時新聞】鴻海11月營收1.26兆元寫同期新高，前11月破10兆創台股紀錄！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWtQcTZHVWFtanV2bVluVTdoa1JfdDJub1JnTjdoT2dkVWtDNUwxZmFIY1FaZmRjTnBhTTRmVGg4SU9VcXNpTFQwSVpFUTFPRzd6dGpmaGdfRWQzQkU2b1FVU29rQVlGdEp5QmcwN2k4a0hBNUZjWXRFbnJMdjN0QnJjOWJKMXdLUWJqa1hsdnY?oc=5) — CMoney投資網誌 `12/05 17:53`
 
 ### 🌐 國際財經：Fed・美股・匯率・地緣政治
 
-- [天下財經週報：美國聯準會本週利率決策會議，升息定了？ - 天下雜誌](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdzcyR1VHSVItUkZMdW1pN3lRTVdEYkk4OFpmOFcwNWJBLUlJRFZxczdRM3FPOVVPRlUwaGpXVW42SWtWV3l6TkNIaTBIdw?oc=5) — 天下雜誌 `12/05 07:42`
-- [輝達財報延期疊加升息陰影 美股反彈走勢面臨聯準會考驗 - 商傳媒](https://news.google.com/rss/articles/CBMijwNBVV95cUxOMGdsSmpVcHByeFFocExOWTZaMUZad3VFZEl4SVNKZ2k4V2hGUFhzXzQ0QnVBTDFkdEJydVJPOU1SYi0xMkl3dHVkejFldWxmVU1MaDkwVWpHTVhYZGpEci1qYVktTU5ZOVo0Yk5Fd05Mbk5LQnZhWmhyMXNLaXdkM0hDSmdFWTVSTExvdXFldmpPYmZ6R2lsOGMyTHdGbzdNVGVENzFWMVdfSnJ3aXRSQlZ4NUVWMERHMmhTTmZQMUZpYV9aaEgyTTJuZ3JmalR2eDR6ZmJaS1hrSGY3ZnJldldZS0JXa2JPNWxVSzVxbksxcFo0a0R6UUZWTndPZVk3ZkhyZXBLLVJKRzFZNlZTbXZEYnlUd2QxZFVuNnpHU24tTXZYM3lYNlRFU2FsZFdJRjE0bkJ4UEJHT3lpZUZfeEtFMjd2VFRLcnptWk00aHFFV2EwQzlyYm1jTlF2ZEJJbnJRYU5QekVUZTZXNXM4LXlha2R6UThoZmpnamdJNFNNa3ZWSGJ2ellpSGljN2s?oc=5) — 商傳媒 `12/05 07:24`
-- [外資大賣台股 11月匯出350億美元寫新高 - 世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BZlVmSHBNeG5uS21FSkNhZ0c2U2MwLVItUnpLN3RicG5MdlNlWTI5aUxvVGRpWXpfMVpyWmEtR1hsYU1aQW9OZjU5SzFPUm8waUxiSl9RUVNlMDQwQ1J6WDRB0gFnQVVfeXFMTUlOQ2pjSFZ1QlZBdi01Vmxpa2hfeGo3MmZGMmJfTEVITUd2dHUteU5EUG5YUVFXdFhkM3BtV1Y4ek5wM093TXBsMmRwcUlUclR3NDV4bFhJenhwcFpoV1ZJSDVYQ2tncw?oc=5) — 世界新聞網 `12/05 07:12`
-- [美股收盤》美股全收黑輝達重挫近8％ 台積電ADR跌4.69％ - 自由財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE91eTFNT01PU0kzNUJNa1J4dEdTRExfY18yYllvRG40WDJROW1YYVoxUld5cUNsQ3dSd0UxWXdMTzRaWnJ6MG9CaE1ORTlyNjRIY3BycWI3OU5NTW1FRWUw?oc=5) — 自由財經 `12/05 06:36`
-- [美股收盤／輝達跌7.8%、費半重挫6.4%那斯達克跌2.37%，道瓊跌396點 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qR2FwUkEwY29rZ0tfOUl4eF8yUThBQlRzeWc5V0htR0JBLW9vWThxOVl3aGhIY1VCOGpEUWxxRzFfNmFaZHJydUpza19ZaGs?oc=5) — 鉅亨網 `12/05 06:31`
-- [快新聞／輝達季報疑慮引爆AI股賣壓！美股四大指數全倒 台積電ADR摔逾4.6％ - 民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iSnNfVG8wVE11aTFoak1vSXFmMzhxM21LUGFLT1I0bXlVNDgzUW1mOFFFRm5Od2xTLVphX1FwLTM3d1ZXS3lERHVoSUdQSVh2eVRqREc5cXg1RWRucDdWcmFYSDZUdw?oc=5) — 民視財經網 `12/05 06:16`
-- [〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEYXhPb3dTWVgzM0xxT1dHVTBQcnh1bDh0VnQ1RVRMM2VOT1VDaXhWU2tDcmJBdllUS2I1bEoxZDFoNUlQb1EwRTlPbkhDM0U?oc=5) — 鉅亨網 `12/05 06:12`
-- [美股反彈面臨聯準會考驗 鷹派升息前景恐再掀市場震盪 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lZXJPZ1h4WlFFZGttWExRN1hfNmpkNE92NUprWlpRSjVtR1BUZXJoWVEyUDBDYjU4cWxYWUJMdE95TGpIWXc5R1gxb1VyZ05xRmxtbHNR?oc=5) — LINE TODAY `12/05 05:31`
+- [快新聞／「這2類」台廠首當其衝！輝達急查台灣出貨 阮慕驊警告：台股波動恐加劇 - 民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WcmtoQTZOcHl0TzVkMEJ5Vy1QRkNUNGxibEE2OTJkbEh4UU5WcHA5SGI5Nm1FZzUzODdSUFV2WFlVOHRtYnVFQ3RwanNoa1dKb3RQLXpLc2p6THR2NnRSWnM4Qk1Ndw?oc=5) — 民視財經網 `12/06 07:30`
+- [Bank of America Stock And 2 Other Undervalued Stocks - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUQtcWRuWUtKMktsUmI4Qk5udEpRVi0wcWRXUzNDc0RQTGJQVktPd1Y4WFYxRGlXalBTUVNFUE5hbjRPMmQ4VUlaVldCOUFSY2EtZHpFeHRpWGNMajVCaFEyYTM4NzdoT2Y0SjVtRXBLRGd4WWlGT2pQeWhUTmprcko3UUhMNTA5anI2d0xXNG5XcnJXSEE?oc=5) — Yahoo Finance `12/06 07:10`
+- [【黃天鵝風暴】川普又TACO？黃仁勳聽證會「只是開始」 法人揭台股下周攻防點位、選股策略| 太報 - LINE TODAY](https://news.google.com/rss/articles/CBMidEFVX3lxTE9WMkxJOU94Zmh4cTNZb2NIZWJ0SEpTeXFlNTJtYzZDdXppRU5FTzZ3LTdrT0Fnak55UFptMG9CdDdaWXYxa0k3WTlRQjRsdG1ja0VIS2s4UC16azJvX3UwU2U3OFJoRTR3ampoSGNHS2lURUkx?oc=5) — LINE TODAY `12/06 07:00`
+- [費半週線仍收紅 日月光ADR週漲9% - 短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fWDlGRXFxdUFCcGZGc0JfUXJIT3ZNR19oajBuSVlvTEdTenVtc2JDY3pnaEU1b2NqaUFnSnc1RDd4NHhRcXZBMFA3ejVaLW9FeVpLNw?oc=5) — 短新聞SHOTNEWS `12/06 07:00`
+- [美股反彈還不能鬆口氣！下週迎2大考驗　分析師：恐震盪3至6個月 - NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jZGE1YTN1c083NlZZVzI0NXJSenQ5Wm1ORmJ4UjRsZ1BBNzM0TlJPajF1YjBsV3pLbV9tYlRHZ3BVSW5mNmgyTkd5NkvSAVJBVV95cUxPVUpRLVJwcWNTZks5c2RCNkZVSVQ3MUZhMWJzTVdFV0FuMFdOdjRCMkV2RF9xcnFhRl9jR0VBTkRRdUcxdmFna0c5anBSYnhYVG9B?oc=5) — NOWnews今日新聞 `12/06 06:42`
+- [3 Strong Penny Stocks To Own In December 2026 - Yahoo Finance](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjBFYW1IanNDNVJQTi12Z0FNZ25Qd3JOaTFaZ1FlRm5xc1BNeEdLX0dITXVraEoyTmpXcU5xZklVZVNBOU4zeHY4VE9IX09qMlJGYVRmNXlkQVc2NUJ2NjF0UVJELWlpcGhfcVo3QkwzcHVZY25nc1lIYm1LN0xmTnN2S0hHX2hsOU90V1BTaTU5c3pB?oc=5) — Yahoo Finance `12/06 04:09`
+- [3 Large Cap Growth Stocks for a Fed Pivot Watchlist - Yahoo Finance](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkhVazhzTVU0bWhCNnhhRFhCbWUyX1J1bWtuQjBTT1p6MnVoSDFtRktiVUlMdjdDb1M1cDR4Ni1PZjVGZkhjUldPWkROb015NFdJQ0dvblJQY3UwQnFMZ2wyNVQ0MkVTdDdhem1VMEZabHlTT0RMbk1nYTR2cjdlVzRnamZGMlV5R3pncHlEdTUzb2JK?oc=5) — Yahoo Finance `12/06 03:09`
+- [AI疑慮再起美股皆墨- 日報 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNEZtU0pvb1g2aEJHNTgtVHJ2Rl93VlhLZF9yeFNHTUdHMUpRblh5Z2dVSDE1VU1WSjFPUWI3MFBfZGZjMExUa0UyUjRFS1luRElGRVh1N3BjS3FuQmp3?oc=5) — 工商時報 `12/06 03:00`
 
 
 ## 5. ✅ 每日盤後檢查清單
