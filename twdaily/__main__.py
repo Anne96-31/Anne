@@ -58,10 +58,15 @@ def run(top_n: int, out_dir: Path):
     log.info("市場儀表板、三大法人、新聞…")
     dashboard = market.load_dashboard()
     institutional = data.load_institutional(data_date.replace("-", "")) if data_dates else None
+    margin = data.load_margin(data_date) if data_dates else None
+    tpex = data.load_tpex_index(data_date) if data_dates else None
+    if tpex:  # 放在加權指數後面
+        pos = next((i + 1 for i, r in enumerate(dashboard) if r["name"] == "台股加權指數"), 0)
+        dashboard.insert(pos, tpex)
     headlines = news.load_news()
 
     md = report.build(today.strftime("%Y-%m-%d"), data_date, dashboard, institutional,
-                      picks_df, headlines, scanned=len(prices))
+                      picks_df, headlines, scanned=len(prices), margin=margin)
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{today:%Y-%m-%d}.md"
     path.write_text(md, encoding="utf-8")

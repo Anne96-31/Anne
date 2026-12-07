@@ -28,6 +28,8 @@ DISCLAIMER = (
 
 
 def _fmt_pct(v):
+    if v is None:
+        return "—"
     arrow = "🔺" if v > 0 else ("🔻" if v < 0 else "▫️")
     return f"{arrow} {v:+.2f}%"
 
@@ -49,6 +51,24 @@ def _institutional(rows):
         net = f"**{r['net']:+,.2f}**" if "合計" in r["name"] else f"{r['net']:+,.2f}"
         lines.append(f"| {r['name']} | {r['buy']:,.2f} | {r['sell']:,.2f} | {net} |")
     return "\n".join(lines) + "\n"
+
+
+MARGIN_HINT = (
+    "> 💡 **怎麼看融資**：融資是散戶借錢買股。指數跌、融資卻增加＝散戶逆勢攤平，籌碼變亂，"
+    "反彈容易遇賣壓；指數跌、融資大減＝斷頭或主動去槓桿，賣壓宣洩後籌碼反而變乾淨。"
+    "融券增加代表看空的人變多，但券多也可能在上漲時引發軋空。\n"
+)
+
+
+def _margin(margin):
+    if not margin:
+        return "_（融資融券資料尚未公布或無法取得）_\n"
+    lines = ["| 市場 | 項目 | 餘額 | 增減 |", "|---|---|---:|---:|"]
+    for mkt, items in margin.items():
+        for name, (bal, chg) in items.items():
+            fmt = ",.2f" if "億" in name else ",.0f"
+            lines.append(f"| {mkt} | {name} | {bal:{fmt}} | {chg:+{fmt}} |")
+    return "\n".join(lines) + "\n\n" + MARGIN_HINT
 
 
 def _picks(df, limit):
@@ -90,7 +110,8 @@ def _news(sections):
     return "\n".join(out) + "\n"
 
 
-def build(report_date, data_date, dashboard, institutional, picks, news, scanned, limit=40):
+def build(report_date, data_date, dashboard, institutional, picks, news, scanned, limit=40,
+          margin=None):
     n = 0 if picks is None else len(picks)
     parts = [
         f"# 📈 台股每日投資日報 — {report_date}\n",
@@ -98,8 +119,11 @@ def build(report_date, data_date, dashboard, institutional, picks, news, scanned
         DISCLAIMER + "\n",
         "## 1. 市場儀表板（台股 × 國際）\n",
         _dashboard(dashboard),
-        "## 2. 三大法人買賣超（上市）\n",
+        "## 2. 籌碼：三大法人與融資融券\n",
+        "### 三大法人買賣超（上市）\n",
         _institutional(institutional),
+        "### 融資融券餘額\n",
+        _margin(margin),
         "## 3. 🎯 從低檔翻揚・MACD 轉正個股\n",
         "依評分高到低排序（同分時依成交金額）。\n",
         _picks(picks, limit),

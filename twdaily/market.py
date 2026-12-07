@@ -5,7 +5,6 @@ log = logging.getLogger(__name__)
 
 DASHBOARD = [
     ("台股加權指數", "^TWII"),
-    ("櫃買指數", "^TWOII"),
     ("台積電 ADR", "TSM"),
     ("費城半導體", "^SOX"),
     ("那斯達克", "^IXIC"),
