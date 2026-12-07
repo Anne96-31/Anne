@@ -1,28 +1,10 @@
-"""臨時：探測櫃買指數與融資餘額的資料來源格式（確認後刪除）。"""
-import json
-import requests
+"""臨時：用真實資料驗證櫃買指數與融資融券（確認後刪除）。"""
+import pandas as pd
+from twdaily import data, report
 
-H = {"User-Agent": "Mozilla/5.0 (twdaily report bot)"}
-URLS = [
-    "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=json&date=2026/11/01",
-    "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=json&date=115/11/01",
-    "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=json&date=20261101",
-    "https://www.tpex.org.tw/www/zh-tw/margin/balance?response=json&date=2026/12/04",
-    "https://www.tpex.org.tw/www/zh-tw/margin/balance?response=json&date=115/12/04",
-    "https://www.tpex.org.tw/www/zh-tw/margin/balance?response=json&date=20261204",
-]
-for u in URLS:
-    try:
-        r = requests.get(u, headers=H, timeout=30)
-        t = r.text
-        try:
-            j = r.json()
-            if isinstance(j, list):
-                t = f"LIST len={len(j)} first={json.dumps(j[:2], ensure_ascii=False)} last={json.dumps(j[-1:], ensure_ascii=False)}"
-            else:
-                t = json.dumps(j, ensure_ascii=False)
-        except ValueError:
-            pass
-        print(f"=== {u}\n{r.status_code} {t[:600]}\n")
-    except Exception as e:  # noqa: BLE001
-        print(f"=== {u}\nERR {e}\n")
+for d in ("2026-12-07", "2026-12-04", "2026-12-01"):
+    print(d, data.load_tpex_index(d))
+m = data.load_margin("2026-12-07")
+print(m)
+print(report.build("2026-12-08", "2026-12-07", [data.load_tpex_index("2026-12-07")], None,
+                   pd.DataFrame(), {}, 0, margin=m).split("## 3.")[0])

@@ -1,4 +1,4 @@
-"""資料抓取：上市櫃股票清單、產業別、日線價格、三大法人。"""
+"""資料抓取：上市櫃股票清單、產業別、日線價格、三大法人、櫃買指數、融資融券。"""
 import logging
 import time
 
@@ -13,6 +13,9 @@ TPEX_DAY_ALL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_qu
 TWSE_COMPANY = "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
 TPEX_COMPANY = "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
 TWSE_INSTITUTIONAL = "https://www.twse.com.tw/rwd/zh/fund/BFI82U"
+TWSE_MARGIN = "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN"
+TPEX_MARGIN = "https://www.tpex.org.tw/www/zh-tw/margin/balance"
+TPEX_INDEX = "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx"
 
 INDUSTRY = {
     "01": "水泥", "02": "食品", "03": "塑膠", "04": "紡織纖維", "05": "電機機械",
@@ -137,3 +140,85 @@ def load_institutional(date_str: str):
         rows.append({"name": r[0], "buy": _num(r[1]) / 1e8, "sell": _num(r[2]) / 1e8,
                      "net": _num(r[3]) / 1e8})
     return rows
+
+
+def _table(data):
+    """證交所／櫃買中心新版網站 JSON 的第一個資料表。"""
+    for t in (data or {}).get("tables") or []:
+        if t and t.get("data"):
+            return t
+    return None
+
+
+def parse_tpex_index(rows, date_str):
+    """rows: [[YYYY/MM/DD, 開, 高, 低, 收, 漲跌], ...]；回傳儀表板格式的一列或 None。"""
+    target = date_str.replace("-", "/")
+    closes = sorted((r[0], _num(r[4])) for r in rows if r and r[0] <= target)
+    if len(closes) < 2:
+        return None
+    last_date, last = closes[-1]
+    prev = closes[-2][1]
+    base5 = closes[-6][1] if len(closes) >= 6 else None
+    return {
+        "name": "櫃買指數",
+        "last": last,
+        "d1": (last / prev - 1) * 100,
+        "d5": (last / base5 - 1) * 100 if base5 else None,
+        "date": last_date[5:],
+    }
+
+
+def load_tpex_index(date_str: str):
+    """櫃買指數（Yahoo 沒有 ^TWOII 資料，改抓櫃買中心）。date_str: YYYY-MM-DD。"""
+    y, m = int(date_str[:4]), int(date_str[5:7])
+    rows = []
+    for yy, mm in ((y, m), (y - (m == 1), 12 if m == 1 else m - 1)):
+        t = _table(_get_json(TPEX_INDEX, {"response": "json", "date": f"{yy}/{mm:02d}/01"}))
+        rows += t["data"] if t else []
+        if len([r for r in rows if r[0] <= date_str.replace("-", "/")]) >= 6:
+            break
+    return parse_tpex_index(rows, date_str)
+
+
+def parse_twse_margin(data):
+    """證交所信用交易統計 → {融資金額(億), 融資(張), 融券(張)} 各自的 (餘額, 增減)。"""
+    t = _table(data)
+    if not t:
+        return None
+    out = {}
+    for r in t["data"]:
+        prev, today = _num(r[4]), _num(r[5])
+        if r[0].startswith("融資金額"):  # 單位：仟元
+            out["融資金額(億)"] = (today / 1e5, (today - prev) / 1e5)
+        elif r[0].startswith("融資"):
+            out["融資(張)"] = (today, today - prev)
+        elif r[0].startswith("融券"):
+            out["融券(張)"] = (today, today - prev)
+    return out or None
+
+
+def parse_tpex_margin(data):
+    """櫃買中心逐檔融資融券餘額 → 全市場加總的 {融資(張), 融券(張)}。"""
+    t = _table(data)
+    if not t:
+        return None
+    f = t["fields"]
+    try:
+        i_fp, i_f, i_sp, i_s = (f.index(k) for k in ("前資餘額(張)", "資餘額", "前券餘額(張)", "券餘額"))
+    except ValueError:
+        log.warning("櫃買融資融券欄位改變：%s", f)
+        return None
+    fp = fin = sp = short = 0.0
+    for r in t["data"]:
+        fp += _num(r[i_fp]); fin += _num(r[i_f]); sp += _num(r[i_sp]); short += _num(r[i_s])
+    return {"融資(張)": (fin, fin - fp), "融券(張)": (short, short - sp)}
+
+
+def load_margin(date_str: str):
+    """上市＋上櫃融資融券餘額。date_str: YYYY-MM-DD。回傳 {"上市": {...}, "上櫃": {...}} 或 None。"""
+    twse = parse_twse_margin(_get_json(TWSE_MARGIN, {"response": "json", "selectType": "MS",
+                                                     "date": date_str.replace("-", "")}))
+    tpex = parse_tpex_margin(_get_json(TPEX_MARGIN, {"response": "json",
+                                                     "date": date_str.replace("-", "/")}))
+    out = {k: v for k, v in (("上市", twse), ("上櫃", tpex)) if v}
+    return out or None
