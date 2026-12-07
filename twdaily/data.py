@@ -194,7 +194,8 @@ def parse_twse_margin(data):
             out["融資(張)"] = (today, today - prev)
         elif r[0].startswith("融券"):
             out["融券(張)"] = (today, today - prev)
-    return out or None
+    order = ("融資金額(億)", "融資(張)", "融券(張)")
+    return {k: out[k] for k in order if k in out} or None
 
 
 def parse_tpex_margin(data):
