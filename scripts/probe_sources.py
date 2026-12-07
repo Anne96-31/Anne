@@ -4,15 +4,12 @@ import requests
 
 H = {"User-Agent": "Mozilla/5.0 (twdaily report bot)"}
 URLS = [
-    "https://www.tpex.org.tw/openapi/v1/tpex_index",
-    "https://www.tpex.org.tw/openapi/v1/tpex_mainborad_highlight",
-    "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_margin_balance",
-    "https://www.tpex.org.tw/www/zh-tw/afterTrading/marketStat?response=json",
-    "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=json",
-    "https://www.tpex.org.tw/www/zh-tw/margin/balance?response=json",
-    "https://www.tpex.org.tw/www/zh-tw/margin/sumBal?response=json",
-    "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=MS&date=20261204",
-    "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?response=json&date=20261204",
+    "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=json&date=2026/11/01",
+    "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=json&date=115/11/01",
+    "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx?response=json&date=20261101",
+    "https://www.tpex.org.tw/www/zh-tw/margin/balance?response=json&date=2026/12/04",
+    "https://www.tpex.org.tw/www/zh-tw/margin/balance?response=json&date=115/12/04",
+    "https://www.tpex.org.tw/www/zh-tw/margin/balance?response=json&date=20261204",
 ]
 for u in URLS:
     try:
@@ -26,6 +23,6 @@ for u in URLS:
                 t = json.dumps(j, ensure_ascii=False)
         except ValueError:
             pass
-        print(f"=== {u}\n{r.status_code} {t[:2500]}\n")
+        print(f"=== {u}\n{r.status_code} {t[:600]}\n")
     except Exception as e:  # noqa: BLE001
         print(f"=== {u}\nERR {e}\n")
