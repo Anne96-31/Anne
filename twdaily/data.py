@@ -198,7 +198,7 @@ def parse_twse_market(rows, date_str):
         return []
     date = parsed[-1][0]
     return [_row("台股加權指數", [(d, c) for d, c, _ in parsed], date),
-            _row("上市成交金額(億)", [(d, v) for d, _, v in parsed], date)]
+            _row("上市成交金額(億，含零股盤後)", [(d, v) for d, _, v in parsed], date)]
 
 
 def load_twse_market(date_str: str):

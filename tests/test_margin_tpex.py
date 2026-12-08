@@ -77,7 +77,7 @@ def test_twse_market_index_and_turnover():
     assert twii["last"] == pytest.approx(38886.28)
     assert twii["d1"] == pytest.approx(-5.0705, abs=1e-3)
     assert twii["d5"] == pytest.approx((38886.28 / 41119.55 - 1) * 100)
-    assert value["name"] == "上市成交金額(億)"
+    assert value["name"] == "上市成交金額(億，含零股盤後)"
     assert value["last"] == pytest.approx(6914.08, abs=0.01)
     assert value["d1"] == pytest.approx((691408209105 / 883371748830 - 1) * 100)
 
@@ -99,3 +99,9 @@ def test_merge_taiwan_rows_replaces_yahoo_twii():
     # 證交所抓不到時保留 Yahoo 的加權指數
     assert [r["name"] for r in merge_taiwan_rows(yahoo, [], tpex)] == ["台股加權指數", "櫃買指數", "費城半導體"]
     assert [r["name"] for r in merge_taiwan_rows([], [], None)] == []
+
+
+def test_report_has_after_close_routine():
+    md = report.build("d", "d", [], None, pd.DataFrame(), {}, 0)
+    assert "## 5. ⏱️ 收盤後 10 分鐘" in md and "## 6. ✅ 每日盤後檢查清單" in md
+    assert "漲跌家數" in md and "news.google.com/search?q=" in md
