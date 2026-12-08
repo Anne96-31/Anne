@@ -31,6 +31,16 @@ def build_summary(report_date, data_date, dashboard, institutional, picks_df, to
     }
 
 
+def merge_taiwan_rows(dashboard, twse_rows, tpex_row):
+    """用證交所／櫃買中心的資料取代 Yahoo 的加權指數，並依序放入成交金額、櫃買指數。"""
+    taiwan = [r for r in twse_rows if r]
+    if not any(r["name"] == "台股加權指數" for r in taiwan):
+        taiwan = [r for r in dashboard if r["name"] == "台股加權指數"] + taiwan
+    if tpex_row:
+        taiwan.insert(1 if taiwan and taiwan[0]["name"] == "台股加權指數" else 0, tpex_row)
+    return taiwan + [r for r in dashboard if r["name"] != "台股加權指數"]
+
+
 def run(top_n: int, out_dir: Path):
     today = datetime.now(report.TPE)
     log.info("載入股票清單…")
@@ -59,10 +69,9 @@ def run(top_n: int, out_dir: Path):
     dashboard = market.load_dashboard()
     institutional = data.load_institutional(data_date.replace("-", "")) if data_dates else None
     margin = data.load_margin(data_date) if data_dates else None
-    tpex = data.load_tpex_index(data_date) if data_dates else None
-    if tpex:  # 放在加權指數後面
-        pos = next((i + 1 for i, r in enumerate(dashboard) if r["name"] == "台股加權指數"), 0)
-        dashboard.insert(pos, tpex)
+    if data_dates:
+        dashboard = merge_taiwan_rows(dashboard, data.load_twse_market(data_date),
+                                      data.load_tpex_index(data_date))
     headlines = news.load_news()
 
     md = report.build(today.strftime("%Y-%m-%d"), data_date, dashboard, institutional,
