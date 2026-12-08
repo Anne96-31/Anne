@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:59:48+08:00",
+ "updated": "2026-12-08T11:41:31+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -723,6 +723,20 @@
   "https://techorange.com/2026/12/07/tsmc-arizona-fab5-nvidia-export-compliance": "2026-12-07",
   "https://simonwillison.net/2026/Dec/6/datasette-apps": "2026-12-07",
   "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": "2026-12-07",
-  "https://openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-07"
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-07",
+  "https://arxiv.org/abs/2612.06559": "2026-12-08",
+  "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai": "2026-12-08",
+  "https://techorange.com/2026/12/07/urban-outfitters-ai-cost": "2026-12-08",
+  "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta": "2026-12-08",
+  "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization": "2026-12-08",
+  "https://techorange.com/2026/12/07/fountain-launches-orchestra": "2026-12-08",
+  "https://www.analyticsvidhya.com/blog/2026/12/mcp-code-mode-context-window": "2026-12-08",
+  "https://techorange.com/2026/12/07/youtube-tidal-ai-music-crackdown": "2026-12-08",
+  "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": "2026-12-08",
+  "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e": "2026-12-08",
+  "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines": "2026-12-08",
+  "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines": "2026-12-08",
+  "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds": "2026-12-08",
+  "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin": "2026-12-08"
  }
 }
