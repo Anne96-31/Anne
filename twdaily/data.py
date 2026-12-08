@@ -16,6 +16,7 @@ TWSE_INSTITUTIONAL = "https://www.twse.com.tw/rwd/zh/fund/BFI82U"
 TWSE_MARGIN = "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN"
 TPEX_MARGIN = "https://www.tpex.org.tw/www/zh-tw/margin/balance"
 TPEX_INDEX = "https://www.tpex.org.tw/www/zh-tw/indexInfo/inx"
+TWSE_MARKET = "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK"
 
 INDUSTRY = {
     "01": "水泥", "02": "食品", "03": "塑膠", "04": "紡織纖維", "05": "電機機械",
@@ -154,25 +155,68 @@ def parse_tpex_index(rows, date_str):
     """rows: [[YYYY/MM/DD, 開, 高, 低, 收, 漲跌], ...]；回傳儀表板格式的一列或 None。"""
     target = date_str.replace("-", "/")
     closes = sorted((r[0], _num(r[4])) for r in rows if r and r[0] <= target)
-    if len(closes) < 2:
+    return _row("櫃買指數", closes, closes[-1][0]) if closes else None
+
+
+def _prev_months(date_str: str):
+    """date_str 所在月份與上一個月：[(年, 月), (年, 月)]。"""
+    y, m = int(date_str[:4]), int(date_str[5:7])
+    return [(y, m), (y - (m == 1), 12 if m == 1 else m - 1)]
+
+
+def _row(name, series, date):
+    """series: 依日期排序的 [(YYYY/MM/DD, 數值)]；回傳儀表板格式的一列或 None。"""
+    if len(series) < 2:
         return None
-    last_date, last = closes[-1]
-    prev = closes[-2][1]
-    base5 = closes[-6][1] if len(closes) >= 6 else None
+    last = series[-1][1]
+    base5 = series[-6][1] if len(series) >= 6 else None
     return {
-        "name": "櫃買指數",
+        "name": name,
         "last": last,
-        "d1": (last / prev - 1) * 100,
+        "d1": (last / series[-2][1] - 1) * 100,
         "d5": (last / base5 - 1) * 100 if base5 else None,
-        "date": last_date[5:],
+        "date": date[5:],
     }
+
+
+def _roc(s):
+    """民國日期 115/12/07 → 2026/12/07；格式不符回傳 None。"""
+    try:
+        y, m, d = str(s).split("/")
+        return f"{int(y) + 1911}/{int(m):02d}/{int(d):02d}"
+    except ValueError:
+        return None
+
+
+def parse_twse_market(rows, date_str):
+    """證交所每日市場成交資訊 rows: [[民國日期, 成交股數, 成交金額, 成交筆數, 加權指數, 漲跌點數], ...]
+    → [加權指數列, 成交金額(億)列]；資料不足回傳 []。"""
+    target = date_str.replace("-", "/")
+    parsed = sorted((day, _num(r[4]), _num(r[2]) / 1e8)
+                    for r in rows if (day := _roc(r[0])) and day <= target)
+    if len(parsed) < 2:
+        return []
+    date = parsed[-1][0]
+    return [_row("台股加權指數", [(d, c) for d, c, _ in parsed], date),
+            _row("上市成交金額(億)", [(d, v) for d, _, v in parsed], date)]
+
+
+def load_twse_market(date_str: str):
+    """加權指數與成交金額（Yahoo 的 ^TWII 常延遲，改抓證交所）。date_str: YYYY-MM-DD。"""
+    rows = []
+    for yy, mm in _prev_months(date_str):
+        data = _get_json(TWSE_MARKET, {"response": "json", "date": f"{yy}{mm:02d}01"})
+        rows += (data or {}).get("data") or []
+        target = date_str.replace("-", "/")
+        if sum(1 for r in rows if (_roc(r[0]) or "9") <= target) >= 6:
+            break
+    return parse_twse_market(rows, date_str)
 
 
 def load_tpex_index(date_str: str):
     """櫃買指數（Yahoo 沒有 ^TWOII 資料，改抓櫃買中心）。date_str: YYYY-MM-DD。"""
-    y, m = int(date_str[:4]), int(date_str[5:7])
     rows = []
-    for yy, mm in ((y, m), (y - (m == 1), 12 if m == 1 else m - 1)):
+    for yy, mm in _prev_months(date_str):
         t = _table(_get_json(TPEX_INDEX, {"response": "json", "date": f"{yy}/{mm:02d}/01"}))
         rows += t["data"] if t else []
         if len([r for r in rows if r[0] <= date_str.replace("-", "/")]) >= 6:

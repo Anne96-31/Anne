@@ -60,3 +60,42 @@ def test_report_shows_margin_and_blank_5day():
     assert "| 上市 | 融資金額(億) | 4,369.81 | -9.11 |" in md
     assert "| 上櫃 | 融資(張) | 24,403 | -251 |" in md
     assert "融資融券資料尚未公布" in report.build("d", "d", [], None, pd.DataFrame(), {}, 0)
+
+
+# 證交所 FMTQIK 實際回應（2026-12）
+FMTQIK = [["115/12/01", "12,604,360,605", "1,042,833,122,430", "4,524,685", "41,540.04", "420.49"],
+          ["115/12/02", "12,388,029,881", "1,022,452,984,539", "4,783,403", "41,252.01", "-288.03"],
+          ["115/12/03", "10,118,164,570", "783,412,230,305", "3,662,339", "42,043.09", "791.08"],
+          ["115/12/04", "10,774,189,769", "883,371,748,830", "4,398,910", "40,963.46", "-1,079.63"],
+          ["115/12/07", "11,237,020,272", "691,408,209,105", "4,599,374", "38,886.28", "-2,077.18"]]
+NOV = [["115/11/28", "9,000,000,000", "800,000,000,000", "4,000,000", "41,119.55", "100.00"]]
+
+
+def test_twse_market_index_and_turnover():
+    twii, value = data.parse_twse_market(NOV + FMTQIK, "2026-12-07")
+    assert twii["name"] == "台股加權指數" and twii["date"] == "12/07"
+    assert twii["last"] == pytest.approx(38886.28)
+    assert twii["d1"] == pytest.approx(-5.0705, abs=1e-3)
+    assert twii["d5"] == pytest.approx((38886.28 / 41119.55 - 1) * 100)
+    assert value["name"] == "上市成交金額(億)"
+    assert value["last"] == pytest.approx(6914.08, abs=0.01)
+    assert value["d1"] == pytest.approx((691408209105 / 883371748830 - 1) * 100)
+
+
+def test_twse_market_stops_at_data_date_and_handles_bad_rows():
+    twii, _ = data.parse_twse_market(FMTQIK + [["合計", "", "", "", "", ""]], "2026-12-04")
+    assert twii["last"] == pytest.approx(40963.46) and twii["d5"] is None
+    assert data.parse_twse_market(FMTQIK[:1], "2026-12-01") == []
+
+
+def test_merge_taiwan_rows_replaces_yahoo_twii():
+    from twdaily.__main__ import merge_taiwan_rows
+    yahoo = [{"name": "台股加權指數", "last": 40963.46}, {"name": "費城半導體", "last": 1.0}]
+    twse = [{"name": "台股加權指數", "last": 38886.28}, {"name": "上市成交金額(億)", "last": 6914.08}]
+    tpex = {"name": "櫃買指數", "last": 300.13}
+    names = [r["name"] for r in merge_taiwan_rows(yahoo, twse, tpex)]
+    assert names == ["台股加權指數", "櫃買指數", "上市成交金額(億)", "費城半導體"]
+    assert merge_taiwan_rows(yahoo, twse, tpex)[0]["last"] == 38886.28
+    # 證交所抓不到時保留 Yahoo 的加權指數
+    assert [r["name"] for r in merge_taiwan_rows(yahoo, [], tpex)] == ["台股加權指數", "櫃買指數", "費城半導體"]
+    assert [r["name"] for r in merge_taiwan_rows([], [], None)] == []
