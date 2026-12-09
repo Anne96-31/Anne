@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:41:31+08:00",
+ "updated": "2026-12-09T08:53:18+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -737,6 +737,20 @@
   "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines": "2026-12-08",
   "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines": "2026-12-08",
   "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds": "2026-12-08",
-  "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin": "2026-12-08"
+  "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin": "2026-12-08",
+  "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial": "2026-12-09",
+  "https://techorange.com/2026/12/08/interoperable-context-ai-agents": "2026-12-09",
+  "https://techorange.com/2026/12/08/google-commitment-tuning-reasoning-models": "2026-12-09",
+  "https://techorange.com/2026/12/09/china-ai-compute-southeast-asia-moore-threads": "2026-12-09",
+  "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing": "2026-12-09",
+  "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock": "2026-12-09",
+  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "2026-12-09",
+  "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents": "2026-12-09",
+  "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick": "2026-12-09",
+  "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow": "2026-12-09",
+  "https://towardsdatascience.com/federated-learning-for-generative-ai-explained": "2026-12-09",
+  "https://simonwillison.net/2026/Dec/7/llm": "2026-12-09",
+  "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression": "2026-12-09",
+  "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained": "2026-12-09"
  }
 }
