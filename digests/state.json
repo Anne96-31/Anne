@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:53:18+08:00",
+ "updated": "2026-12-10T13:07:32+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -751,6 +751,20 @@
   "https://towardsdatascience.com/federated-learning-for-generative-ai-explained": "2026-12-09",
   "https://simonwillison.net/2026/Dec/7/llm": "2026-12-09",
   "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression": "2026-12-09",
-  "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained": "2026-12-09"
+  "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained": "2026-12-09",
+  "https://techorange.com/2026/12/09/2027-trend-ai-shift": "2026-12-10",
+  "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router": "2026-12-10",
+  "https://techorange.com/2026/12/10/openrouter-token-usage-surges-25x": "2026-12-10",
+  "https://techorange.com/2026/12/09/ai-powered-physics-engine": "2026-12-10",
+  "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide": "2026-12-10",
+  "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": "2026-12-10",
+  "https://huggingface.co/blog/recall-eval": "2026-12-10",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10",
+  "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay": "2026-12-10",
+  "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": "2026-12-10",
+  "https://www.analyticsvidhya.com/blog/2026/12/ai-research-papers-shaped-modern-ai": "2026-12-10",
+  "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents": "2026-12-10",
+  "https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928": "2026-12-10",
+  "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate": "2026-12-10"
  }
 }
