@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:07:32+08:00",
+ "updated": "2026-12-11T15:12:19+08:00",
  "seen": {
   "https://techorange.com/2026/10/10/machinenative-economy": "2026-10-12",
   "https://towardsdatascience.com/agentic-systems-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-12",
@@ -765,6 +765,20 @@
   "https://www.analyticsvidhya.com/blog/2026/12/ai-research-papers-shaped-modern-ai": "2026-12-10",
   "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents": "2026-12-10",
   "https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928": "2026-12-10",
-  "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate": "2026-12-10"
+  "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate": "2026-12-10",
+  "https://techorange.com/2026/12/11/jcrew-anthropic-ai": "2026-12-11",
+  "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": "2026-12-11",
+  "https://techorange.com/2026/12/11/cathaylife-fitback-ai": "2026-12-11",
+  "https://techorange.com/2026/12/11/claude-explore-artifacts-beta": "2026-12-11",
+  "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore": "2026-12-11",
+  "https://machinelearning.apple.com/research/astra-bench": "2026-12-11",
+  "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai": "2026-12-11",
+  "https://machinelearning.apple.com/research/knack-sample-efficient-learning": "2026-12-11",
+  "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore": "2026-12-11",
+  "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them": "2026-12-11",
+  "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama": "2026-12-11",
+  "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations": "2026-12-11",
+  "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more": "2026-12-11",
+  "https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review": "2026-12-11"
  }
 }
