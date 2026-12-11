@@ -1,6 +1,6 @@
-# 📈 台股每日投資日報 — 2026-12-11
+# 📈 台股每日投資日報 — 2026-12-12
 
-價格資料日：**2026-12-10**｜掃描 800 檔高流動性上市櫃股票｜入選 **44** 檔
+價格資料日：**2026-12-11**｜掃描 800 檔高流動性上市櫃股票｜入選 **31** 檔
 
 > ⚠️ 本報告由程式依公開資料自動產生，僅供學習與研究參考，不構成任何投資建議。技術訊號不保證未來報酬，投資前請自行判斷並承擔風險。
 
@@ -8,23 +8,23 @@
 
 | 指標 | 最新 | 日漲跌 | 5日漲跌 | 資料日 |
 |---|---:|---:|---:|---|
-| 台股加權指數 | 38,880.12 | 🔺 +0.64% | 🔻 -7.52% | 12/10 |
-| 櫃買指數 | 310.27 | 🔺 +2.69% | 🔻 -4.51% | 12/10 |
-| 上市成交金額(億，含零股盤後) | 6,063.75 | 🔺 +7.00% | 🔻 -22.60% | 12/10 |
-| 台積電 ADR | 324.26 | 🔻 -5.03% | 🔻 -13.77% | 12/10 |
-| 費城半導體 | 8,794.95 | 🔻 -4.69% | 🔻 -12.07% | 12/10 |
-| 那斯達克 | 23,334.34 | 🔻 -3.03% | 🔻 -5.81% | 12/10 |
-| 標普 500 | 7,046.57 | 🔻 -2.91% | 🔻 -4.85% | 12/10 |
-| 道瓊工業 | 49,148.59 | 🔻 -3.13% | 🔻 -3.93% | 12/10 |
-| 日經 225 | 59,354.99 | 🔻 -1.10% | 🔻 -2.11% | 12/09 |
-| 韓國 KOSPI | 5,260.88 | 🔻 -1.27% | 🔻 -1.64% | 12/09 |
-| 上證指數 | 3,635.07 | 🔻 -0.12% | 🔻 -0.89% | 12/09 |
-| VIX 恐慌指數 | 26.23 | 🔺 +26.53% | 🔺 +42.09% | 12/10 |
-| 美國 10 年債殖利率 | 4.93 | 🔻 -0.16% | 🔻 -2.90% | 12/10 |
-| 美元指數 | 105.70 | 🔺 +1.00% | 🔺 +0.63% | 12/10 |
-| 美元/新台幣 | 33.04 | 🔺 +0.23% | 🔺 +0.23% | 12/10 |
-| WTI 原油 | 81.20 | 🔻 -0.99% | 🔻 -3.75% | 12/10 |
-| 黃金 | 3,697.80 | 🔻 -2.74% | 🔻 -1.94% | 12/10 |
+| 台股加權指數 | 36,814.39 | 🔻 -5.31% | 🔻 -10.13% | 12/11 |
+| 櫃買指數 | 290.70 | 🔻 -6.31% | 🔻 -8.56% | 12/11 |
+| 上市成交金額(億，含零股盤後) | 6,196.79 | 🔺 +2.19% | 🔻 -29.85% | 12/11 |
+| 台積電 ADR | 330.97 | 🔺 +2.07% | 🔻 -7.66% | 12/11 |
+| 費城半導體 | 9,167.84 | 🔺 +4.24% | 🔻 -2.08% | 12/11 |
+| 那斯達克 | 23,587.96 | 🔺 +1.09% | 🔻 -2.48% | 12/11 |
+| 標普 500 | 7,066.17 | 🔺 +0.28% | 🔻 -3.16% | 12/11 |
+| 道瓊工業 | 48,993.88 | 🔻 -0.31% | 🔻 -3.48% | 12/11 |
+| 日經 225 | 59,814.04 | 🔺 +0.77% | 🔻 -2.91% | 12/10 |
+| 韓國 KOSPI | 5,351.09 | 🔺 +1.71% | 🔻 -3.03% | 12/10 |
+| 上證指數 | 3,652.71 | 🔺 +0.49% | 🔻 -0.31% | 12/10 |
+| VIX 恐慌指數 | 23.25 | 🔻 -11.36% | 🔺 +7.29% | 12/11 |
+| 美國 10 年債殖利率 | 4.88 | 🔻 -0.93% | 🔻 -2.77% | 12/11 |
+| 美元指數 | 105.49 | 🔻 -0.17% | 🔺 +0.57% | 12/11 |
+| 美元/新台幣 | 33.04 | 🔺 +0.13% | 🔺 +0.38% | 12/11 |
+| WTI 原油 | 76.95 | 🔻 -6.06% | 🔻 -7.46% | 12/11 |
+| 黃金 | 3,753.40 | 🔺 +0.20% | 🔻 -0.79% | 12/11 |
 
 ## 2. 籌碼：三大法人與融資融券
 
@@ -32,22 +32,22 @@
 
 | 法人 | 買進(億) | 賣出(億) | 買賣超(億) |
 |---|---:|---:|---:|
-| 自營商(自行買賣) | 53.69 | 62.48 | -8.79 |
-| 自營商(避險) | 21.86 | 17.65 | +4.21 |
-| 投信 | 185.49 | 167.06 | +18.43 |
-| 外資及陸資(不含外資自營商) | 2,405.18 | 2,488.15 | -82.98 |
+| 自營商(自行買賣) | 40.04 | 115.81 | -75.78 |
+| 自營商(避險) | 13.94 | 46.66 | -32.72 |
+| 投信 | 156.97 | 254.13 | -97.16 |
+| 外資及陸資(不含外資自營商) | 1,906.54 | 2,408.42 | -501.88 |
 | 外資自營商 | 0.00 | 0.00 | +0.00 |
-| 合計 | 2,666.21 | 2,735.35 | **-69.14** |
+| 合計 | 2,117.49 | 2,825.02 | **-707.54** |
 
 ### 融資融券餘額
 
 | 市場 | 項目 | 餘額 | 增減 |
 |---|---|---:|---:|
-| 上市 | 融資金額(億) | 4,334.03 | +42.03 |
-| 上市 | 融資(張) | 8,530,749 | +24,342 |
-| 上市 | 融券(張) | 198,538 | +11,240 |
-| 上櫃 | 融資(張) | 1,905,679 | +2,348 |
-| 上櫃 | 融券(張) | 26,180 | +448 |
+| 上市 | 融資金額(億) | 4,238.24 | -95.79 |
+| 上市 | 融資(張) | 8,497,390 | -33,357 |
+| 上市 | 融券(張) | 203,135 | +4,597 |
+| 上櫃 | 融資(張) | 1,894,680 | -10,998 |
+| 上櫃 | 融券(張) | 24,495 | -1,685 |
 
 > 💡 **怎麼看融資**：融資是散戶借錢買股。指數跌、融資卻增加＝散戶逆勢攤平，籌碼變亂，反彈容易遇賣壓；指數跌、融資大減＝斷頭或主動去槓桿，賣壓宣洩後籌碼反而變乾淨。融券增加代表看空的人變多，但券多也可能在上漲時引發軋空。
 
@@ -57,48 +57,39 @@
 
 | # | 代號 | 名稱 | 市場 | 產業 | 收盤 | 漲跌 | 訊號 | 評分 | 區間位置 | 量比 | RSI | 站上月線 | 均額(百萬) |
 |---:|---|---|---|---|---:|---:|---|:---:|---:|---:|---:|:---:|---:|
-| 1 | 2345 | 智邦 | 上市 | 通信網路 | 1,685.00 | +1.51% | DIF翻正 | ⭐⭐⭐⭐⭐⭐ 6 | 30% | 1.66 | 55 | ✅ | 9,314 |
-| 2 | 6919 | 康霈* | 上市 | 生技醫療 | 83.90 | +4.74% | DIF翻正 | ⭐⭐⭐⭐⭐⭐ 6 | 41% | 1.84 | 64 | ✅ | 649 |
-| 3 | 4583 | 台灣精銳 | 上市 | 電機機械 | 411.00 | +8.59% | DIF翻正 | ⭐⭐⭐⭐⭐⭐ 6 | 31% | 3.57 | 61 | ✅ | 76 |
-| 4 | 6263 | 普萊德 | 上櫃 | 通信網路 | 169.50 | +5.61% | DIF翻正 | ⭐⭐⭐⭐⭐⭐ 6 | 81% | 4.84 | 63 | ✅ | 49 |
-| 5 | 2006 | 東和鋼鐵 | 上市 | 鋼鐵 | 90.10 | +5.26% | DIF翻正 | ⭐⭐⭐⭐⭐⭐ 6 | 87% | 1.54 | 64 | ✅ | 118 |
-| 6 | 3044 | 健鼎 | 上市 | 電子零組件 | 518.00 | -3.00% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 68% | 2.33 | 53 | ✅ | 2,732 |
-| 7 | 2049 | 上銀 | 上市 | 電機機械 | 319.00 | +3.74% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 53% | 1.92 | 58 | ✅ | 1,522 |
-| 8 | 8069 | 元太 | 上櫃 | 光電 | 137.50 | +1.85% | 低檔金叉 | ⭐⭐⭐⭐⭐ 5 | 21% | 0.92 | 54 | ✅ | 2,107 |
-| 9 | 2395 | 研華 | 上市 | 電腦週邊 | 674.00 | +0.15% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 78% | 0.91 | 60 | ✅ | 1,528 |
-| 10 | 8234 | 新漢 | 上櫃 | 電腦週邊 | 66.00 | +4.76% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 78% | 6.06 | 70 | ✅ | 90 |
-| 11 | 3051 | 力特 | 上市 | 光電 | 24.60 | +2.71% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 68% | 7.18 | 73 | ✅ | 72 |
-| 12 | 6166 | 凌華 | 上市 | 電腦週邊 | 101.00 | +1.92% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 30% | 1.69 | 58 | ✅ | 118 |
-| 13 | 4540 | 全球傳動 | 上市 | 電機機械 | 57.20 | +7.52% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 73% | 1.90 | 59 | ✅ | 98 |
-| 14 | 2542 | 興富發 | 上市 | 建材營造 | 39.30 | +1.03% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 38% | 0.79 | 57 | ✅ | 178 |
-| 15 | 4556 | 旭然 | 上櫃 | 其他 | 119.50 | +9.63% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 68% | 2.77 | 68 | ✅ | 43 |
-| 16 | 2633 | 台灣高鐵 | 上市 | 航運 | 25.45 | +1.19% | 低檔金叉 | ⭐⭐⭐⭐⭐ 5 | 43% | 0.91 | 50 | ✅ | 132 |
-| 17 | 9945 | 潤泰新 | 上市 | 其他 | 26.15 | +1.95% | 低檔金叉 | ⭐⭐⭐⭐⭐ 5 | 22% | 0.67 | 47 | ✅ | 135 |
-| 18 | 4770 | 上品 | 上市 | 化學 | 259.00 | +2.17% | 低檔金叉 | ⭐⭐⭐⭐⭐ 5 | 49% | 0.40 | 50 | ✅ | 164 |
-| 19 | 3379 | 彬台 | 上櫃 | 電機機械 | 33.80 | +9.92% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 84% | 1.17 | 62 | ✅ | 42 |
-| 20 | 1215 | 卜蜂 | 上市 | 食品 | 103.50 | +1.47% | 低檔金叉 | ⭐⭐⭐⭐⭐ 5 | 26% | 0.98 | 53 | ✅ | 46 |
-| 21 | 2884 | 玉山金 | 上市 | 金融保險 | 39.70 | +1.79% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 40% | 0.39 | 41 | — | 1,841 |
-| 22 | 3305 | 昇貿 | 上市 | 其他電子 | 109.00 | +9.99% | DIF翻正 | ⭐⭐⭐⭐ 4 | 38% | 1.13 | 55 | ✅ | 411 |
-| 23 | 2912 | 統一超 | 上市 | 貿易百貨 | 206.50 | +0.98% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 19% | 0.52 | 46 | — | 553 |
-| 24 | 4961 | 天鈺 | 上市 | 半導體 | 183.50 | +2.51% | DIF翻正 | ⭐⭐⭐⭐ 4 | 78% | 0.99 | 57 | ✅ | 189 |
-| 25 | 9939 | 宏全 | 上市 | 其他 | 125.50 | +2.45% | DIF翻正 | ⭐⭐⭐⭐ 4 | 40% | 1.28 | 62 | ✅ | 139 |
-| 26 | 6163 | 華電網 | 上櫃 | 資訊服務 | 41.30 | +7.97% | DIF翻正 | ⭐⭐⭐⭐ 4 | 56% | 0.66 | 57 | ✅ | 220 |
-| 27 | 8464 | 億豐 | 上市 | 居家生活 | 365.00 | +2.24% | DIF翻正 | ⭐⭐⭐⭐ 4 | 45% | 0.75 | 53 | ✅ | 149 |
-| 28 | 6620 | 漢達 | 上櫃 | 生技醫療 | 83.80 | +2.95% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 12% | 0.69 | 41 | — | 162 |
-| 29 | 3209 | 全科 | 上市 | 電子通路 | 46.90 | +5.87% | DIF翻正 | ⭐⭐⭐⭐ 4 | 38% | 0.94 | 57 | ✅ | 72 |
-| 30 | 3141 | 晶宏 | 上櫃 | 半導體 | 64.00 | +5.61% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 14% | 0.86 | 46 | — | 87 |
-| 31 | 2915 | 潤泰全 | 上市 | 貿易百貨 | 51.10 | +1.19% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 19% | 0.71 | 43 | — | 104 |
-| 32 | 9910 | 豐泰 | 上市 | 運動休閒 | 56.80 | +3.65% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 17% | 0.48 | 43 | — | 145 |
-| 33 | 6609 | 瀧澤科 | 上櫃 | 電機機械 | 45.75 | +6.27% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 44% | 0.55 | 52 | ✅ | 110 |
-| 34 | 8289 | 泰藝 | 上櫃 | 電子零組件 | 40.10 | -0.62% | DIF翻正 | ⭐⭐⭐⭐ 4 | 25% | 0.64 | 49 | ✅ | 40 |
-| 35 | 1736 | 喬山 | 上市 | 運動休閒 | 102.00 | +0.00% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 8% | 0.55 | 42 | — | 32 |
-| 36 | 6962 | 奕力-KY | 上市 | 半導體 | 27.15 | +1.88% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 17% | 0.36 | 46 | — | 43 |
-| 37 | 9911 | 櫻花 | 上市 | 居家生活 | 78.30 | +0.38% | DIF翻正 | ⭐⭐⭐⭐ 4 | 38% | 0.43 | 55 | ✅ | 34 |
-| 38 | 2204 | 中華 | 上市 | 汽車 | 48.40 | +0.31% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 18% | 0.37 | 40 | — | 38 |
-| 39 | 3533 | 嘉澤 | 上市 | 電子零組件 | 1,555.00 | +2.64% | 低檔金叉 | ⭐⭐⭐ 3 | 15% | 0.26 | 46 | — | 2,390 |
-| 40 | 4763 | 材料*-KY | 上市 | 化學 | 33.80 | +0.00% | 低檔金叉 | ⭐⭐⭐ 3 | 8% | 1.22 | 38 | — | 182 |
+| 1 | 5475 | 德宏 | 上櫃 | 電子零組件 | 164.50 | +7.87% | 低檔金叉 | ⭐⭐⭐⭐⭐⭐ 6 | 36% | 3.50 | 50 | ✅ | 967 |
+| 2 | 6919 | 康霈* | 上市 | 生技醫療 | 80.30 | -4.29% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 35% | 1.92 | 60 | ✅ | 696 |
+| 3 | 2316 | 楠梓電 | 上市 | 電子零組件 | 128.50 | -4.81% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 26% | 1.67 | 53 | ✅ | 615 |
+| 4 | 6263 | 普萊德 | 上櫃 | 通信網路 | 160.50 | -5.31% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 60% | 3.16 | 55 | ✅ | 56 |
+| 5 | 2006 | 東和鋼鐵 | 上市 | 鋼鐵 | 87.90 | -2.44% | DIF翻正 | ⭐⭐⭐⭐⭐ 5 | 78% | 1.22 | 57 | ✅ | 124 |
+| 6 | 2633 | 台灣高鐵 | 上市 | 航運 | 25.40 | -0.20% | 低檔金叉 | ⭐⭐⭐⭐⭐ 5 | 40% | 0.69 | 50 | ✅ | 134 |
+| 7 | 1215 | 卜蜂 | 上市 | 食品 | 103.00 | -0.48% | 低檔金叉 | ⭐⭐⭐⭐⭐ 5 | 24% | 0.92 | 51 | ✅ | 47 |
+| 8 | 2345 | 智邦 | 上市 | 通信網路 | 1,535.00 | -8.90% | DIF翻正 | ⭐⭐⭐⭐ 4 | 20% | 0.83 | 48 | ✅ | 9,342 |
+| 9 | 2395 | 研華 | 上市 | 電腦週邊 | 649.00 | -3.71% | DIF翻正 | ⭐⭐⭐⭐ 4 | 69% | 1.07 | 55 | ✅ | 1,565 |
+| 10 | 3305 | 昇貿 | 上市 | 其他電子 | 101.00 | -7.34% | DIF翻正 | ⭐⭐⭐⭐ 4 | 24% | 1.15 | 49 | ✅ | 379 |
+| 11 | 3051 | 力特 | 上市 | 光電 | 23.90 | -2.85% | DIF翻正 | ⭐⭐⭐⭐ 4 | 62% | 3.72 | 69 | ✅ | 86 |
+| 12 | 9939 | 宏全 | 上市 | 其他 | 124.50 | -0.80% | DIF翻正 | ⭐⭐⭐⭐ 4 | 36% | 1.45 | 58 | ✅ | 147 |
+| 13 | 6166 | 凌華 | 上市 | 電腦週邊 | 95.80 | -5.15% | DIF翻正 | ⭐⭐⭐⭐ 4 | 24% | 1.44 | 52 | ✅ | 124 |
+| 14 | 3209 | 全科 | 上市 | 電子通路 | 42.25 | -9.91% | DIF翻正 | ⭐⭐⭐⭐ 4 | 10% | 2.55 | 45 | — | 72 |
+| 15 | 8464 | 億豐 | 上市 | 居家生活 | 362.50 | -0.68% | DIF翻正 | ⭐⭐⭐⭐ 4 | 41% | 1.02 | 51 | ✅ | 150 |
+| 16 | 2542 | 興富發 | 上市 | 建材營造 | 38.90 | -1.02% | DIF翻正 | ⭐⭐⭐⭐ 4 | 33% | 0.78 | 54 | ✅ | 176 |
+| 17 | 4961 | 天鈺 | 上市 | 半導體 | 178.00 | -3.00% | DIF翻正 | ⭐⭐⭐⭐ 4 | 67% | 0.59 | 51 | ✅ | 185 |
+| 18 | 6163 | 華電網 | 上櫃 | 資訊服務 | 37.20 | -9.93% | DIF翻正 | ⭐⭐⭐⭐ 4 | 36% | 0.52 | 49 | ✅ | 216 |
+| 19 | 4540 | 全球傳動 | 上市 | 電機機械 | 52.20 | -8.74% | DIF翻正 | ⭐⭐⭐⭐ 4 | 54% | 0.84 | 51 | ✅ | 99 |
+| 20 | 4583 | 台灣精銳 | 上市 | 電機機械 | 370.00 | -9.98% | DIF翻正 | ⭐⭐⭐⭐ 4 | 18% | 0.98 | 51 | ✅ | 77 |
+| 21 | 4556 | 旭然 | 上櫃 | 其他 | 108.00 | -9.62% | DIF翻正 | ⭐⭐⭐⭐ 4 | 53% | 1.42 | 59 | ✅ | 45 |
+| 22 | 9911 | 櫻花 | 上市 | 居家生活 | 77.70 | -0.77% | DIF翻正 | ⭐⭐⭐⭐ 4 | 33% | 0.61 | 52 | ✅ | 34 |
+| 23 | 2206 | 三陽工業 | 上市 | 汽車 | 61.00 | -1.13% | 低檔金叉 | ⭐⭐⭐⭐ 4 | 42% | 0.55 | 44 | — | 37 |
+| 24 | 3044 | 健鼎 | 上市 | 電子零組件 | 482.00 | -6.95% | DIF翻正 | ⭐⭐⭐ 3 | 54% | 0.90 | 48 | — | 2,605 |
+| 25 | 2884 | 玉山金 | 上市 | 金融保險 | 39.10 | -1.51% | 低檔金叉 | ⭐⭐⭐ 3 | 37% | 0.57 | 39 | — | 1,812 |
+| 26 | 2912 | 統一超 | 上市 | 貿易百貨 | 203.50 | -1.45% | 低檔金叉 | ⭐⭐⭐ 3 | 11% | 0.43 | 42 | — | 555 |
+| 27 | 4770 | 上品 | 上市 | 化學 | 247.00 | -4.63% | 低檔金叉 | ⭐⭐⭐ 3 | 38% | 0.75 | 46 | — | 151 |
+| 28 | 3141 | 晶宏 | 上櫃 | 半導體 | 58.70 | -8.28% | 低檔金叉 | ⭐⭐⭐ 3 | 2% | 0.68 | 41 | — | 80 |
+| 29 | 9910 | 豐泰 | 上市 | 運動休閒 | 54.70 | -3.70% | 低檔金叉 | ⭐⭐⭐ 3 | 6% | 0.35 | 39 | — | 142 |
+| 30 | 9945 | 潤泰新 | 上市 | 其他 | 24.90 | -4.78% | 低檔金叉 | ⭐⭐ 2 | 0% | 1.45 | 38 | — | 136 |
+| 31 | 1736 | 喬山 | 上市 | 運動休閒 | 99.40 | -2.55% | 低檔金叉 | ⭐⭐ 2 | 2% | 1.06 | 38 | — | 32 |
 
-**訊號集中產業**：電機機械（5）、電子零組件（3）、電腦週邊（3）、其他（3）、化學（3）、貿易百貨（3）、半導體（3）、居家生活（3）
+**訊號集中產業**：電子零組件（3）、其他（3）、通信網路（2）、電腦週邊（2）、居家生活（2）、半導體（2）、電機機械（2）、運動休閒（2）
 
 > 若同一產業多檔同時翻揚，可能代表類股輪動資金進駐，值得進一步研究該產業的基本面催化劑。
 
@@ -122,47 +113,47 @@
 
 ### 🇹🇼 台股盤勢與法人動向
 
-- [台積電ADR跌約5% 較台股溢價收斂至約1.5% - 優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yMjMwSTVGUDJKREhYVjBsZThwX2JRMlpnMm1qVm0tLWlXM1JsZEV2S01WTk9IR250bTNwVVFJT3hoX1RGRURUU2dTMzFQZ2dUOG9XT3l3?oc=5) — 優分析 UAnalyze `12/11 07:32`
-- [美股週四下跌，台股週五恐開低](https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%B1%E5%9B%9B%E4%B8%8B%E8%B7%8C-%E5%8F%B0%E8%82%A1%E9%80%B1%E4%BA%94%E6%81%90%E9%96%8B%E4%BD%8E-232012196.html) `12/11 07:20`
-- [AI恐現資金缺口、Fed釋鷹派訊號！道瓊重挫1586點、美股七巨頭全收黑　台積電ADR摔近5%](https://tw.stock.yahoo.com/news/ai%E6%81%90%E7%8F%BE%E8%B3%87%E9%87%91%E7%BC%BA%E5%8F%A3-fed%E9%87%8B%E9%B7%B9%E6%B4%BE%E8%A8%8A%E8%99%9F-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB1586%E9%BB%9E-%E7%BE%8E%E8%82%A1%E4%B8%83%E5%B7%A8%E9%A0%AD%E5%85%A8%E6%94%B6%E9%BB%91-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%91%94%E8%BF%915-231500718.html) `12/11 07:15`
-- [台積電秒填息能進場？不敗教主揭營收多63％真相 出手等3訊號](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%A7%92%E5%A1%AB%E6%81%AF%E8%83%BD%E9%80%B2%E5%A0%B4-%E4%B8%8D%E6%95%97%E6%95%99%E4%B8%BB%E6%8F%AD%E7%87%9F%E6%94%B6%E5%A4%9A63-%E7%9C%9F%E7%9B%B8-%E5%87%BA%E6%89%8B%E7%AD%893%E8%A8%8A%E8%99%9F-230530508.html) `12/11 07:05`
-- [錢鏡你家1／台股連漲6季首見黑K！鍾國忠揭年底關鍵點位　失守恐盤整半年](https://tw.news.yahoo.com/%E9%8C%A2%E9%8F%A1%E4%BD%A0%E5%AE%B61-%E5%8F%B0%E8%82%A1%E9%80%A3%E6%BC%B26%E5%AD%A3%E9%A6%96%E8%A6%8B%E9%BB%91k-%E9%8D%BE%E5%9C%8B%E5%BF%A0%E6%8F%AD%E5%B9%B4%E5%BA%95%E9%97%9C%E9%8D%B5%E9%BB%9E%E4%BD%8D-%E5%A4%B1%E5%AE%88%E6%81%90%E7%9B%A4%E6%95%B4%E5%8D%8A%E5%B9%B4-230000253.html) `12/11 07:00`
-- [高盛看好聯發科三大成長動能 維持7,100元目標價](https://tw.news.yahoo.com/%E9%AB%98%E7%9B%9B%E7%9C%8B%E5%A5%BD%E8%81%AF%E7%99%BC%E7%A7%91%E4%B8%89%E5%A4%A7%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD-%E7%B6%AD%E6%8C%817-100%E5%85%83%E7%9B%AE%E6%A8%99%E5%83%B9-224606047.html) `12/11 06:46`
-- [聯發科上月營收715億創高 今年美元業績增幅可望優於預期](https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E4%B8%8A%E6%9C%88%E7%87%9F%E6%94%B6715%E5%84%84%E5%89%B5%E9%AB%98-%E4%BB%8A%E5%B9%B4%E7%BE%8E%E5%85%83%E6%A5%AD%E7%B8%BE%E5%A2%9E%E5%B9%85%E5%8F%AF%E6%9C%9B%E5%84%AA%E6%96%BC%E9%A0%90%E6%9C%9F-224606626.html) `12/11 06:46`
-- [美股大跌！台指期夜盤狂瀉1273點　台積電期貨下殺](https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E7%8B%82%E7%80%891273%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9C%9F%E8%B2%A8%E4%B8%8B%E6%AE%BA-224235248.html) `12/11 06:42`
+- [台股盤前／科技股回血費半飆4.2%！台積電期貨盤後漲35元　台股拚止跌](https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%A7%91%E6%8A%80%E8%82%A1%E5%9B%9E%E8%A1%80%E8%B2%BB%E5%8D%8A%E9%A3%864-2-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9C%9F%E8%B2%A8%E7%9B%A4%E5%BE%8C%E6%BC%B235%E5%85%83-%E5%8F%B0%E8%82%A1%E6%8B%9A%E6%AD%A2%E8%B7%8C-235000286.html) `12/12 07:50`
+- [台股重摔2065點「史上收盤第6大」！　金管會說話了](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%87%8D%E6%91%942065%E9%BB%9E-%E5%8F%B2%E4%B8%8A%E6%94%B6%E7%9B%A4%E7%AC%AC6%E5%A4%A7-%E9%87%91%E7%AE%A1%E6%9C%83%E8%AA%AA%E8%A9%B1%E4%BA%86-234000331.html) `12/12 07:40`
+- [友達ADR11日下跌0.1115美元跌幅1.58%折台股23.02元](https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr11%E6%97%A5%E4%B8%8B%E8%B7%8C0-1115%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%851-58-%E6%8A%98%E5%8F%B0%E8%82%A123-02%E5%85%83-233135512.html) `12/12 07:31`
+- [中華電信ADR11日上漲0.03美元漲幅0.06%折台股170.51元](https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1adr11%E6%97%A5%E4%B8%8A%E6%BC%B20-03%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-06-%E6%8A%98%E5%8F%B0%E8%82%A1170-51%E5%85%83-233131625.html) `12/12 07:31`
+- [聯電ADR11日上漲0.08美元漲幅0.61%折台股86.98元](https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr11%E6%97%A5%E4%B8%8A%E6%BC%B20-08%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-61-%E6%8A%98%E5%8F%B0%E8%82%A186-98%E5%85%83-233129566.html) `12/12 07:31`
+- [台積電ADR11日上漲6.71美元漲幅2.07%折台股2190.76元](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr11%E6%97%A5%E4%B8%8A%E6%BC%B26-71%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-07-%E6%8A%98%E5%8F%B0%E8%82%A12190-76%E5%85%83-233127403.html) `12/12 07:31`
+- [科技權值股回神！美光狂漲6%、美股四指數漲多跌少   台積電ADR上揚2.07%](https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80%E6%AC%8A%E5%80%BC%E8%82%A1%E5%9B%9E%E7%A5%9E-%E7%BE%8E%E5%85%89%E7%8B%82%E6%BC%B26-%E7%BE%8E%E8%82%A1%E5%9B%9B%E6%8C%87%E6%95%B8%E6%BC%B2%E5%A4%9A%E8%B7%8C%E5%B0%91-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B8%8A%E6%8F%9A2-07-231500123.html) `12/12 07:15`
+- [台股狂瀉逾2千點該進場？法人點名半導體與AI具長線價值　4類非電股可留意](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8B%82%E7%80%89%E9%80%BE2%E5%8D%83%E9%BB%9E%E8%A9%B2%E9%80%B2%E5%A0%B4-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%88%87ai%E5%85%B7%E9%95%B7%E7%B7%9A%E5%83%B9%E5%80%BC-4%E9%A1%9E%E9%9D%9E%E9%9B%BB%E8%82%A1%E5%8F%AF%E7%95%99%E6%84%8F-230400293.html) `12/12 07:04`
 
 ### 🔬 產業趨勢：半導體 / AI / 電子供應鏈
 
-- [台積電第4季營收恐落後預期 伯恩斯坦：美晶片禁令衝擊出貨 - 經濟日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE5GZjdGZ1JrREcxYUxJQmJ5TVZYaG1mWnN4Q3d1WUNHYnhuOF8zeHlGbTZNeHhFOGhFNUJKUmxONEtUTWUxVUZFRUN1UVRBS0RzUDA5NDg1RHhiejdlYzZIbmdsR3VSZkFOZlI0b1JEa2hLV0xIRnV30gFfQVVfeXFMTWZLVmtlamMwcThObzE1Z18xTFhNbllyak01TEdOTW04dGlYOHcxSUgwbkpFUFlsN080M2xUSTg3QXhWbGlOSVRIclJCcWxMRFZIQWxnS3haNndydGMydDg?oc=5) — 經濟日報 `12/11 07:39`
-- [《亞洲科技股美國掛牌行情4-1》10日台積電收盤跌4.73％ - 富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW9OMU1FRmlXSkhIdjJPMGI4WHo4VUtScGhtVGRtRTNMTlpvU21LLTJvSW9ITjBYQ0NxUmR0ZUhTcHhxZ2l5V1JHR1RKLVlhSllreXBvNUZUdjZRdUhyM3JuWkJ0TTJBZi14YWhMY3NXRk15NzRUc1lMd25OOWd3NlNGNTByb1Fv?oc=5) — 富聯網 `12/11 07:33`
-- [莫迪揭幕印度半導體展 手機進口依賴降至百分之零點零二 - 商傳媒](https://news.google.com/rss/articles/CBMikwNBVV95cUxPRzBkaVVtbUtnYS1wM1U5MVlhNUtkMG5JbGZ0ZzBBbWpYUDBuXzgwd2h5Y19KZHY4OWszaEw0bUU1Qm13U0RxYVYtZXhNdndDS1RkckttSnBLM19aVC1WYmdkMzJvYzZhSV83UUItOVZWSGFZUDdDWi1WZHJJWllUTTRNeUViTXQ5NkRlQ3ZsQTZidUd3TGJDVExaaWNHTzhaRFRQXzlRM3hGVHc4VHhUZlZ1bXFMZDB4YmM3UTJ4MWhzWjZhT0F1eUMzQnU3T2poUWtMYWNPWTdzOHNXSXVjazZGa29XY05SVzdfVWpnV1FiaHNpcVZxeW96M2JKWUdsVU94RlVPZVVxcFJYOGNmaTlwbXNJZlM0WG9oUXlUSGNibkJNallhQ05qZ3FxSm1IeGtFOGRKUWZyOC1QTmNpQWRmeXJ0RVppb0NGc193YUFBeWNoZFJqNTNfTzYtcVlmOUp6WEJTYndTTkpiTU5yblZhb1hSN2JqdWh0T2VLR09tNVl1ZHFxX0VXR3JTTTBqeVZJ?oc=5) — 商傳媒 `12/11 07:29`
-- [風評：張忠謀的真話，經濟部的瞎話，卓榮泰的蠢話 | 主筆室 | 評論 - 風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XWjh4Skl1Q2lhTzlDeFA0d25EUEJOUU05OFNsS2x4TVhFN1Q0dUJzUW5Md1hzeFkza3lJazBTSXhuM3QzeXFXVUc5UkZOdw?oc=5) — 風傳媒 `12/11 07:20`
-- [🥰空方攻擊AI融資疑慮升高，Fed升息1碼明年預期2碼，美 - CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Gd25WU0lBSkp3dFdvUWNHT0VsVXBBYXh2cDBobjAzNUtabUkxZTVUbHBTMHRqSG9VMkdkYXEyemM1aGU2NDloY2dyanF4OEJLa3ZjUEotaTM?oc=5) — CMoney `12/11 07:16`
-- [NSA 加速推動後量子密碼導入，帶動半導體與網通設備規格升級商機 - TechNews 科技新報](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUY5V1BaLTFydVpMSlNBSmhKUEVIbFBZY2FHeFoxVm1ZaTJxYWR6VG40ZnVJRF9UbXFaZEZjeUtfSEo0Wlh4ZU9laUpQVmEtQ1p1VUFVNlR6Tjk2Z2JYRjhfLWQxY3ItV3lWRGpmNmVFQTJReGkxT0xlMldVRGY5a183MnhHd25hbWJ1dTNrM1JydFN6Qk5ndVpWTnFkZWRhRVdZMV9B?oc=5) — TechNews 科技新報 `12/11 07:01`
-- [美股：費城半導體指數12/10大跌433.19點或4.69%，收8794.95點 - 富聯網](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkZIZGMzdWhqRnVQZEdfLXlRaU5KS1Z1RjkyZlRBdG1WZDlpQTR3Ull1djhXOTFITlR4cUg3ZDk4bUJXSWNkTG8xWmo0b0xaTHNkY01MTktOVWZyTV9mMk14MzZHSXJtbnM3cEl1NGc0Szh2Z3Z4NkVFUVJjdFBwcnFEb2d6bGNvMWNkZTlIMjhtQQ?oc=5) — 富聯網 `12/11 07:00`
-- [輝達自揭涉台晶片出口違規風險 恐面臨美國重大罰款 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQYV9kVUZNX1FEQ0pscFROSjdCVTZuNmRVMGIwaXNuSVY0N1FvSEs5QWtsYzVXN25aSW9TQTlNV1NUR2hfbHM3QUhJdkhKaXptMUJzNFdIU2dIV0YtS0JCeFJxcDlrNUxzSE1LVWFxR0x6LVdSZVptamhDOFZxRm5GdHlPNmQtbjU3c3BkODJtQVVMYUdxb1IwR1d0VlNYTmhrWmJMTHFMRDV6ajJVYnBrUTNXMTgyM3dEa2NKM1VhZWRSdFZucV9zY3RpN1p2dENIck8xUFZtU2pWVGRPbktVNVlaVEdwQ3htTEd2Qkt1WFRTRHI5dkdKVUJYMWhwd2l2Mmp0dzVKdURUYkQ5b05MUy1keFNfd0NUQm96bkJlR3VBenpMUW1zd2sxQ05fa1Q3b3Z2UVJkMDczZzlJUEJhSGt1ZDU1VHdtUmVUWlF6RHQzNUc4VXBiUG5tRGM?oc=5) — LIFE 生活網 `12/11 06:54`
+- [台股盤前／科技股回血費半飆4.2%！台積電期貨盤後漲35元 台股拚止跌 - 三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE52eHJqeU82a2k4R2RZaXhQX1ZuWUY5TlR5dVFfZjhVQWtBZHo4bC05dlRSU2FZZmlnamtJT2RTeEJHc05PUHdBRkdtSQ?oc=5) — 三立新聞 `12/12 07:49`
+- [NSA 加速推動後量子密碼導入，帶動半導體與網通設備規格升級商機 - TechNews 科技新報](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUY5V1BaLTFydVpMSlNBSmhKUEVIbFBZY2FHeFoxVm1ZaTJxYWR6VG40ZnVJRF9UbXFaZEZjeUtfSEo0Wlh4ZU9laUpQVmEtQ1p1VUFVNlR6Tjk2Z2JYRjhfLWQxY3ItV3lWRGpmNmVFQTJReGkxT0xlMldVRGY5a183MnhHd25hbWJ1dTNrM1JydFN6Qk5ndVpWTnFkZWRhRVdZMV9B?oc=5) — TechNews 科技新報 `12/12 07:43`
+- [台積電ADR溢價近9% 輝達漲1.6% - Yahoo新聞](https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEFheE4zeUlYZW9iRVphOV9BR1BuR3hWWjlJbWVxRU01MlQxWGtaTHpKaEEyM2xkV1AtNjJOYlI5RkdoT3BjclBtWU16OUJPaWxwYnA4SkhHclFHUXlBVUNoVTZtMkVNTnV1UHlqSUVxdjh6VEk1UFlUU05VT0VaRk5lRkQwelFRbXhScW1ad3RYSERzMUtYQ2UwRzRCVEFHQXJvQkVqaDNBQm1sU1J3TldVcUcwV3VYM0hFajNQaUxFX2c0SXRyV0JB?oc=5) — Yahoo新聞 `12/12 07:30`
+- [美將對關鍵量子與半導體技術實施出口管制 - 大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LZkJrUkhDS3l0SXNSWFFGZG1EZWFONDZCR2RZNFNvQ195UVluZ1BmUXNSaGVCSDZQY2pjSHZhaTBtY3ZQZDBGWUtNYXFRaHBkODEwcEJYc1BFVnpRaHllZEZB0gFnQVVfeXFMTXdSZURfSVA4WW9tWTl3cmlQcFpwT0tCNTdxdXRqYzVHSndIVFRNREhpRzQtZTFMVjhHUFBEOHZsOGotMTJfbi1BV0h0Y183Q3JDdUI0b1RwNnZ3SE5rYWFGemRZWHl0dw?oc=5) — 大紀元 `12/12 07:28`
+- [半導體建廠供不應求！千億商機浮現 台灣廠務工程4強成隱形贏家 - Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxNcTcwUE5ENThmSkxEZTZGT2pHSjFYeklnQ0lkS21ROW5NT2FRTnU5WjlKbXl0Z3R1eDNVcHFYT0tjak9OSUNrWXJmeWlfNllocW1hbS1rc2ZmM3NOcUxTZl9heE4tRjFiSmNUb3ZQM3ZxcUMwazNPUGUzclh6OW9hX1JSRjNkeHVHakt4eFhLd3lnMUFXXy1Nc0ZxTFRaOVVBQjlFV1AtYmRuRmdmbDJjZXVOeFMtemRHS2FYM3Btd2ViOVVMYzRfaU5uZ18yOWpxS0dSRHJFTFU2OW9DYUVmRTYxRzNnTDB4TmJxT3RwS3J6bHRELTRCMnRkcmJnQmplSUdqbXIxWnVzY3RCUG5JX2xmVGU5UjBFN1M4Vzlkc05jMmtjVVh1eXJxOVY1UnlOR3RKZG43LWNWR0MzMUo2ZFpyVC1Vb1FNMW1ZV0M1U3FMeG9tcHVRSWtQMGM4UjE4ZFVzWDl6Wk1zbmhZdll6X0ZFbUVyR09qWVV4S3lmUnNfcTFVUmZmY29PQmJZbXlLWmlEeTE3QlFLRUk?oc=5) — Yahoo新聞 `12/12 07:12`
+- [油價重挫助攻科技股跌深反彈！費城半導體指數大漲4.24%，美股唯獨道瓊收黑 | 中央社 | 財經 - 風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IT1F2cW1IdGxUVzNHcEVpRm9XeEluY3RBa0VJTlBaVXJEUWpwdk4tQkQ3S2pWYTByelVQbXhESF9pV3plbTQwdTlSS0J6dw?oc=5) — 風傳媒 `12/12 07:12`
+- [【台股AI壓力測試】AI基建卡關、供應鏈洗牌來了？ 台股狂瀉2065點後法人揭下周反彈觀察點| 財經焦點 - 太報 TaiSounds](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LenIwemxtTTJYYVpveUZlellnTEtwSDlGdkdXM0RHZUFjYXBtTXI3NHZyMnEzemdKRHZBYmpmRFJXVFRqUmFEMVowY0RiVlozR1BpVEI5QU45dmkx?oc=5) — 太報 TaiSounds `12/12 07:10`
+- [川普政府公布新規 擴大量子運算、先進半導體技術出口管制 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zdUZ6eElKRjIteEpiQXgtMGhVSGV5QU9TcTUzQURSdDBsZGpMRFhWOWUzMmQ5dURkQnY0UG9hamJsTlZ2Unhocjk2QTRRWjA?oc=5) — 鉅亨網 `12/12 07:04`
 
 ### 🏭 傳產・金融・航運・能源
 
-- [【即時新聞】富邦媒11月營收衝145億元，前11月業績再破千億大關！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQcG4xYkNkdGhpOHNvT3VrMkpjQ0g1RDUzV1pfamhmMWNybHRPSWhvOHNMQWliSFVIbThIXzIwdzVHSi1Qb2Fzbnl1NFBzRVZHdkMxQWdoWGJOMlppQmgtZUVuZnJhZnRtX3JBdTJCYXZsOVdOc01oajR1c3hYUXZISnRiUHF4LUdPOVMxa1paTlI?oc=5) — CMoney投資網誌 `12/11 06:27`
-- [【即時新聞】寶雅*前11月營收逾261億元創新高！門市突破500家大關 - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGZUZ2NpOG96VVBHa09OSmZjbTVXdFNLMWI5ZXVhM2x2REQ2X2ktQ2R0dEV3WHlBeVV1bDExUjJHN3ZQdHQ2MzEwY0ZzSXljUlFSSmxiN2I5Nm9EYnhtZGFNa0ZQbFNVWWpwRHljN3BiVGVWUFdfdFhsSVYwUFdfTEFTTDc5aklOZDFlY3RFQUQ?oc=5) — CMoney投資網誌 `12/11 06:19`
-- [【即時新聞】家登11月營收9.96億元創歷史新高，先進製程需求大爆發！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkNZLUFKZm55cHdHd0Nxc3cyd1J0UmRETTdXdDlBaHBJTFpjSjd5VlhZRTNmR183dmRKVEhQTUxHMlZ2ektiR0FqRmpDWWZZaTZHOVZkVzVTbXZ0amo4VjFCc2NpUUdoWHIxY2NqU0V2NjlIX3JvR2ZuT05UTmtBX1BLS0JUOTVyV0ZkZ3psTGE?oc=5) — CMoney投資網誌 `12/11 06:15`
-- [【即時新聞】世芯-KY受惠AI晶片放量，11月營收105.44億元大增5倍創歷史新高 - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHpGaTNsZktVNHJjbkNubDh0aWh5ME5YaVlOUVQ3WDhRXzUwSVVQd0pUR0tsQWxIYjgzMHFNRHRCeG1ibEtjcnVpRWdkNG9yeDd6aE81QXlMdkxqd05CcTNycHAyakNucWU3UFpvVDBIWlcxVHN5UXdTQ3Q4TFhBV0RBZXZZT2xDcjBnUjgwSEI?oc=5) — CMoney投資網誌 `12/11 06:14`
-- [【即時新聞】磐儀(3594)11月營收衝上4億大關創歷史新高，年增逾60%展現爆發力！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSU04ZHpqX2g5NHl5dkV4aWE2MWY0MzN0MmQ5STJjNklmU0VreXRtX05zaUtLV1EtdklwMWN2V09qMzNwckNpSXY1UzVDQURvdVI2T01VdE1kR05XejFkcEJlN2oxbjhsdEdsYWg0QUhBT2lOTkcxbTRQZkFTOUVuY1JUTndiaDdhODhzS1p6ZWw?oc=5) — CMoney投資網誌 `12/11 06:13`
-- [【即時新聞】和泰車11月營收310.8億創歷史新高！年增逾36%笑傲車市，轉投資挹注發威 - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3dQYWNTNDVmZWlRLXpSRjJ4WGpOVUxseUlaWXEtZlZ3eXgzVmZKZlZ2RF91enJWV1JwOUhHS0I1MnhnQlpwZHZlX3l1YUtxQUkxWmpRWUtodWUyc3dGaFdUbHFvUmdHNGdsSG44LUZnREZRSDRPTlZCVUlGMXZTLTRUOGlINWpRLVBkQnQtQWg?oc=5) — CMoney投資網誌 `12/11 05:59`
-- [【即時新聞】營收創31個月新高！中鋼(2002)法說會釋出明年樂觀展望與減量轉型策略 - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZkRFVFpLVVJNY2ZCdTh6aGVLamt2b2FVVlNkVVJGMV9yYi1wUzRjNGhXdEo2QU93bTd0RzlRVGZYVXJvUFd4bkRsZllpX1Uwa0w2aWJOTkVpZU9Cd3FLa2lqRVJQLTB2b1Vwa1hNYU9fUmZHRDh3Tm9rb1ZEblBERV8xQWNieGhiSzZ0OTVCV28?oc=5) — CMoney投資網誌 `12/11 05:57`
-- [【即時新聞】華城11月營收26.3億年增33%，訂單滿載直達2030！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk5zZ1dwa3RGTG5vRVlMWWI5UjlaVFUwYm94V1pEdE9KdzVIenQwUTR5WktrNTNySVRZX1FWXzR2c0twZ2M2ZzZWZkI5Y3NfX2hCelhXMklyTElzTi1YdmkxTEtCbVQ3ZEFoS01UZUo5TVBlX09YV3czUW9XcHRDZjNuaDlIQ01YRFR6Vnl2SVc?oc=5) — CMoney投資網誌 `12/11 05:55`
+- [《跌勢美股特報》PENG等1檔 - 台視全球資訊網](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDNGS25UcGV0TzhyLU9MWFl0V1hnTFc0SFBHQllBVTJKWndEQkJCYVl4aFFxR0F2R2liX0kzRHdrTWw1Y29XNzVkQUJxYU5sTlBvWVlmaFp2UDhmQnRDLXdDTUhiWGhXVlRUc1lSOUtFbEcxNjhTTGU4STRtaXJRY1N6czlPNThJWFpOTE9EbHNmVnQwVVFIX2pmMmo?oc=5) — 台視全球資訊網 `12/12 06:35`
+- [【即時新聞】長科*搶攻AI電源商機，擴產衝刺800V應用，Q4營收挑戰新高！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmRCWFZvZlR2VjBLdnVQY1ZjUzdFbTY1RGhXcU4yaHRqcHZoQVVacnYtVzc0SnlvdnQ3WTlLeS13cHJWNW9zTGlVNlhYTGs0RHItdVFibmtqSWNWZmtGeDhNZGtHMFV0MlFyazVtNUpUemJjV2Fnd3NTc01mclIwR2sxcnBwZDY1VmNLLUVvdnM?oc=5) — CMoney投資網誌 `12/12 06:02`
+- [【即時新聞】力旺受惠硬體安全需求，第三季EPS創新高且權利金年增逾6倍！ - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1BobTk3aHZPTEdyR01HN1hrUFB1MG0xalFtTFhnQjVPa1dRRTNjN1c3a0syWTFlV3pRdXl3dUpaUUM0RDdVekpqT2hWNXZ5bHh0YU1aWFFuWkRLV2FkNk1Fc0tJTldadFZ2Yy1pMzVjYktYSlVSVHVHOW5CVG0zUzlRNHIzQWJQQTFudlMzTDM?oc=5) — CMoney投資網誌 `12/12 06:01`
+- [欣新網、美而快 11月營收齊創高 - 中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xdFVyYS1UbUcta2RxNjIxUndvMU5YbnFtaVY5NHV6MVVudHBzZjBBWm10VmUwVjhmWWg0cmR6d01qQ0R2MmNMU2huSlZxRzNGXy1ndGV0VWVVSHhBN0VjU0dSbi1EUnRhc0dN?oc=5) — 中時新聞網 `12/12 04:10`
+- [欣新網、美而快11月營收齊創高- 日報 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRHJCUTVHZkp3MjJNNFNBUjM5UWd6MkNuSGdVb2dYa3FLd3Vza1p5SU5iZ3dzcWpyQ1VFSFlEbW9LVWg5dTRWdWdMWjdmTVdpQUtqNG1WY2VGeHgzWmtv?oc=5) — 工商時報 `12/12 03:00`
+- [《強勢美股特報》JBLU,ROCK,FOXF,SEZL等8檔 - 台視全球資訊網](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTZZaC1ub3l2b21WYnNxaTJvUkNiRzQ0MHNtb3hIcXdlS2VUSWlTNVZkdEhmRXRZSDUzSHJkNXFZNFNyd1BMVGZVM2NQNHJxSEhyNUN6Ym5DZURkLWdHU1lFY2ZtRXF0dzdfcjZYanpyc3BUSDlLRXJJMUNMTHhzY3Fobk1UWTRmNExTX2d4bzBhNnZIcFNxX2JLbUk?oc=5) — 台視全球資訊網 `12/12 02:31`
+- [《跌勢美股特報》RH,GME,MTDR,MUR等9檔 - 台視全球資訊網](https://news.google.com/rss/articles/CBMinAFBVV95cUxOYkQtUnRzRUJFVjNxaVlYdzM1SGdwSWp3UUp1cmNqbXB3Y2ozOEpURG50dVdINUVuVzZMcF9Cc1o4QkxjOGdRWk1sN0MtVjBtQjVFUVBVTWs3a1hmYnJsVnRpVkdfM0gwTHBzR1VTOTRNblpMNHZoMVBGdXV1VjAyaXVYY3B2QUdXTmI2bkxZUmJUdEhlM1NvUGtqWVk?oc=5) — 台視全球資訊網 `12/12 02:05`
+- [《強勢美股特報》AAL,CORT,ESAB,RMBS等10檔 - 台視全球資訊網](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVVnNHRhaVctRzBJLXpPNklLSFYyUHc1Q2E3Z2Q5V05HMGYxV3RDSG5Kc2huNGswRGs2eVZLUHNxYW1QY0xyYXM1aDVMUkxGSldnYWpjdFNMNW95eUE5RVd6bWViTWJFenJ1RWljOGpIYmwzck00NXBvY1lsVlIxY21fVU92V3B3ek9XN014a2tKZlpVWmtmd1RjcVI?oc=5) — 台視全球資訊網 `12/12 02:05`
 
 ### 🌐 國際財經：Fed・美股・匯率・地緣政治
 
-- [美股3大指數全倒！道瓊重摔1587點 輝達跌逾5% - 尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VX0ZPWHIxckd5TWNvaHFBcXhEX3NkUWNpbG1CSV9WUEF6eUJKdG01VThYS3hESk00YXhlYzZnb0lROW40OXpwOHdBaDVCNk5oTUVjcDNscXFEQQ?oc=5) — 尋夢園聊天室 `12/11 07:47`
-- [AI疑慮與升息夾擊！美股道瓊暴跌1586點失守5萬點 台積電ADR重挫4.73% - Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNdm5ETDNhdjQ5TTZ0ZTM5Z3QwRTh6S1pWMVl6V0NFQUM5RTdYV0Z4UUNKWUZxcjdwRHZTNWNOekk5SzdNQUQ2Z0EyX05xeFd2Y0ZRdnNhMnZvRkk?oc=5) — Newtalk新聞 `12/11 07:45`
-- [聯準會升息上調長期利率預測中位數至4.6%，AI鏈檢驗實質獲利-財經焦點情報站 - CMoney投資網誌](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM194M2h6UGxEcnhYenBCaURpWkt1N216WEM1cllvbjU0T1VpWm15ck9xTlRmeHRmM1RwcHJqWEJ4cW5lQjVFQmt6MVhZeWI1UnlJQjRQU0lMYklSbnlhQk1oeFc1YmZXZUx6SkE1ZFNheXZKdnZaVTZGYkFQMUx2SHRn?oc=5) — CMoney投資網誌 `12/11 07:29`
-- [美股道瓊瀉逾1586點、輝達挫5.4% 馬斯克：AI債務危機已來 - TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FVlo5QkFQNHBTOV9zT1I4VldXRUY0V1YwM2Q1SVZxb1R2Y3AxcXFXbjF2Rnl0VEZLUGdyQ3BoZ3dMQlJRUzctNDlLYTdHcEU?oc=5) — TVBS新聞 `12/11 07:23`
-- [AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點 - Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qbmtUS1FkeFZXTnRGU0xGV2RVeS1lOERXOHMtTzcxTnVGVTJsb1pTUG90WEZGbFk0SFgzeGRha2xEM2hsN1lUX2ZyZHYxRGdMa0NReTNJcm4?oc=5) — Rti 中央廣播電臺 `12/11 07:16`
-- [《美股》AI融資疑慮再起+升息隱憂未解費半挫- 新聞 - MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGdWRmJhU2dRSGlMZlNlQ1daa2JMV0lxcTdFdGpVZ203RGllekVRMmJVNGJUT0UyM0VEaGdEWk5Ed1ZpMVNmZnJlVUhySlRyT194YTYwZEtGOFNCTXZIR1I3Y2pScWdsNGR1blJ3YzU1RV9KNzFFc2VmN0Rna000YmNMbkxPOXNjYkctNHdtT2lUQQ?oc=5) — MoneyDJ `12/11 07:14`
-- [從聯準會風暴到AI間諜門：華爾街震盪下的「監管反撲潮」全面爆發 - CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1p5V0lVTlBKZnl2SndTTnBOYnhRZUg4MU9PUjJMeEFtVmZ6NUx6OWo2d3lvaHp5TGVTc0xpdmVwc0Rodk1vcWMybmc5dlE3eFNPMTJWV2dEXzNkdHBDQ2RuY25wSTRyMWU3UnlmLU85dEY1NmVMT0RWc1FtU25qejdEM0c3T0pNVGFTbW93?oc=5) — CMoney投資網誌 `12/11 07:00`
-- [〈貴金屬盤後〉通膨降溫未能打消升息疑慮 金價挫3.3%逾一個月最大跌幅 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fdHM1eWZROXhMSmdFd0FCdjhaenF5ZDVMTHI5MkZxa3pRT1dJUHdieTZiYnAyMGJkT1NBNkY3ZXVieHc3eFF4S19na3RueUE?oc=5) — 鉅亨網 `12/11 06:50`
+- [聯準會立場轉鷹 荷蘭國際集團估歐洲央行利率政策無需全面跟進 - Yahoo股市](https://news.google.com/rss/articles/CBMirANBVV95cUxPcGY5YkczcGo2aTVNRGlSNUc4TWNabGZHZzBtTVZTRndQZVFWRF9MZ2xvTkNQZlRMd1ZTelZGXzdtazZxYnlLRjY5c0hxanJERkNvb3hwR2wxeU56R3lxZk9Rb2NVSDVXRGwtM1NKSFQzT2tuMWZjbzY4V3pCelc1RmtzbzhmV1BzRGxFcDFsOXNta3NNOWpZMmdSSy12WEZYMlcybzFCX3pSeUluWDVacEQxQ1Z1ZXZJSmRvdHZ2MlBWYzBCSnB6cDhqN2hHYlpZNl8wOTBycklqYzRSdHctOW9GeVFwclpwOVlxWVdQamZNeVd0S0NOZWlfZS1LdXdzeWhDMXRvSy1jd1lMN1ZwVHdMbk9FUk9jelVSaklvNGtSUC1Wakl6VXplc2o2VUN5RU5wdTlGQV9ROWdiLVUyV0RSTFgwakE1a05Tc3lPeEhMdjg3UnpmRUY2V3BJbVNMVnV5LXhGZXBUa1BiR3B6RmRuenBMWmpPcWdKeDQ3cXJrWU9QZW91VnNXMXc2SFRURlVQRk92dENFR2IyTnpMUXRxZ2ZOeUR0R2lZeA?oc=5) — Yahoo股市 `12/12 07:45`
+- [科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07% - FTNN 新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QU0M1dW1xUDgtY0ZUM3ktQTBSRDBJcFU4QUZKd1lGeFBBTHl1MzVlZTluUnk1aHlsV00yVnROSGpucldGMS1YRFVWMA?oc=5) — FTNN 新聞網 `12/12 07:15`
+- [科技股跌深反彈 ！美股多數收紅「費半強彈4.24%」 那指漲1.09% - TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oamppQVFwZENOZjEtYll3bW84cXJFRHZrbmN4UE1GMzhzUV9NeUtWbk1hQVVlQTEydG82NHc2S1Z5Ry0zZnR4eTNQMUJtb0U?oc=5) — TVBS新聞 `12/12 07:06`
+- [〈貴金屬盤後〉Fed明年預料進一步升息 黃金周線下跌1.7% - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nZ01oR0NkZ1NUQkFDcHREYkFSaU5UQUVLaDhWclZHV2lZd2Zkb2R3aUpOUEkwU2d5TWlIblVDZnoyODBqZlJoLTlYdFNCUmM?oc=5) — 鉅亨網 `12/12 06:57`
+- [【即時新聞】AI題材發威那斯達克指數大漲1.1%，國際油價重挫6%帶動美股回穩 - CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXNvUVNmUlZWMWVia0ZqaFNIVGg4MTl0SlRZM0gxMkQ4TEV2R2JxajB1RUV5MWpNZXI0azF6TjlFYTI2Tm50NmpTMmFfRWRBOUlGOHcxa0lPaTRlTFVMUEpiQkxuVzAtamxzZ3RRRFpPU2tnNFNxWEdQbVdRZ1p3STVseVpadWx0T3JUMlJ2dzA?oc=5) — CMoney投資網誌 `12/12 06:46`
+- [科技股跌深反彈 美股多數收紅 - 經濟日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TeHo0WmVLdUxoSEtKLXYyX1dPeWdRQUhQT05nb2E2X0lmM1kyNmZWUW93bGsyY0VmNGdkS3F2MzVfa0VGaUlpZ1UwWDcxcUhoT3NaYnlZamdSTVUt0gFiQVVfeXFMT3NYd1FXLVNyd0QydmxUelJIeW40X2RCeGh0Y2E5eG8wa0k0T0o2b3ZiQ2F5dlVWdFVtZ3B3Mm96LXVVOTEzby1WMEplWFJKZUtkR2ZIZGdWU2ZrTGpmQ1VQX1E?oc=5) — 經濟日報 `12/12 06:38`
+- [科技股收復部分失地 美股費半漲幅逾4% | NOWNEWS今日新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSXpTX1g2T1B4LUpIQklCQ0s4cDVMeXZVY0RNQkZydjZoeF9xZWFJd29OSzVWbGFwSUNKMEtVd1U4NEowTURveVFkSVRvcGpnbkdVZmVB?oc=5) — LINE TODAY `12/12 06:35`
+- [科技股止血！美股費半強彈　台指期夜盤漲779點 - ETtoday財經雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iMjdXMGVOdVA3Q0U3VkQ0VFY0VGQyNU1RTDdVdXB3ckFRRHZDR0FHVDR1Ql9rcHlOd25qNGxIU1hvQndOMW9VNTVoVEJ6M0pRTkHSAVBBVV95cUxOWGpBOWRyMGtOejlUR2JXSEkyMXdjb2Z2NTdpbGZ4TWVUV0RKQWgxUGpib0dkX2ZBd3l2WlM3TEl3UjhvNzV4SnFrWXlsY25FMA?oc=5) — ETtoday財經雲 `12/12 06:03`
 
 
 ## 5. ⏱️ 收盤後 10 分鐘：知道今天發生什麼
