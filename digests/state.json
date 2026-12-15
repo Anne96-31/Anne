@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-14T13:10:41+08:00",
+ "updated": "2026-12-15T19:33:38+08:00",
  "seen": {
-  "https://techorange.com/2026/10/14/predictive-scoring-work-ai-kroger": "2026-10-15",
-  "https://techorange.com/2026/10/14/govern-ai-and-low-code-tools": "2026-10-15",
-  "https://techorange.com/2026/10/14/meta-introducing-your-algorithm-facebook": "2026-10-15",
-  "https://blog.cloudflare.com/hyperdrive-mysql": "2026-10-15",
-  "https://www.databricks.com/blog/practical-guide-real-time-analytics-2026": "2026-10-15",
-  "https://www.databricks.com/blog/what-htap-plain-english-guide-hybrid-transactionalanalytical-processing": "2026-10-15",
-  "https://www.kdnuggets.com/5-fun-projects-for-llm-inference-engineering": "2026-10-15",
-  "https://aws.amazon.com/blogs/machine-learning/build-self-improving-document-processing-using-amazon-bedrock-agentcore": "2026-10-15",
-  "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic": "2026-10-15",
-  "https://aws.amazon.com/blogs/machine-learning/build-long-horizon-agents-with-grok-4-7-on-amazon-bedrock": "2026-10-15",
-  "https://towardsdatascience.com/a-scaffold-at-the-gate-building-ai-applications-that-can-evolve": "2026-10-15",
-  "https://towardsdatascience.com/coding-agents-can-solve-the-task-but-how-much-work-did-they-waste": "2026-10-15",
-  "https://www.analyticsvidhya.com/blog/2026/10/gemini-4-argon-review": "2026-10-15",
-  "https://www.kdnuggets.com/few-shot-text-classification-with-scikit-llm": "2026-10-15",
   "https://arxiv.org/abs/2610.19405": "2026-10-16",
   "https://netflixtechblog.com/timeseries-tiered-storage-journey-kafka-flink-streams-to-native-cassandra-cold-reads-e59d597c9d60": "2026-10-16",
   "https://techorange.com/2026/10/15/cloudriches-microsoft-aiagent": "2026-10-16",
@@ -775,6 +761,20 @@
   "https://simonwillison.net/2026/Dec/13/shot-scraper-video": "2026-12-14",
   "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": "2026-12-14",
   "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers": "2026-12-14",
-  "https://www.databricks.com/blog/placerai-goes-real-time-databricks": "2026-12-14"
+  "https://www.databricks.com/blog/placerai-goes-real-time-databricks": "2026-12-14",
+  "https://techorange.com/2026/12/15/openai-skydive-realtime-computer-use": "2026-12-15",
+  "https://techorange.com/2026/12/15/cloudmile-gcp-agentic-data-cloud": "2026-12-15",
+  "https://techorange.com/2026/12/15/1hmx-launches-nexus-humanoid-robot-training": "2026-12-15",
+  "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale": "2026-12-15",
+  "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027": "2026-12-15",
+  "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands": "2026-12-15",
+  "https://simonwillison.net/2026/Dec/14/sarah-drasner": "2026-12-15",
+  "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-15",
+  "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert": "2026-12-15",
+  "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code": "2026-12-15",
+  "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers": "2026-12-15",
+  "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap": "2026-12-15",
+  "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer": "2026-12-15",
+  "https://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent": "2026-12-15"
  }
 }

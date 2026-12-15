@@ -1,101 +1,155 @@
-# AI & Data 每日摘要 2026-12-14（一）
+# AI & Data 每日摘要 2026-12-15（二）
 
-> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 8 篇，主題集中在 系統設計 / 大廠實戰、LLM 應用 / RAG / Agent、推論 / 部署 / 效能。建議先看標記為「必讀」的項目。
+> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 LLM 應用 / RAG / Agent、資料工程 / 平台、系統設計 / 大廠實戰。建議先看標記為「必讀」的項目。
 
-## 🔥 今日必讀（1）
+## 🔥 今日必讀（4）
 
 *直接補上你轉職缺的能力*
 
-### [中國 2 家 AI 新創傳暫停上市、上海市委書記遭調查：地方國資扶植 AI 的政商風險浮現](https://techorange.com/2026/12/14/shanghai-ai-model-chen-jining-probe/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-14 · 相關度 10.06 · 必讀*
+### [OpenAI 推 Skydive 串流整個 Mac 桌面、邊聽指令邊操作，未提供個別視窗遮蔽](https://techorange.com/2026/12/15/openai-skydive-realtime-computer-use/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-15 · 相關度 15.54 · 必讀*
 
-- **內容**：上海市委書記陳吉寧 11/24 遭中紀委宣布調查後，上海 AI 產業隨即出現連鎖反應。根據《Reuters》獨家報導，獲上海國資支持的 AI 新創階躍星辰（StepFun）、無問芯穹（Infinigence）已暫停赴港上市計畫。《華爾街日報》則引述知情人士指出，陳吉寧處理上海 AI 產業的方式，是他遭到調查的原因之一，不過完整原因尚不明朗。 上海是中國最大的
+- **內容**：OpenAI 於 12/15 凌晨在 macOS 版 ChatGPT 桌面 App 推出 Skydive，由 GPT-6.1 Terra 驅動。OpenAI 形容它是「把話語變成動作」的電腦新介面：使用者用說的或打字下指令，Skydive 就在 Mac 上替人點擊、輸入。它的做法是把桌面的即時影像持續傳給雲端模型，OpenAI 稱這讓它能邊聽邊操作，速度遠快
+- **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：OpenAI 推 Skydive 串流整個 Mac 桌面、邊聽指令邊操作，未提供個別視窗遮蔽
+- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#資料工程 / 平台`
+
+### [從交易監控到主動式金融防詐，CloudMile 萬里雲運用 GCP Agentic Data Cloud 打造智能詐欺偵測平台](https://techorange.com/2026/12/15/cloudmile-gcp-agentic-data-cloud/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-15 · 相關度 14.86 · 必讀*
+
+- **內容**：隨著金融服務數位化，詐欺手法與資安攻擊逐漸朝向跨平台、跨機構及系統層級發展。從人頭帳戶、跨行資金移轉，到網路銀行系統遭入侵、企業內部工具遭濫用，金融機構面臨的風險已超越單一交易監控系統所能涵蓋的範圍。如何即時整合不同來源的資料、辨識異常行為，並在符合安全治理要求的前提下加速調查與處置，已成為金融資安的重要議題。 為此，CloudMile 萬里雲運用 GCP 
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：中國 2 家 AI 新創傳暫停上市、上海市委書記遭調查：地方國資扶植 AI 的政商風險浮現
-- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
+- **原文標題**：從交易監控到主動式金融防詐，CloudMile 萬里雲運用 GCP Agentic Data Cloud 打造智能詐欺偵測平台
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#系統設計 / 大廠實戰`
 
-## 👀 值得快速瀏覽（3）
+### [人形機器人訓練，生物力學比外觀擬真更重要？1HMX 推 Nexus，以少量真人示範擴充訓練資料](https://techorange.com/2026/12/15/1hmx-launches-nexus-humanoid-robot-training/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-15 · 相關度 14.74 · 必讀*
+
+- **內容**：人形機器人要學會執行任務，往往依賴大量真人動作資料，但實地錄製不僅成本高昂、耗時，也難以規模化。人機體驗解決方案廠商 1HMX 於 12 月 8 日發布新聞稿，宣布推出專為 AI、機器人與 VR 打造的具身引擎（embodiment engine）「Nexus Engine」（簡稱 Nexus），並開放非公開測試版（private beta）申請；《The 
+- **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：人形機器人訓練，生物力學比外觀擬真更重要？1HMX 推 Nexus，以少量真人示範擴充訓練資料
+- `#LLM 應用 / RAG / Agent` `#資料工程 / 平台` `#系統設計 / 大廠實戰`
+
+### [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/)
+*Engineering at Meta · 2026-12-14 · 相關度 10.85 · 必讀*
+
+- **內容**：We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines
+- **對你的意義**：你的既有強項；把它連到 AI 情境（feature/embedding pipeline）就是你的差異化。
+- **今天可以做**：花 10 分鐘掃過原文，把「資料工程 / 平台」相關的關鍵字記進學習清單。
+- **原文標題**：From Batch to Streaming: Reusing a Migration Methodology at Meta Scale
+- `#資料工程 / 平台` `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
+
+## 👀 值得快速瀏覽（4）
 
 *掃過標題與重點即可*
 
-### [【產業專用 AI 該何時上場】從術語、內部資料到稽核紀錄，業界主管提出判斷訊號](https://techorange.com/2026/12/14/enterprise-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-14 · 相關度 9.15 · 快速瀏覽*
+### [The guide to real-time data processing tools in 2027](https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027)
+*Databricks Blog · 2026-12-14 · 相關度 9.47 · 快速瀏覽*
 
-- **內容**：通用 AI 助理能協助企業處理例行工作、提升生產力，但當 AI 被導入更複雜的業務流程，它未必能提供足夠的精準度與專業能力。資料科學與 AI 平台業者 Dataiku 委託民調機構 The Harris Poll，在 2026 年 9 月訪問 9 個國家、3,151 位年營收至少 5 億美元企業的 AI 決策者，結果顯示 91% 預期，能理解自身產業的 AI
+- **內容**：Most data teams already run analytics on Apache Spark™
+- **對你的意義**：你的既有強項；把它連到 AI 情境（feature/embedding pipeline）就是你的差異化。
+- **今天可以做**：花 10 分鐘掃過原文，把「資料工程 / 平台」相關的關鍵字記進學習清單。
+- **原文標題**：The guide to real-time data processing tools in 2027
+- `#資料工程 / 平台` `#職涯 / 學習路徑`
+
+### [re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands](https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)
+*AWS Machine Learning Blog · 2026-12-14 · 相關度 8.31 · 快速瀏覽*
+
+- **內容**：At re:Invent 2026, agents were at the center of the conversation
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：【產業專用 AI 該何時上場】從術語、內部資料到稽核紀錄，業界主管提出判斷訊號
-- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
+- **原文標題**：re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands
+- `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑`
 
-### [「讓員工在不知不覺中就用上 AI。」LINE WORKS 執行長島岡岳史把企業 AI 拉到第一線工作現場](https://techorange.com/2026/12/14/lineworks-ai-2/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-14 · 相關度 8.03 · 快速瀏覽*
+### [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)
+*Simon Willison's Weblog · 2026-12-14 · 相關度 7.0 · 快速瀏覽*
 
-- **內容**：「工廠裡的機台突然發出異常聲響，旁邊的作業員拿出手機，把聲音和畫面錄下來，」在 TechOrange 科技報橘近期舉辦的「2026 企業 AI 主權高峰論壇」，LINE WORKS 執行長島岡岳史把企業 AI 的討論從辦公桌前，拉回第一線的工作現場。島岡岳史指出，在各式各樣的工作現場裡，有些人上班時間無法使用電腦，而 LINE WORKS 想解決的問題，就是
-- **對你的意義**：面試最常被問、也是 DE 最容易切入的一塊：把 AI 系統做得可量測、可回歸、可上線。
-- **今天可以做**：花 10 分鐘掃過原文，把「評估 / LLMOps / 上線監控」相關的關鍵字記進學習清單。
-- **原文標題**：「讓員工在不知不覺中就用上 AI。」LINE WORKS 執行長島岡岳史把企業 AI 拉到第一線工作現場
-- `#評估 / LLMOps / 上線監控` `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
+- **內容**：AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sa
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：Quoting Sarah Drasner
+- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰`
 
-### [【科技早餐】NVIDIA 擬推 AI 設備租賃新模式！台塑、富邦聯手布局 300 億元 AI 基建](https://techorange.com/2026/12/14/nvidia-ai-rental-formosa-fubon-ai-infrastructure/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-13 · 相關度 7.4 · 快速瀏覽*
+### [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
+*Hugging Face Blog · 2026-12-14 · 相關度 7.0 · 快速瀏覽*
 
-- **內容**：【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊NVIDIA 擬推 AI 設備租賃新模式，掌控全球算力流向 為防堵先進 AI 晶片非法轉運至中國，NVIDIA 執行長黃仁勳 12 月 10 日向美國國會提出新的合規營運模式，計畫向海外區域型雲端服務業者提供整套運算系統，並在設備使用年限內保留所有權，透過定期實地查核確認設備所在位置。新一代 Vera Ru
+- **內容**：（此來源未提供摘要，請點連結閱讀原文）
 - **對你的意義**：AI Engineer 與 DS 的分水嶺：模型跑得動、跑得快、跑得便宜。
 - **今天可以做**：花 10 分鐘掃過原文，把「推論 / 部署 / 效能」相關的關鍵字記進學習清單。
-- **原文標題**：【科技早餐】NVIDIA 擬推 AI 設備租賃新模式！台塑、富邦聯手布局 300 億元 AI 基建
-- `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
+- **原文標題**：Programmatic Inference: Compiling Requests into Self-Verifying Programs
+- `#推論 / 部署 / 效能`
 
-## 🗂️ 存起來參考（4）
+## 🗂️ 存起來參考（6）
 
 *之後需要時再回頭看*
 
-### [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
-*Simon Willison's Weblog · 2026-12-13 · 相關度 5.74 · 存參考*
+### [Real-time speed, real-world results: What’s new in Lakehouse//RT](https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert)
+*Databricks Blog · 2026-12-14 · 相關度 6.8 · 存參考*
 
-- **內容**：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taki
+- **內容**：Since launching Lakehouse//RT at Data + AI Summit 2026, over 1,000 organizations...
+- **對你的意義**：你的既有強項；把它連到 AI 情境（feature/embedding pipeline）就是你的差異化。
+- **今天可以做**：花 10 分鐘掃過原文，把「資料工程 / 平台」相關的關鍵字記進學習清單。
+- **原文標題**：Real-time speed, real-world results: What’s new in Lakehouse//RT
+- `#資料工程 / 平台`
+
+### [7 Easy Steps to Set Up Automatic Code Reviews With Claude Code](https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code)
+*KDnuggets · 2026-12-14 · 相關度 6.54 · 存參考*
+
+- **內容**：A step-by-step guide to setting up Claude Code GitHub Actions.
 - **對你的意義**：轉職路上的直接彈藥：學習資源、面試題型與技能盤點。
 - **今天可以做**：花 10 分鐘掃過原文，把「職涯 / 學習路徑」相關的關鍵字記進學習清單。
-- **原文標題**：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+- **原文標題**：7 Easy Steps to Set Up Automatic Code Reviews With Claude Code
 - `#職涯 / 學習路徑` `#工具 / 開源專案`
 
-### [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-*Simon Willison's Weblog · 2026-12-13 · 相關度 5.32 · 存參考*
+### [5 Self-Hosted AI Agents You Can Run on Free Tiers](https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers)
+*KDnuggets · 2026-12-14 · 相關度 5.0 · 存參考*
 
-- **內容**：It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent f
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：GPT-6.3 Astra is a beast at video creation and 3D modeling
-- `#LLM 應用 / RAG / Agent`
-
-### [I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers](https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/)
-*Towards Data Science · 2026-12-13 · 相關度 5.0 · 存參考*
-
-- **內容**：Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others
+- **內容**：Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free 
 - **對你的意義**：與 AI / Data 產業動態相關。
 - **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers
+- **原文標題**：5 Self-Hosted AI Agents You Can Run on Free Tiers
 - `#未分類`
 
-### [Placer.ai goes real-time with Databricks](https://www.databricks.com/blog/placerai-goes-real-time-databricks)
-*Databricks Blog · 2026-12-13 · 相關度 4.6 · 存參考*
+### [Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap](https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/)
+*Towards Data Science · 2026-12-14 · 相關度 5.0 · 存參考*
 
-- **內容**：Placer.ai helps retailers, commercial real estate firms and local governments understand...
+- **內容**：Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like
 - **對你的意義**：與 AI / Data 產業動態相關。
 - **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：Placer.ai goes real-time with Databricks
+- **原文標題**：Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap
+- `#未分類`
+
+### [Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer](https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/)
+*Towards Data Science · 2026-12-14 · 相關度 5.0 · 存參考*
+
+- **內容**：From documents to recorded judgment calls, five levels of company expertise built in three phases (encode, align, and compound), with a metric for each
+- **對你的意義**：與 AI / Data 產業動態相關。
+- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
+- **原文標題**：Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer
+- `#未分類`
+
+### [Microsoft FreeHand: One Tool Beat Claude Code at Half the Cost](https://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent/)
+*Analytics Vidhya · 2026-12-14 · 相關度 4.5 · 存參考*
+
+- **內容**：Most AI coding assistants rely on detailed instructions, multiple tools, and built-in rules to manage tasks
+- **對你的意義**：與 AI / Data 產業動態相關。
+- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
+- **原文標題**：Microsoft FreeHand: One Tool Beat Claude Code at Half the Cost
 - `#未分類`
 
 ## 🎯 今天的 30 分鐘學習計畫
 
-1. 挑一篇「系統設計 / 大廠實戰」相關文章精讀，並用自己的話寫 5 行筆記。
+1. 挑一篇「LLM 應用 / RAG / Agent」相關文章精讀，並用自己的話寫 5 行筆記。
 2. 把文章中出現、你沒實作過的工具挑一個，跑一次官方 quickstart。
 3. 對照你現在維護的 pipeline，寫下一個可以導入 AI 的具體切入點。
 
 ---
 
-掃描 16 篇，收錄 8 篇。來源分布：TechOrange 科技報橘 × 4、Simon Willison's Weblog × 2、Towards Data Science × 1、Databricks Blog × 1
+掃描 51 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 3、Databricks Blog × 2、KDnuggets × 2、Towards Data Science × 2、Engineering at Meta × 1、AWS Machine Learning Blog × 1、Simon Willison's Weblog × 1、Hugging Face Blog × 1、Analytics Vidhya × 1
 
 > ⚠️ [Uber Engineering Blog](https://www.uber.com/en-US/blog/engineering/)：官方無 RSS（robots.txt 禁止 API 抓取），請人工瀏覽；同性質內容已由 Netflix / Meta / Pinterest / Airbnb 工程部落格補上。
 
-*由 ai-data-digest 於 2026-12-14 13:10 自動產生 · 摘要引擎：規則式*
+*由 ai-data-digest 於 2026-12-15 19:33 自動產生 · 摘要引擎：規則式*
