@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-15T19:33:38+08:00",
+ "updated": "2026-12-16T15:03:50+08:00",
  "seen": {
-  "https://arxiv.org/abs/2610.19405": "2026-10-16",
-  "https://netflixtechblog.com/timeseries-tiered-storage-journey-kafka-flink-streams-to-native-cassandra-cold-reads-e59d597c9d60": "2026-10-16",
-  "https://techorange.com/2026/10/15/cloudriches-microsoft-aiagent": "2026-10-16",
-  "https://www.kdnuggets.com/building-ai-applications-with-open-source-agentic-api-server-ogx": "2026-10-16",
-  "https://machinelearning.apple.com/research/mlx-distributed-inference": "2026-10-16",
-  "https://techorange.com/2026/10/15/rogue-ai-agents": "2026-10-16",
-  "https://techorange.com/2026/10/15/rea-ai-agent-reverse-engineer-github": "2026-10-16",
-  "https://netflixtechblog.com/running-apache-spark-experiments-in-my-sleep-and-on-a-plane-588816b6b5f8": "2026-10-16",
-  "https://netflixtechblog.com/the-lifecycle-of-llm-as-a-judge-building-aligning-and-monitoring-at-scale-c95bd8283508": "2026-10-16",
-  "https://netflixtechblog.com/reliable-gpu-compute-for-large-training-inference-jobs-d62b03a96d7a": "2026-10-16",
-  "https://www.analyticsvidhya.com/blog/2026/10/typesafe-ai-jev-tutorial": "2026-10-16",
-  "https://www.kdnuggets.com/7-open-source-ai-tools-that-can-replace-paid-subscriptions": "2026-10-16",
-  "https://towardsdatascience.com/jev-your-engines-seven-open-decision-models-vs-a-generative-llm": "2026-10-16",
-  "https://towardsdatascience.com/what-openais-719-math-papers-mean-for-data-science": "2026-10-16",
   "https://techorange.com/2026/10/16/meta-muse-spark-open-ai": "2026-10-17",
   "https://arxiv.org/abs/2609.35750": "2026-10-17",
   "https://techorange.com/2026/10/15/datasys-agentspace": "2026-10-17",
@@ -775,6 +761,20 @@
   "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers": "2026-12-15",
   "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap": "2026-12-15",
   "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer": "2026-12-15",
-  "https://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent": "2026-12-15"
+  "https://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent": "2026-12-15",
+  "https://techorange.com/2026/12/16/taiwan-ai-talent": "2026-12-16",
+  "https://techorange.com/2026/12/16/2027-tech-team": "2026-12-16",
+  "https://techorange.com/2026/12/15/syntec-ai-robot-motion-control": "2026-12-16",
+  "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a": "2026-12-16",
+  "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore": "2026-12-16",
+  "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": "2026-12-16",
+  "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow": "2026-12-16",
+  "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer": "2026-12-16",
+  "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment": "2026-12-16",
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": "2026-12-16",
+  "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums": "2026-12-16",
+  "https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot": "2026-12-16",
+  "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way": "2026-12-16",
+  "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part": "2026-12-16"
  }
 }
