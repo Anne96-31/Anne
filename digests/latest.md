@@ -1,155 +1,155 @@
-# AI & Data 每日摘要 2026-12-16（三）
+# AI & Data 每日摘要 2026-12-17（四）
 
-> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 工具 / 開源專案、LLM 應用 / RAG / Agent、系統設計 / 大廠實戰。建議先看標記為「必讀」的項目。
+> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 LLM 應用 / RAG / Agent、工具 / 開源專案、系統設計 / 大廠實戰。建議先看標記為「必讀」的項目。
 
 ## 🔥 今日必讀（7）
 
 *直接補上你轉職缺的能力*
 
-### [【戴季全專欄】思考台灣 AI 人才的一種角度：從孩子學習現場的生產力變革，到整個社會的系統性創新](https://techorange.com/2026/12/16/taiwan-ai-talent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-16 · 相關度 15.81 · 必讀*
+### [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](https://arxiv.org/abs/2612.25038)
+*arXiv cs.LG (Machine Learning) · 2026-12-16 · 相關度 17.17 · 必讀*
 
-- **內容**：戴季全｜TechOrange 創辦人暨社長 12 月 9 日，我受邀參加均一平台教育基金會舉辦的記者會，與來自產業、政府、立法院及教育界的朋友，一起坐在孩子身旁學習如何使用 AI。 這場記者會有兩件重要的事。第一，是正式發布由經濟合作暨發展組織（OECD）與歐盟執委會共同推出的《中小學 AI 素養框架》繁體中文版；第二，是啟動 2027 年全國 Hour o
-- **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
-- **今天可以做**：花 10 分鐘掃過原文，把「推論 / 部署 / 效能」相關的關鍵字記進學習清單。
-- **原文標題**：【戴季全專欄】思考台灣 AI 人才的一種角度：從孩子學習現場的生產力變革，到整個社會的系統性創新
-- `#推論 / 部署 / 效能` `#資料工程 / 平台` `#職涯 / 學習路徑`
-
-### [【AI 代理人上工】從團隊角色到三條防線，企業導入代理人的重組藍圖](https://techorange.com/2026/12/16/2027-tech-team/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-16 · 相關度 14.96 · 必讀*
-
-- **內容**：同樣在測試 AI 代理人，有些企業已讓它處理日常業務，有些卻遲遲走不出試行階段。兩者的差別往往不在技術，而在團隊角色與管控機制是否跟著重新設計。 代理人上線，考驗的是團隊設計 紐約梅隆銀行（BNY）是美國歷史最悠久的銀行，每天處理 2.5 兆美元的交易。即使身處高度監管的環境，BNY 已有近 140 名「數位員工」在行內運作，各有登入帳號與員工編號，由人類主
+- **內容**：arXiv:2612.25038v1 Announce Type: cross Abstract: Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege a
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：【AI 代理人上工】從團隊角色到三條防線，企業導入代理人的重組藍圖
+- **原文標題**：Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation
 - `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#系統設計 / 大廠實戰`
 
-### [打造 AI 機器人「小腦」──新代科技以 CNC 運動控制加速 Physical AI 落地](https://techorange.com/2026/12/15/syntec-ai-robot-motion-control/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-15 · 相關度 14.0 · 必讀*
+### [NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省](https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-16 · 相關度 14.31 · 必讀*
 
-- **內容**：AI 機器人看得懂環境、能判斷下一個步驟，動作卻未必精準穩定，補上這段落差的正是機器人「小腦」──運動控制。新代科技機器人產品部產品經理黃群凱日前於 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中，解析如何將累積多年的 CNC 運動控制技術延伸至機器人控制與產線整合，為 Physical
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **內容**：NVIDIA 於美國時間 12 月 15 日宣布推出旗下首款「決策模型」（Decision Model）Nemotron 3.5 Decision。這款以 Mistral 為基礎的開放模型參數規模約 85 億（8.5 B），不生成任何文字，而是針對開發者給定的選項直接輸出機率，讓 AI 代理在執行路由、資安檢查與工具呼叫等大量例行判斷時，能兼顧高效率與準確度
+- **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：打造 AI 機器人「小腦」──新代科技以 CNC 運動控制加速 Physical AI 落地
-- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰` `#模型基礎 / 研究`
+- **原文標題**：NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省
+- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#資料工程 / 平台`
 
-### [How Netflix Sees Inside GenAI Requests](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4)
-*Netflix TechBlog · 2026-12-15 · 相關度 13.12 · 必讀*
+### [工廠沒有時間陪機器人試錯，和椿打造 250 坪數據採集中心、聯手安格與晶翔](https://techorange.com/2026/12/17/aurotek-robotics-data-center/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-16 · 相關度 14.07 · 必讀*
 
-- **內容**：By Dharamendra Kumar , Luis Pollo and David Leen 
+- **內容**：隨著實體 AI（Physical AI）發展，企業已有越來越多機器人硬體可供選擇，但買得到機器人，不代表能讓它直接上工。尤其台灣製造業的工件、作業環境及產線流程各異，機器人仍須透過場域資料採集、模型訓練與驗證，才能適應實際工作需求，也帶動新的產業商機。 自動化業者和椿科技於 12/16 宣布完成建置 250 坪機器人數據採集中心，並即日起展開試營運，同時與神
 - **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
 - **今天可以做**：花 10 分鐘掃過原文，把「推論 / 部署 / 效能」相關的關鍵字記進學習清單。
-- **原文標題**：How Netflix Sees Inside GenAI Requests
+- **原文標題**：工廠沒有時間陪機器人試錯，和椿打造 250 坪數據採集中心、聯手安格與晶翔
 - `#推論 / 部署 / 效能` `#資料工程 / 平台` `#系統設計 / 大廠實戰`
 
-### [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/)
-*AWS Machine Learning Blog · 2026-12-15 · 相關度 12.94 · 必讀*
+### [SIRAYA 攜手 Dify、Arize AI、TiDB、RisingWave，拆解 AI Agent 從 POC 到量產的關鍵](https://techorange.com/2026/12/15/siraya-dify-arize-tidb-risingwave-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-15 · 相關度 12.91 · 必讀*
 
-- **內容**：Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts
+- **內容**：五大國際 AI 大廠解密 AI Agent 應用：從 Workflow、AI 控制層到即時資料層 日前新加坡 AI 公司 SIRAYA 以 AI Agent 為主題，邀請四大國際 AI 公司 Dify、Arize AI、TiDB、RisingWave，舉辦「AI Agent 從 0 到 100 的量產實戰」技術研討會，共同拆解 POC 後最容易卡關的成本、品
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore
-- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰`
+- **原文標題**：SIRAYA 攜手 Dify、Arize AI、TiDB、RisingWave，拆解 AI Agent 從 POC 到量產的關鍵
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
 
-### [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
-*GitHub Blog – AI & ML · 2026-12-15 · 相關度 12.0 · 必讀*
+### [Google 七個月三度改版 Gemini 代理，以 Gmail 生態迎戰 Muse、Dots](https://techorange.com/2026/12/15/google-gemini-agent-redesign-muse-dots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-15 · 相關度 12.23 · 必讀*
 
-- **內容**：In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1
+- **內容**：Google 於 12/15 凌晨改版 Gemini app，新增「Agent」分頁，把日常提問與交辦的任務收進同一個持續進行的對話，並主動提醒行程衝突、未繳帳單等事項，即日起在美國、加拿大、澳洲與南韓免費陸續開放。這是 Google 七個月內第三次調整消費者 AI 代理（AI agent，能自主替使用者執行任務的 AI）。根據《Wired》報導，改版後的 
+- **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：Google 七個月三度改版 Gemini 代理，以 Gmail 生態迎戰 Muse、Dots
+- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#資料工程 / 平台`
+
+### [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/)
+*GitHub Blog – AI & ML · 2026-12-16 · 相關度 12.12 · 必讀*
+
+- **內容**：This step-by-step guide will help you make and improve the skills you use every day
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：How GitHub Copilot Fusion can save energy on coding agent tasks
-- `#LLM 應用 / RAG / Agent` `#工具 / 開源專案`
+- **原文標題**：How to use evals to make GitHub Copilot more effective
+- `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑` `#工具 / 開源專案`
 
-### [Building self-improving agents with Issue Detection powered by MLflow](https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow)
-*Databricks Blog · 2026-12-15 · 相關度 10.01 · 必讀*
+### [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
+*AWS Machine Learning Blog · 2026-12-16 · 相關度 10.02 · 必讀*
 
-- **內容**：Building self-improving agents starts with automating how you detect and learn from failures...
-- **對你的意義**：面試最常被問、也是 DE 最容易切入的一塊：把 AI 系統做得可量測、可回歸、可上線。
-- **今天可以做**：花 10 分鐘掃過原文，把「評估 / LLMOps / 上線監控」相關的關鍵字記進學習清單。
-- **原文標題**：Building self-improving agents with Issue Detection powered by MLflow
-- `#評估 / LLMOps / 上線監控` `#職涯 / 學習路徑`
+- **內容**：Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：Build agentic customer research workflows with AWS Quick and Listen Labs
+- `#LLM 應用 / RAG / Agent`
 
-## 👀 值得快速瀏覽（3）
+## 👀 值得快速瀏覽（5）
 
 *掃過標題與重點即可*
 
-### [Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/)
-*AWS Machine Learning Blog · 2026-12-15 · 相關度 9.02 · 快速瀏覽*
+### [Data Science Has Split in Two: 3 Questions to Pick Your Side](https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/)
+*Towards Data Science · 2026-12-16 · 相關度 8.71 · 快速瀏覽*
 
-- **內容**：Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels
+- **內容**：SQL and A/B tests on one side, production Python and ML system design on the other, plus how to retarget your resume, LinkedIn, and interview prep
 - **對你的意義**：面試最常被問、也是 DE 最容易切入的一塊：把 AI 系統做得可量測、可回歸、可上線。
 - **今天可以做**：花 10 分鐘掃過原文，把「評估 / LLMOps / 上線監控」相關的關鍵字記進學習清單。
-- **原文標題**：Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer
-- `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
+- **原文標題**：Data Science Has Split in Two: 3 Questions to Pick Your Side
+- `#評估 / LLMOps / 上線監控` `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
 
-### [Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment](https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment)
-*KDnuggets · 2026-12-15 · 相關度 8.63 · 快速瀏覽*
+### [Isolating, observing and controlling AI agents](https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4)
+*Netflix TechBlog · 2026-12-15 · 相關度 8.34 · 快速瀏覽*
 
-- **內容**：I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.
-- **對你的意義**：面試最常被問、也是 DE 最容易切入的一塊：把 AI 系統做得可量測、可回歸、可上線。
-- **今天可以做**：花 10 分鐘掃過原文，把「評估 / LLMOps / 上線監控」相關的關鍵字記進學習清單。
-- **原文標題**：Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment
-- `#評估 / LLMOps / 上線監控` `#工具 / 開源專案`
-
-### [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)
-*Simon Willison's Weblog · 2026-12-15 · 相關度 8.03 · 快速瀏覽*
-
-- **內容**：Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 
+- **內容**：How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：datasette-agent-sandbox-sprites 0.1a0
+- **原文標題**：Isolating, observing and controlling AI agents
+- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰` `#工具 / 開源專案`
+
+### [datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/)
+*Simon Willison's Weblog · 2026-12-15 · 相關度 8.03 · 快速瀏覽*
+
+- **內容**：Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites 
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：datasette-agent-sandbox 0.1a0
 - `#LLM 應用 / RAG / Agent` `#工具 / 開源專案`
 
-## 🗂️ 存起來參考（4）
+### [How EOS built an AI agent for field service](https://www.databricks.com/blog/how-eos-built-ai-agent-field-service)
+*Databricks Blog · 2026-12-15 · 相關度 7.71 · 快速瀏覽*
+
+- **內容**：When an EOS machine goes down at a customer site, the fix has often been found before,...
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：How EOS built an AI agent for field service
+- `#LLM 應用 / RAG / Agent`
+
+### [5 Practices to Build an AI-Native Team, From RACE Prompts to Governance](https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/)
+*Towards Data Science · 2026-12-16 · 相關度 7.55 · 快速瀏覽*
+
+- **內容**：For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately
+- **對你的意義**：面試最常被問、也是 DE 最容易切入的一塊：把 AI 系統做得可量測、可回歸、可上線。
+- **今天可以做**：花 10 分鐘掃過原文，把「評估 / LLMOps / 上線監控」相關的關鍵字記進學習清單。
+- **原文標題**：5 Practices to Build an AI-Native Team, From RACE Prompts to Governance
+- `#評估 / LLMOps / 上線監控`
+
+## 🗂️ 存起來參考（2）
 
 *之後需要時再回頭看*
 
-### [How to Fix Power BI Matrix Totals That Don't Match the Column Sums](https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/)
-*Towards Data Science · 2026-12-15 · 相關度 6.5 · 存參考*
+### [7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)](https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them)
+*KDnuggets · 2026-12-16 · 相關度 6.5 · 存參考*
 
-- **內容**：A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure
+- **內容**：Most statistical mistakes in data science aren't maths mistakes
 - **對你的意義**：與 AI / Data 產業動態相關。
 - **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：How to Fix Power BI Matrix Totals That Don't Match the Column Sums
+- **原文標題**：7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)
 - `#未分類`
 
-### [Sarvam’s Token Factory: Strategic Pivot or Distraction?](https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/)
-*Analytics Vidhya · 2026-12-16 · 相關度 5.48 · 存參考*
+### [Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models](https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models)
+*KDnuggets · 2026-12-16 · 相關度 5.91 · 存參考*
 
-- **內容**：IndiaAI Mission backed Sarvam with 4,096 GPUs to build a sovereign foundation model for India
-- **對你的意義**：AI Engineer 與 DS 的分水嶺：模型跑得動、跑得快、跑得便宜。
-- **今天可以做**：花 10 分鐘掃過原文，把「推論 / 部署 / 效能」相關的關鍵字記進學習清單。
-- **原文標題**：Sarvam’s Token Factory: Strategic Pivot or Distraction?
-- `#推論 / 部署 / 效能`
-
-### [Beyond None: Using Sentinel Values in Python the Right Way](https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way)
-*KDnuggets · 2026-12-15 · 相關度 5.0 · 存參考*
-
-- **內容**：three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.
-- **對你的意義**：與 AI / Data 產業動態相關。
-- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：Beyond None: Using Sentinel Values in Python the Right Way
-- `#未分類`
-
-### [I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part](https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/)
-*Towards Data Science · 2026-12-15 · 相關度 5.0 · 存參考*
-
-- **內容**：How agents, data apps, and automation bots are pulling data scientists toward solution-architect work
-- **對你的意義**：與 AI / Data 產業動態相關。
-- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part
-- `#未分類`
+- **內容**：Synthetic panels speed up behavioral research but produce overconfident, sterile data
+- **對你的意義**：轉職路上的直接彈藥：學習資源、面試題型與技能盤點。
+- **今天可以做**：花 10 分鐘掃過原文，把「職涯 / 學習路徑」相關的關鍵字記進學習清單。
+- **原文標題**：Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models
+- `#職涯 / 學習路徑`
 
 ## 🎯 今天的 30 分鐘學習計畫
 
-1. 挑一篇「工具 / 開源專案」相關文章精讀，並用自己的話寫 5 行筆記。
+1. 挑一篇「LLM 應用 / RAG / Agent」相關文章精讀，並用自己的話寫 5 行筆記。
 2. 把文章中出現、你沒實作過的工具挑一個，跑一次官方 quickstart。
 3. 對照你現在維護的 pipeline，寫下一個可以導入 AI 的具體切入點。
 
 ---
 
-掃描 82 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 3、AWS Machine Learning Blog × 2、KDnuggets × 2、Towards Data Science × 2、Netflix TechBlog × 1、GitHub Blog – AI & ML × 1、Databricks Blog × 1、Simon Willison's Weblog × 1、Analytics Vidhya × 1
+掃描 473 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 4、Towards Data Science × 2、KDnuggets × 2、arXiv cs.LG (Machine Learning) × 1、GitHub Blog – AI & ML × 1、AWS Machine Learning Blog × 1、Netflix TechBlog × 1、Simon Willison's Weblog × 1、Databricks Blog × 1
 
 > ⚠️ [Uber Engineering Blog](https://www.uber.com/en-US/blog/engineering/)：官方無 RSS（robots.txt 禁止 API 抓取），請人工瀏覽；同性質內容已由 Netflix / Meta / Pinterest / Airbnb 工程部落格補上。
 
-*由 ai-data-digest 於 2026-12-16 15:03 自動產生 · 摘要引擎：規則式*
+*由 ai-data-digest 於 2026-12-17 06:15 自動產生 · 摘要引擎：規則式*

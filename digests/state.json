@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-16T15:03:50+08:00",
+ "updated": "2026-12-17T06:15:41+08:00",
  "seen": {
-  "https://techorange.com/2026/10/16/meta-muse-spark-open-ai": "2026-10-17",
-  "https://arxiv.org/abs/2609.35750": "2026-10-17",
-  "https://techorange.com/2026/10/15/datasys-agentspace": "2026-10-17",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-reflection-beam-an-open-weight-model-for-agentic-coding-on-aws": "2026-10-17",
-  "https://techorange.com/2026/10/16/keypasco-ai-agent-summit": "2026-10-17",
-  "https://aws.amazon.com/blogs/machine-learning/metas-muse-spark-open-now-available-in-amazon-sagemaker-jumpstart": "2026-10-17",
-  "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf": "2026-10-17",
-  "https://techorange.com/2026/10/15/hesai-kosmo-spatial-camera-robotics": "2026-10-17",
-  "https://netflixtechblog.com/behind-the-scenes-evolving-netflixs-ads-event-pipeline-for-live-part-ii-826ebf9ad9fb": "2026-10-17",
-  "https://engineering.fb.com/2026/10/15/production-engineering/2026-world-cup-record-traffic-reliability-at-scale": "2026-10-17",
-  "https://huggingface.co/blog/nvidia/scaling-indic-pretraining": "2026-10-17",
-  "https://www.analyticsvidhya.com/blog/2026/10/rag-hallucination-filter-using-jev": "2026-10-17",
-  "https://towardsdatascience.com/do-you-still-own-the-code-your-ai-wrote-i-built-codeownership-to-measure-it": "2026-10-17",
-  "https://towardsdatascience.com/i-built-a-claim-checker-for-writing-with-codex-it-passed-a-wrong-claim": "2026-10-17",
   "https://techorange.com/2026/10/17/control-your-ai-costs": "2026-10-18",
   "https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore": "2026-10-18",
   "https://www.kdnuggets.com/agentic-rag-vs-naive-rag-when-your-retrieval-system-should-think-for-itself": "2026-10-18",
@@ -775,6 +761,20 @@
   "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums": "2026-12-16",
   "https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot": "2026-12-16",
   "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way": "2026-12-16",
-  "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part": "2026-12-16"
+  "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part": "2026-12-16",
+  "https://arxiv.org/abs/2612.25038": "2026-12-17",
+  "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents": "2026-12-17",
+  "https://techorange.com/2026/12/17/aurotek-robotics-data-center": "2026-12-17",
+  "https://techorange.com/2026/12/15/siraya-dify-arize-tidb-risingwave-ai-agent": "2026-12-17",
+  "https://techorange.com/2026/12/15/google-gemini-agent-redesign-muse-dots": "2026-12-17",
+  "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective": "2026-12-17",
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": "2026-12-17",
+  "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side": "2026-12-17",
+  "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7": "2026-12-17",
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": "2026-12-17",
+  "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service": "2026-12-17",
+  "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance": "2026-12-17",
+  "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them": "2026-12-17",
+  "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models": "2026-12-17"
  }
 }
