@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-18T03:10:00+08:00",
+ "updated": "2026-12-19T03:04:47+08:00",
  "seen": {
-  "https://simonwillison.net/2026/Oct/16/code-review": "2026-10-19",
-  "https://towardsdatascience.com/inferring-the-host-a-bayesian-look-at-the-monty-hall-problem": "2026-10-19",
-  "https://towardsdatascience.com/both-charts-are-right-so-why-do-they-disagree": "2026-10-19",
-  "https://simonwillison.net/2026/Oct/17/web-edit": "2026-10-19",
-  "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs": "2026-10-19",
-  "https://www.analyticsvidhya.com/blog/2026/10/rea-ai-agent-reverse-engineer-anything": "2026-10-19",
-  "https://simonwillison.net/2026/Oct/17/document-currentscript": "2026-10-19",
-  "https://towardsdatascience.com/when-eeg-models-see-the-same-people-in-training-and-testing": "2026-10-19",
   "https://arxiv.org/abs/2610.16352": "2026-10-20",
   "https://www.kdnuggets.com/langchain-vs-llamaindex-vs-building-from-scratch-heres-what-i-suggest": "2026-10-20",
   "https://techorange.com/2026/10/19/shanghai-humanoid-robots-factories": "2026-10-20",
@@ -775,6 +767,20 @@
   "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks": "2026-12-18",
   "https://huggingface.co/blog/smolswarm": "2026-12-18",
   "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb": "2026-12-18",
-  "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data": "2026-12-18"
+  "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data": "2026-12-18",
+  "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures": "2026-12-19",
+  "https://techorange.com/2026/12/18/ai-pricing-tools": "2026-12-19",
+  "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-19",
+  "https://techorange.com/2026/12/18/mistral-5-nano-flash-open-weight-china": "2026-12-19",
+  "https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-19",
+  "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict": "2026-12-19",
+  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations": "2026-12-19",
+  "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": "2026-12-19",
+  "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore": "2026-12-19",
+  "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge": "2026-12-19",
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-19",
+  "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles": "2026-12-19",
+  "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model": "2026-12-19",
+  "https://www.analyticsvidhya.com/blog/2026/12/forward-deployed-engineer-fde-skills": "2026-12-19"
  }
 }
