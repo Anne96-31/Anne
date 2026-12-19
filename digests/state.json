@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-19T03:04:47+08:00",
+ "updated": "2026-12-20T02:38:25+08:00",
  "seen": {
-  "https://arxiv.org/abs/2610.16352": "2026-10-20",
-  "https://www.kdnuggets.com/langchain-vs-llamaindex-vs-building-from-scratch-heres-what-i-suggest": "2026-10-20",
-  "https://techorange.com/2026/10/19/shanghai-humanoid-robots-factories": "2026-10-20",
-  "https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture": "2026-10-20",
-  "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code": "2026-10-20",
-  "https://aws.amazon.com/blogs/machine-learning/improve-ttft-for-multi-turn-agentic-workloads-with-bi-directional-kv-transfer-in-vllm": "2026-10-20",
-  "https://techorange.com/2026/10/19/qualcomm-physical-ai-dragonwingiq": "2026-10-20",
-  "https://aws.amazon.com/blogs/machine-learning/push-based-kv-transfer-to-improve-ttft-and-tpot-for-disaggregated-inference-in-vllm": "2026-10-20",
-  "https://blog.cloudflare.com/obsessive-inference-optimization": "2026-10-20",
-  "https://www.kdnuggets.com/claude-haiku-5-5-whats-new-and-how-to-use-it-for-fast-cheap-ai-workflows": "2026-10-20",
-  "https://www.analyticsvidhya.com/blog/2026/10/agent-harness-engineering-guide": "2026-10-20",
-  "https://techorange.com/2026/10/19/private-cloud-ai-spending": "2026-10-20",
-  "https://towardsdatascience.com/welcome-to-google-gemini-4-argon": "2026-10-20",
-  "https://towardsdatascience.com/can-conformal-prediction-take-you-from-accurate-to-reliable-machine-learning": "2026-10-20",
   "https://techorange.com/2026/10/20/qualcomm-edge-ai-ecosystem": "2026-10-21",
   "https://techorange.com/2026/10/20/aws-amazon-torchneuron-nvidia-cuda": "2026-10-21",
   "https://aws.amazon.com/blogs/machine-learning/build-a-semantic-layer-for-agentic-ai-on-aws-with-atscale-and-amazon-bedrock-agentcore": "2026-10-21",
@@ -781,6 +767,20 @@
   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-19",
   "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles": "2026-12-19",
   "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model": "2026-12-19",
-  "https://www.analyticsvidhya.com/blog/2026/12/forward-deployed-engineer-fde-skills": "2026-12-19"
+  "https://www.analyticsvidhya.com/blog/2026/12/forward-deployed-engineer-fde-skills": "2026-12-19",
+  "https://techorange.com/2026/12/18/google-ftc-1-billion-coppa-gemini-default-on": "2026-12-20",
+  "https://techorange.com/2026/12/18/meta-takes-muse-to-enterprises": "2026-12-20",
+  "https://techorange.com/2026/12/18/best-buy-ai": "2026-12-20",
+  "https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027": "2026-12-20",
+  "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54": "2026-12-20",
+  "https://openai.com/index/human-oversight-of-ai-research": "2026-12-20",
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": "2026-12-20",
+  "https://simonwillison.net/2026/Dec/18/ijson-pyodide": "2026-12-20",
+  "https://openai.com/index/faster-inference-with-etched": "2026-12-20",
+  "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization": "2026-12-20",
+  "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the": "2026-12-20",
+  "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit": "2026-12-20",
+  "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-20",
+  "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing": "2026-12-20"
  }
 }
