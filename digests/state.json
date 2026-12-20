@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-20T02:38:25+08:00",
+ "updated": "2026-12-21T02:40:19+08:00",
  "seen": {
-  "https://techorange.com/2026/10/20/qualcomm-edge-ai-ecosystem": "2026-10-21",
-  "https://techorange.com/2026/10/20/aws-amazon-torchneuron-nvidia-cuda": "2026-10-21",
-  "https://aws.amazon.com/blogs/machine-learning/build-a-semantic-layer-for-agentic-ai-on-aws-with-atscale-and-amazon-bedrock-agentcore": "2026-10-21",
-  "https://techorange.com/2026/10/20/rock-tsai-open-source-sovereign-ai": "2026-10-21",
-  "https://aws.amazon.com/blogs/machine-learning/securing-ai-agent-identity-with-x-509-pki-on-aws": "2026-10-21",
-  "https://techorange.com/2026/10/20/dream-labs-seed-build-brain-robots": "2026-10-21",
-  "https://aws.amazon.com/blogs/machine-learning/build-a-semantic-layer-for-agentic-ai-on-aws-with-strategy-mosaic-and-amazon-bedrock-agentcore": "2026-10-21",
-  "https://aws.amazon.com/blogs/machine-learning/build-a-semantic-layer-for-agentic-ai-on-aws-with-denodo-and-amazon-bedrock-agentcore": "2026-10-21",
-  "https://medium.com/pinterest-engineering/introducing-modulelens-zooming-into-pytorch-modules-for-human-and-agentic-engineering-b7e9be9d29f8": "2026-10-21",
-  "https://towardsdatascience.com/skill-or-mcp-server-ask-what-stops-the-llm-from-disobeying": "2026-10-21",
-  "https://www.kdnuggets.com/the-roadmap-to-becoming-an-ai-product-manager-in-2026": "2026-10-21",
-  "https://www.kdnuggets.com/5-docker-containers-for-devs": "2026-10-21",
-  "https://towardsdatascience.com/the-hidden-cost-of-llm-routing-why-switching-models-costs-more": "2026-10-21",
-  "https://simonwillison.net/2026/Oct/18/llm-echo": "2026-10-21",
   "https://techorange.com/2026/10/21/delta-diaems": "2026-10-22",
   "https://techorange.com/2026/10/21/deepseek-deepinfer-ai": "2026-10-22",
   "https://arxiv.org/abs/2610.23047": "2026-10-22",
@@ -781,6 +767,15 @@
   "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the": "2026-12-20",
   "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit": "2026-12-20",
   "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-20",
-  "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing": "2026-12-20"
+  "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing": "2026-12-20",
+  "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets": "2026-12-21",
+  "https://simonwillison.net/2026/Dec/19/datasette-io": "2026-12-21",
+  "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4": "2026-12-21",
+  "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": "2026-12-21",
+  "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": "2026-12-21",
+  "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": "2026-12-21",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": "2026-12-21",
+  "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": "2026-12-21",
+  "https://research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-21"
  }
 }
