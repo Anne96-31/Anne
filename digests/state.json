@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-21T02:40:19+08:00",
+ "updated": "2026-12-22T06:09:24+08:00",
  "seen": {
-  "https://techorange.com/2026/10/21/delta-diaems": "2026-10-22",
-  "https://techorange.com/2026/10/21/deepseek-deepinfer-ai": "2026-10-22",
-  "https://arxiv.org/abs/2610.23047": "2026-10-22",
-  "https://aws.amazon.com/blogs/machine-learning/beyond-the-kv-cache-training-and-serving-i14s-laplace-3b-linear-attention-model-on-aws-trainium2-with-native-pytorch": "2026-10-22",
-  "https://www.kdnuggets.com/5-best-github-repositories-for-ai-agent-skills": "2026-10-22",
-  "https://openai.com/index/building-chatgpt-ad-stack": "2026-10-22",
-  "https://towardsdatascience.com/i-built-a-pipeline-to-track-the-job-market-im-trying-to-break-into": "2026-10-22",
-  "https://techorange.com/2026/10/21/unifying-edge-ai-coral-npus-open-standard-brings-portable-energy-viable-intelligence-model-silicon": "2026-10-22",
-  "https://aws.amazon.com/blogs/machine-learning/fine-tuning-gpt-oss-20b-for-multilingual-reasoning-on-amazon-sagemaker-hyperpod": "2026-10-22",
-  "https://aws.amazon.com/blogs/machine-learning/discover-tools-at-runtime-with-aws-agent-registry": "2026-10-22",
-  "https://aws.amazon.com/blogs/machine-learning/how-eon-built-multi-cloud-investigation-with-an-mcp-gateway-on-amazon-bedrock-agentcore": "2026-10-22",
-  "https://towardsdatascience.com/how-to-turn-long-running-python-simulations-into-a-self-service-platform": "2026-10-22",
-  "https://www.analyticsvidhya.com/blog/2026/10/open-source-alternatives-paid-software": "2026-10-22",
-  "https://www.kdnuggets.com/named-entity-recognition-using-scikit-llm": "2026-10-22",
   "https://aws.amazon.com/blogs/machine-learning/5-production-challenges-in-multi-agent-systems-and-how-deep-insight-solved-them": "2026-10-23",
   "https://arxiv.org/abs/2610.28933": "2026-10-23",
   "https://simonwillison.net/2026/Oct/22/donating-agent-skills": "2026-10-23",
@@ -776,6 +762,20 @@
   "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": "2026-12-21",
   "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": "2026-12-21",
   "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": "2026-12-21",
-  "https://research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-21"
+  "https://research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-21",
+  "https://techorange.com/2026/12/21/anthropic-blocks-claude-pretraining-research": "2026-12-22",
+  "https://techorange.com/2026/12/21/ucsc-matmul-free-llm-loihi2": "2026-12-22",
+  "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore": "2026-12-22",
+  "https://techorange.com/2026/12/21/jpmorgan-ai-agents-empower-wealth-advisors": "2026-12-22",
+  "https://arxiv.org/abs/2609.35465": "2026-12-22",
+  "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": "2026-12-22",
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": "2026-12-22",
+  "https://www.databricks.com/blog/production-ml-agentic-era-2026-review": "2026-12-22",
+  "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": "2026-12-22",
+  "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped": "2026-12-22",
+  "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software": "2026-12-22",
+  "https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026": "2026-12-22",
+  "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready": "2026-12-22",
+  "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins": "2026-12-22"
  }
 }
