@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-22T06:09:24+08:00",
+ "updated": "2026-12-23T04:28:56+08:00",
  "seen": {
-  "https://aws.amazon.com/blogs/machine-learning/5-production-challenges-in-multi-agent-systems-and-how-deep-insight-solved-them": "2026-10-23",
-  "https://arxiv.org/abs/2610.28933": "2026-10-23",
-  "https://simonwillison.net/2026/Oct/22/donating-agent-skills": "2026-10-23",
-  "https://towardsdatascience.com/does-agentic-rag-actually-retrieve-better-evidence-i-tested-it-on-298-questions": "2026-10-23",
-  "https://techorange.com/2026/10/22/artificial-intelligence-finance-embraces-gen-ai-autonomous-cash-management": "2026-10-23",
-  "https://techorange.com/2026/10/22/spacex-tesla-merger": "2026-10-23",
-  "https://aws.amazon.com/blogs/machine-learning/adaptive-agentic-intelligence-framework-using-strands-agents": "2026-10-23",
-  "https://techorange.com/2026/10/22/walmart-agent-gateway-ai-shopping-agents": "2026-10-23",
-  "https://techorange.com/2026/10/21/how-to-implement-ai-agents-singapore": "2026-10-23",
-  "https://towardsdatascience.com/could-on-policy-self-distillation-revolutionize-post-training": "2026-10-23",
-  "https://aws.amazon.com/blogs/machine-learning/how-rescale-built-an-ai-triage-agent-with-strands-agents-and-ai-dlc": "2026-10-23",
-  "https://towardsdatascience.com/raman-spectra-preprocessing-and-non-negative-least-squares-modelling-in-python-monitoring-zeolite-crystallization": "2026-10-23",
-  "https://simonwillison.net/2026/Oct/21/php-security-release": "2026-10-23",
-  "https://www.analyticsvidhya.com/blog/2026/10/build-an-ai-employee-in-python": "2026-10-23",
   "https://arxiv.org/abs/2610.17528": "2026-10-24",
   "https://aws.amazon.com/blogs/machine-learning/multi-turn-reinforcement-learning-on-amazon-sagemaker-ai-a-hands-on-guide": "2026-10-24",
   "https://aws.amazon.com/blogs/machine-learning/how-bayer-crop-science-built-an-agentic-decision-engine-on-amazon-bedrock-agentcore-with-aws-unified-operations": "2026-10-24",
@@ -776,6 +762,20 @@
   "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software": "2026-12-22",
   "https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026": "2026-12-22",
   "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready": "2026-12-22",
-  "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins": "2026-12-22"
+  "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins": "2026-12-22",
+  "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits": "2026-12-23",
+  "https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai": "2026-12-23",
+  "https://techorange.com/2026/12/22/openai-voyager-project-explained": "2026-12-23",
+  "https://arxiv.org/abs/2612.34458": "2026-12-23",
+  "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown": "2026-12-23",
+  "https://blog.cloudflare.com/dos-protection-stun-turn": "2026-12-23",
+  "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break": "2026-12-23",
+  "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": "2026-12-23",
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey": "2026-12-23",
+  "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers": "2026-12-23",
+  "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio": "2026-12-23",
+  "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": "2026-12-23",
+  "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads": "2026-12-23",
+  "https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review": "2026-12-23"
  }
 }

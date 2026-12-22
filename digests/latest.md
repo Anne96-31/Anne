@@ -1,144 +1,144 @@
-# AI & Data 每日摘要 2026-12-22（二）
+# AI & Data 每日摘要 2026-12-23（三）
 
-> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 LLM 應用 / RAG / Agent、推論 / 部署 / 效能、系統設計 / 大廠實戰。建議先看標記為「必讀」的項目。
+> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 LLM 應用 / RAG / Agent、系統設計 / 大廠實戰、職涯 / 學習路徑。建議先看標記為「必讀」的項目。
 
 ## 🔥 今日必讀（8）
 
 *直接補上你轉職缺的能力*
 
-### [Anthropic 限制下一代 Claude Opus 協助 LLM 預訓練研究，內部研究模型不在此限：為了安全還是打壓競爭？](https://techorange.com/2026/12/21/anthropic-blocks-claude-pretraining-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-21 · 相關度 16.27 · 必讀*
+### [OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習](https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-22 · 相關度 17.62 · 必讀*
 
-- **內容**：Anthropic 共同創辦人 Sam McCandlish 美國時間 12/18 在官方部落格宣布，從下一代 Opus 模型起，Claude 將封鎖大型語言模型（LLM）預訓練的相關研究，範圍涵蓋預訓練資料、模型架構與最佳化器等 5 類工作，被擋下的工作可改由較早的 Claude 模型接手。Anthropic 同時說明，自 Fable 5.2 起已在訓練階
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Anthropic 限制下一代 Claude Opus 協助 LLM 預訓練研究，內部研究模型不在此限：為了安全還是打壓競爭？
-- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
-
-### [AI 推論不靠 GPU 的另一條路？加州大學研究團隊拿掉矩陣乘法，在英特爾類腦晶片上能耗比邊緣 GPU 少 28 倍](https://techorange.com/2026/12/21/ucsc-matmul-free-llm-loihi2/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-21 · 相關度 16.21 · 必讀*
-
-- **內容**：加州大學聖克魯茲分校（UC Santa Cruz，下稱 UCSC）研究團隊拿掉了語言模型中占大宗的矩陣乘法（matrix multiplication，MatMul）運算，再與英特爾合作，把模型放上英特爾的神經形態晶片（neuromorphic chip，模仿大腦運作方式的晶片）Loihi 2 執行。校方美國時間 12/18 發布新聞稿表示，模型功耗約 2.
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：AI 推論不靠 GPU 的另一條路？加州大學研究團隊拿掉矩陣乘法，在英特爾類腦晶片上能耗比邊緣 GPU 少 28 倍
-- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#模型基礎 / 研究`
-
-### [Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)
-*AWS Machine Learning Blog · 2026-12-21 · 相關度 15.51 · 必讀*
-
-- **內容**：SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecy
+- **內容**：OpenAI 首席科學家 Jakub Pachocki 美國時間 11/22 提議，業界依困惑度（perplexity）與其他量測訂出共同上限，在理解與監控 AI 行為的能力達到特定里程碑前不跨越，以放慢前沿 AI 發展的步調。Anthropic 共同創辦人暨科學長 Jared Kaplan 美國時間 12/4 在官方部落格回應，公開自家的預訓練損失（pre
 - **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore
-- `#LLM 應用 / RAG / Agent` `#資料工程 / 平台` `#系統設計 / 大廠實戰`
-
-### [拆解摩根大通 AI 平台：想用逾 25 個 AI 代理人放大財富顧問的能力！而非取代他們](https://techorange.com/2026/12/21/jpmorgan-ai-agents-empower-wealth-advisors/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-21 · 相關度 15.5 · 必讀*
-
-- **內容**：財富管理業長期爭搶少數頂尖顧問。據《CNBC》於 2026 年 12 月 17 日的獨家報導，摩根大通（JPMorgan Chase）正嘗試用一套全新的 AI 平台，讓一般顧問也能用上頂尖顧問的做法，降低對明星業務的依賴。 摩根大通正替旗下私人銀行與分行財富管理部門的 10,893 名財富管理顧問，每人配備 25 個以上的專業 AI 代理人。私人銀行服務的是
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：拆解摩根大通 AI 平台：想用逾 25 個 AI 代理人放大財富顧問的能力！而非取代他們
+- **原文標題**：OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習
 - `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
 
-### [Tetra: Serving Leech-Lattice Quantized LLMs at 2.7 Bits per Parameter](https://arxiv.org/abs/2609.35465)
-*arXiv cs.LG (Machine Learning) · 2026-12-21 · 相關度 11.84 · 必讀*
+### [緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用](https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-22 · 相關度 17.26 · 必讀*
 
-- **內容**：arXiv:2609.35465v3 Announce Type: replace Abstract: Leech-lattice quantization gives good quality at two bits per weight, but its codebooks hold more than 10^14 points, too many fo
+- **內容**：隨著人工智慧成為驅動國家競爭力與產業轉型的重要力量，如何將國家級 AI 算力轉化為企業與政府可實際運用的服務，已成為推動主權 AI 發展的重要課題。在數位發展部、國家發展委員會、國家科學及技術委員會的支持下，緯創集團旗下緯謙科技公司近日正式宣布「WiMaaS 國家主權 AI 算力平台」上線。 平台整合國家高速網路與計算中心（國網中心）高效能運算基礎設施與 H
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Tetra: Serving Leech-Lattice Quantized LLMs at 2.7 Bits per Parameter
-- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#模型基礎 / 研究`
+- **原文標題**：緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
 
-### [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/)
-*GitHub Blog – AI & ML · 2026-12-21 · 相關度 11.4 · 必讀*
+### [OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用](https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-22 · 相關度 16.9 · 必讀*
 
-- **內容**：Five GitHub employees share how they work, what they automate, and how you can build a skill of your own
+- **內容**：OpenAI 於 12 月 21 日正式公布全新計畫 Voyager，定位為讓企業與研究機構搶先接觸前沿 AI 技術的合作管道，採審核與迭代部署機制，目標是攜手合作夥伴解決產業難題，並將實務經驗回饋至日後廣泛開放的模型。計畫同步引介透過 Voyager 提供的首個模型 GPT-Ada——以 19 世紀數學家 Ada Lovelace 命名，展現橫跨晶片設計、
+- **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用
+- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#資料工程 / 平台`
+
+### [Scaling SDN Control Planes with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.34458)
+*arXiv cs.LG (Machine Learning) · 2026-12-22 · 相關度 15.01 · 必讀*
+
+- **內容**：arXiv:2612.34458v1 Announce Type: cross Abstract: Modern Wide-Area Software-Defined Networks (WAN-SDNs) face critical challenges regarding scalability, control-plane propagation la
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：These are the Copilot skills GitHub employees use every day
+- **原文標題**：Scaling SDN Control Planes with Multi-Agent Reinforcement Learning
+- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
+
+### [How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown](https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/)
+*Towards Data Science · 2026-12-22 · 相關度 12.3 · 必讀*
+
+- **內容**：With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown
+- `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑`
+
+### [How we built UDP flood protection for Cloudflare Realtime](https://blog.cloudflare.com/dos-protection-stun-turn/)
+*Cloudflare Blog · 2026-12-22 · 相關度 10.74 · 必讀*
+
+- **內容**：Cloudflare Realtime powers global, high-performance real-time products
+- **對你的意義**：可以直接寫進履歷與面試故事的實戰案例，補上你缺的「AI 系統設計」語彙。
+- **今天可以做**：花 10 分鐘掃過原文，把「系統設計 / 大廠實戰」相關的關鍵字記進學習清單。
+- **原文標題**：How we built UDP flood protection for Cloudflare Realtime
+- `#系統設計 / 大廠實戰`
+
+### [7 Free Courses to Learn AI Engineering Over the Holiday Break](https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break)
+*KDnuggets · 2026-12-22 · 相關度 10.49 · 必讀*
+
+- **內容**：Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over th
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：7 Free Courses to Learn AI Engineering Over the Holiday Break
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
+
+### [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
+*GitHub Blog – AI & ML · 2026-12-22 · 相關度 10.23 · 必讀*
+
+- **內容**：This is a first step toward a self-improving analytics agent
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：What if your data analytics agent can learn in between requests?
 - `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑` `#工具 / 開源專案`
 
-### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-*Hugging Face Blog · 2026-12-21 · 相關度 10.6 · 必讀*
-
-- **內容**：（此來源未提供摘要，請點連結閱讀原文）
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
-- `#LLM 應用 / RAG / Agent`
-
-### [Production ML for the agentic era: 2026 in review](https://www.databricks.com/blog/production-ml-agentic-era-2026-review)
-*Databricks Blog · 2026-12-21 · 相關度 10.2 · 必讀*
-
-- **內容**：As frontier models become more capable and widely available, one of the most durable...
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Production ML for the agentic era: 2026 in review
-- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰`
-
-## 👀 值得快速瀏覽（2）
+## 👀 值得快速瀏覽（5）
 
 *掃過標題與重點即可*
 
-### [Cyber security LLM training and long-context inference at TrendAI](https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/)
-*AWS Machine Learning Blog · 2026-12-21 · 相關度 9.73 · 快速瀏覽*
+### [Build agentic workflows for in-house legal teams with AWS Quick and Harvey](https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/)
+*AWS Machine Learning Blog · 2026-12-22 · 相關度 9.81 · 快速瀏覽*
 
-- **內容**：Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency
-- **對你的意義**：AI Engineer 與 DS 的分水嶺：模型跑得動、跑得快、跑得便宜。
-- **今天可以做**：花 10 分鐘掃過原文，把「推論 / 部署 / 效能」相關的關鍵字記進學習清單。
-- **原文標題**：Cyber security LLM training and long-context inference at TrendAI
-- `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
-
-### [The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped](https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped)
-*KDnuggets · 2026-12-21 · 相關度 8.2 · 快速瀏覽*
-
-- **內容**：Gartner predicts 40% of agentic AI projects will be canceled by 2027
+- **內容**：Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with bu
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped
-- `#LLM 應用 / RAG / Agent`
+- **原文標題**：Build agentic workflows for in-house legal teams with AWS Quick and Harvey
+- `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑`
 
-## 🗂️ 存起來參考（4）
+### [A Visual Guide to Looped Transformers](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers)
+*Maarten Grootendorst (Visual Guides) · 2026-12-22 · 相關度 8.1 · 快速瀏覽*
+
+- **內容**：Exploring Large Language Models that loop!
+- **對你的意義**：轉職路上的直接彈藥：學習資源、面試題型與技能盤點。
+- **今天可以做**：花 10 分鐘掃過原文，把「職涯 / 學習路徑」相關的關鍵字記進學習清單。
+- **原文標題**：A Visual Guide to Looped Transformers
+- `#職涯 / 學習路徑`
+
+### [Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio](https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio)
+*KDnuggets · 2026-12-22 · 相關度 8.03 · 快速瀏覽*
+
+- **內容**：Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing
+- **對你的意義**：可以直接寫進履歷與面試故事的實戰案例，補上你缺的「AI 系統設計」語彙。
+- **今天可以做**：花 10 分鐘掃過原文，把「系統設計 / 大廠實戰」相關的關鍵字記進學習清單。
+- **原文標題**：Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio
+- `#系統設計 / 大廠實戰` `#工具 / 開源專案`
+
+### [Lessons from the front lines: Defending against AI-powered cyber attacks](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
+*Cloudflare Blog · 2026-12-22 · 相關度 7.9 · 快速瀏覽*
+
+- **內容**：Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：Lessons from the front lines: Defending against AI-powered cyber attacks
+- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰`
+
+### [5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/)
+*Towards Data Science · 2026-12-22 · 相關度 7.2 · 快速瀏覽*
+
+- **內容**：Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms
+- **對你的意義**：你的既有強項；把它連到 AI 情境（feature/embedding pipeline）就是你的差異化。
+- **今天可以做**：花 10 分鐘掃過原文，把「資料工程 / 平台」相關的關鍵字記進學習清單。
+- **原文標題**：5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads
+- `#資料工程 / 平台`
+
+## 🗂️ 存起來參考（1）
 
 *之後需要時再回頭看*
 
-### [Turn the SDLC Into a Loop for Agents That Build and Become Software](https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/)
-*Towards Data Science · 2026-12-21 · 相關度 6.5 · 存參考*
+### [How I’m Actually Using Claude Duet (With $500 in Weekly Credits)](https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/)
+*Analytics Vidhya · 2026-12-22 · 相關度 5.06 · 存參考*
 
-- **內容**：Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification
-- **對你的意義**：與 AI / Data 產業動態相關。
-- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：Turn the SDLC Into a Loop for Agents That Build and Become Software
-- `#未分類`
-
-### [Top 10 GitHub Repositories of 2026 by Stars Gained](https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/)
-*Analytics Vidhya · 2026-12-21 · 相關度 6.3 · 存參考*
-
-- **內容**：In fact, OpenClaw gained close to 125,000 stars on GitHub in January 2026 alone
-- **對你的意義**：工具更新；挑一兩個實際裝起來玩，比讀十篇文章有效。
-- **今天可以做**：花 10 分鐘掃過原文，把「工具 / 開源專案」相關的關鍵字記進學習清單。
-- **原文標題**：Top 10 GitHub Repositories of 2026 by Stars Gained
-- `#工具 / 開源專案`
-
-### [AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?](https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready)
-*KDnuggets · 2026-12-21 · 相關度 5.0 · 存參考*
-
-- **內容**：Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin
-- **對你的意義**：與 AI / Data 產業動態相關。
-- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?
-- `#未分類`
-
-### [OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins](https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/)
-*Towards Data Science · 2026-12-21 · 相關度 5.0 · 存參考*
-
-- **內容**：In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series
-- **對你的意義**：與 AI / Data 產業動態相關。
-- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins
-- `#未分類`
+- **內容**：Most AI assistants wait for you to type
+- **對你的意義**：打底用：了解模型能力邊界，才知道系統該怎麼設計。
+- **今天可以做**：花 10 分鐘掃過原文，把「模型基礎 / 研究」相關的關鍵字記進學習清單。
+- **原文標題**：How I’m Actually Using Claude Duet (With $500 in Weekly Credits)
+- `#模型基礎 / 研究`
 
 ## 🎯 今天的 30 分鐘學習計畫
 
@@ -148,8 +148,8 @@
 
 ---
 
-掃描 467 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 3、AWS Machine Learning Blog × 2、KDnuggets × 2、Towards Data Science × 2、arXiv cs.LG (Machine Learning) × 1、GitHub Blog – AI & ML × 1、Hugging Face Blog × 1、Databricks Blog × 1、Analytics Vidhya × 1
+掃描 1024 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 3、Towards Data Science × 2、Cloudflare Blog × 2、KDnuggets × 2、arXiv cs.LG (Machine Learning) × 1、GitHub Blog – AI & ML × 1、AWS Machine Learning Blog × 1、Maarten Grootendorst (Visual Guides) × 1、Analytics Vidhya × 1
 
 > ⚠️ [Uber Engineering Blog](https://www.uber.com/en-US/blog/engineering/)：官方無 RSS（robots.txt 禁止 API 抓取），請人工瀏覽；同性質內容已由 Netflix / Meta / Pinterest / Airbnb 工程部落格補上。
 
-*由 ai-data-digest 於 2026-12-22 06:09 自動產生 · 摘要引擎：規則式*
+*由 ai-data-digest 於 2026-12-23 04:28 自動產生 · 摘要引擎：規則式*
