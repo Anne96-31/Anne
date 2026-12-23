@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-23T04:28:56+08:00",
+ "updated": "2026-12-24T04:01:41+08:00",
  "seen": {
-  "https://arxiv.org/abs/2610.17528": "2026-10-24",
-  "https://aws.amazon.com/blogs/machine-learning/multi-turn-reinforcement-learning-on-amazon-sagemaker-ai-a-hands-on-guide": "2026-10-24",
-  "https://aws.amazon.com/blogs/machine-learning/how-bayer-crop-science-built-an-agentic-decision-engine-on-amazon-bedrock-agentcore-with-aws-unified-operations": "2026-10-24",
-  "https://techorange.com/2026/10/23/hugging-face-bio-carbon-x-dna": "2026-10-24",
-  "https://techorange.com/2026/10/23/huawei-deepseek-ascend": "2026-10-24",
-  "https://techorange.com/2026/10/23/ai-agents-process-map-uipath-sap-celonis": "2026-10-24",
-  "https://blog.cloudflare.com/origin-range-requests": "2026-10-24",
-  "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus": "2026-10-24",
-  "https://www.analyticsvidhya.com/blog/2026/10/llm-inference-explained-optimization-techniques": "2026-10-24",
-  "https://aws.amazon.com/blogs/machine-learning/stream-low-latency-speech-from-ai-agents-using-kokoro-tts-on-amazon-sagemaker-ai": "2026-10-24",
-  "https://www.kdnuggets.com/google-open-sources-harness-self-improving-ai-agents-without-retraining": "2026-10-24",
-  "https://www.kdnuggets.com/how-to-process-large-json-files-in-python-with-ijson": "2026-10-24",
-  "https://towardsdatascience.com/same-answer-different-reason-what-a-reasoning-model-says-when-it-follows-a-planted-hint": "2026-10-24",
-  "https://towardsdatascience.com/dont-let-messy-data-bend-your-curves": "2026-10-24",
   "https://techorange.com/2026/10/24/robotics-readiness-gap": "2026-10-25",
   "https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90": "2026-10-25",
   "https://towardsdatascience.com/how-to-add-guardrails-to-a-local-llm-agent": "2026-10-25",
@@ -776,6 +762,20 @@
   "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio": "2026-12-23",
   "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": "2026-12-23",
   "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads": "2026-12-23",
-  "https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review": "2026-12-23"
+  "https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review": "2026-12-23",
+  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock": "2026-12-24",
+  "https://techorange.com/2026/12/22/nvidia-agentic-edge-ai-hackathon": "2026-12-24",
+  "https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell": "2026-12-24",
+  "https://techorange.com/2026/12/22/nvidia-edge-ai-hackathon-manufacturing": "2026-12-24",
+  "https://techorange.com/2026/12/22/china-ai-gap-domestic-chips": "2026-12-24",
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": "2026-12-24",
+  "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer": "2026-12-24",
+  "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "2026-12-24",
+  "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals": "2026-12-24",
+  "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud": "2026-12-24",
+  "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": "2026-12-24",
+  "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping": "2026-12-24",
+  "https://simonwillison.net/2026/Dec/23/boris-cherny": "2026-12-24",
+  "https://www.kdnuggets.com/abacus-ai-for-business-automation": "2026-12-24"
  }
 }

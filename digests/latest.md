@@ -1,144 +1,144 @@
-# AI & Data 每日摘要 2026-12-23（三）
+# AI & Data 每日摘要 2026-12-24（四）
 
-> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 LLM 應用 / RAG / Agent、系統設計 / 大廠實戰、職涯 / 學習路徑。建議先看標記為「必讀」的項目。
+> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 LLM 應用 / RAG / Agent、系統設計 / 大廠實戰、評估 / LLMOps / 上線監控。建議先看標記為「必讀」的項目。
 
-## 🔥 今日必讀（8）
+## 🔥 今日必讀（7）
 
 *直接補上你轉職缺的能力*
 
-### [OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習](https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-22 · 相關度 17.62 · 必讀*
+### [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/)
+*AWS Machine Learning Blog · 2026-12-22 · 相關度 17.15 · 必讀*
 
-- **內容**：OpenAI 首席科學家 Jakub Pachocki 美國時間 11/22 提議，業界依困惑度（perplexity）與其他量測訂出共同上限，在理解與監控 AI 行為的能力達到特定里程碑前不跨越，以放慢前沿 AI 發展的步調。Anthropic 共同創辦人暨科學長 Jared Kaplan 美國時間 12/4 在官方部落格回應，公開自家的預訓練損失（pre
+- **內容**：Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK
 - **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習
+- **原文標題**：Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock
 - `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
 
-### [緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用](https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-22 · 相關度 17.26 · 必讀*
+### [空間量測、AI 門衛到急診交接──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松決賽展現多場域應用潛力](https://techorange.com/2026/12/22/nvidia-agentic-edge-ai-hackathon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-22 · 相關度 16.03 · 必讀*
 
-- **內容**：隨著人工智慧成為驅動國家競爭力與產業轉型的重要力量，如何將國家級 AI 算力轉化為企業與政府可實際運用的服務，已成為推動主權 AI 發展的重要課題。在數位發展部、國家發展委員會、國家科學及技術委員會的支持下，緯創集團旗下緯謙科技公司近日正式宣布「WiMaaS 國家主權 AI 算力平台」上線。 平台整合國家高速網路與計算中心（國網中心）高效能運算基礎設施與 H
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用
-- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
-
-### [OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用](https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-22 · 相關度 16.9 · 必讀*
-
-- **內容**：OpenAI 於 12 月 21 日正式公布全新計畫 Voyager，定位為讓企業與研究機構搶先接觸前沿 AI 技術的合作管道，採審核與迭代部署機制，目標是攜手合作夥伴解決產業難題，並將實務經驗回饋至日後廣泛開放的模型。計畫同步引介透過 Voyager 提供的首個模型 GPT-Ada——以 19 世紀數學家 Ada Lovelace 命名，展現橫跨晶片設計、
+- **內容**：由 NVIDIA 擔任 AI 技術協辦的「2026 Agentic AI on the Edge HACKATHON」決賽，共吸引 52 支隊伍報名，最終 15 隊晉級。參賽團隊運用 NVIDIA DGX SparkTM 與 NVIDIA® AGX Jetson ThorTM 平台，展示 AI Agent 如何在邊緣裝置上自主規劃任務、查證結果並動態修正，涵
 - **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用
-- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#資料工程 / 平台`
+- **原文標題**：空間量測、AI 門衛到急診交接──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松決賽展現多場域應用潛力
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#資料工程 / 平台`
 
-### [Scaling SDN Control Planes with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.34458)
-*arXiv cs.LG (Machine Learning) · 2026-12-22 · 相關度 15.01 · 必讀*
+### [要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充](https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-22 · 相關度 15.87 · 必讀*
 
-- **內容**：arXiv:2612.34458v1 Announce Type: cross Abstract: Modern Wide-Area Software-Defined Networks (WAN-SDNs) face critical challenges regarding scalability, control-plane propagation la
+- **內容**：麗臺科技 NVIDIA RTX PRO™ AI 工作站搭載 NVIDIA RTX PRO™ Blackwell 系列 GPU，即將上市的 NVIDIA RTX PRO™ 5500 Blackwell 工作站版本 GPU 搭載 84 GB GDDR7 記憶體，除了適用於一般工作站配置，也能搭配機櫃式工作站部署，讓需要協同開發 AI Agent、集中共享算力的團
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Scaling SDN Control Planes with Multi-Agent Reinforcement Learning
+- **原文標題**：要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
+
+### [資料不出廠、免 MES 也能導入──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松直指產業第一線實務營運痛點](https://techorange.com/2026/12/22/nvidia-edge-ai-hackathon-manufacturing/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-22 · 相關度 15.7 · 必讀*
+
+- **內容**：跨部門排查產線異常動輒耗費數天、機敏製程資料難以共享，機台日夜運轉、人員班別卻固定，產能與人力難以對上──這些企業第一線的實際營運痛點與需求，成為 AI Agent 嘗試切入的新課題。由 NVIDIA 擔任 AI 技術協辦的「2026 Agentic AI on the Edge HACKATHON」決賽日前登場。本屆賽事共吸引 52 支隊伍報名、51 隊完
+- **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：資料不出廠、免 MES 也能導入──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松直指產業第一線實務營運痛點
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#資料工程 / 平台`
+
+### [中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型](https://techorange.com/2026/12/22/china-ai-gap-domestic-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-22 · 相關度 15.35 · 必讀*
+
+- **內容**：美國 11 月起限制中國企業遠端存取海外的先進算力，OpenAI、Anthropic 也收緊防線，阻擋外界以蒸餾（distillation）的方式，用自家模型的輸出訓練其他模型。據《Financial Times》報導，中國 AI 業界氣氛低迷，接連受挫嚴重削弱了業者追趕美國模型的能力。 研究機構榮鼎集團（Rhodium Group）12 月的報告指出，中國
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型
 - `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
 
-### [How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown](https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/)
-*Towards Data Science · 2026-12-22 · 相關度 12.3 · 必讀*
+### [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)
+*AWS Machine Learning Blog · 2026-12-22 · 相關度 14.4 · 必讀*
 
-- **內容**：With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund
+- **內容**：Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown
-- `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑`
+- **原文標題**：Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI
+- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰` `#模型基礎 / 研究`
 
-### [How we built UDP flood protection for Cloudflare Realtime](https://blog.cloudflare.com/dos-protection-stun-turn/)
-*Cloudflare Blog · 2026-12-22 · 相關度 10.74 · 必讀*
+### [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer)
+*KDnuggets · 2026-12-23 · 相關度 10.91 · 必讀*
 
-- **內容**：Cloudflare Realtime powers global, high-performance real-time products
-- **對你的意義**：可以直接寫進履歷與面試故事的實戰案例，補上你缺的「AI 系統設計」語彙。
-- **今天可以做**：花 10 分鐘掃過原文，把「系統設計 / 大廠實戰」相關的關鍵字記進學習清單。
-- **原文標題**：How we built UDP flood protection for Cloudflare Realtime
-- `#系統設計 / 大廠實戰`
-
-### [7 Free Courses to Learn AI Engineering Over the Holiday Break](https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break)
-*KDnuggets · 2026-12-22 · 相關度 10.49 · 必讀*
-
-- **內容**：Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over th
+- **內容**：Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：7 Free Courses to Learn AI Engineering Over the Holiday Break
-- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
-
-### [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
-*GitHub Blog – AI & ML · 2026-12-22 · 相關度 10.23 · 必讀*
-
-- **內容**：This is a first step toward a self-improving analytics agent
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：What if your data analytics agent can learn in between requests?
+- **原文標題**：The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer
 - `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑` `#工具 / 開源專案`
 
 ## 👀 值得快速瀏覽（5）
 
 *掃過標題與重點即可*
 
-### [Build agentic workflows for in-house legal teams with AWS Quick and Harvey](https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/)
-*AWS Machine Learning Blog · 2026-12-22 · 相關度 9.81 · 快速瀏覽*
+### [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
+*AWS Machine Learning Blog · 2026-12-23 · 相關度 9.8 · 快速瀏覽*
 
-- **內容**：Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with bu
+- **內容**：BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Build agentic workflows for in-house legal teams with AWS Quick and Harvey
-- `#LLM 應用 / RAG / Agent` `#職涯 / 學習路徑`
-
-### [A Visual Guide to Looped Transformers](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers)
-*Maarten Grootendorst (Visual Guides) · 2026-12-22 · 相關度 8.1 · 快速瀏覽*
-
-- **內容**：Exploring Large Language Models that loop!
-- **對你的意義**：轉職路上的直接彈藥：學習資源、面試題型與技能盤點。
-- **今天可以做**：花 10 分鐘掃過原文，把「職涯 / 學習路徑」相關的關鍵字記進學習清單。
-- **原文標題**：A Visual Guide to Looped Transformers
-- `#職涯 / 學習路徑`
-
-### [Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio](https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio)
-*KDnuggets · 2026-12-22 · 相關度 8.03 · 快速瀏覽*
-
-- **內容**：Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing
-- **對你的意義**：可以直接寫進履歷與面試故事的實戰案例，補上你缺的「AI 系統設計」語彙。
-- **今天可以做**：花 10 分鐘掃過原文，把「系統設計 / 大廠實戰」相關的關鍵字記進學習清單。
-- **原文標題**：Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio
-- `#系統設計 / 大廠實戰` `#工具 / 開源專案`
-
-### [Lessons from the front lines: Defending against AI-powered cyber attacks](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
-*Cloudflare Blog · 2026-12-22 · 相關度 7.9 · 快速瀏覽*
-
-- **內容**：Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：Lessons from the front lines: Defending against AI-powered cyber attacks
+- **原文標題**：Centralize your dashboards in AWS Quick with agentic BI migration
 - `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰`
 
-### [5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/)
-*Towards Data Science · 2026-12-22 · 相關度 7.2 · 快速瀏覽*
+### [7 Steps to AI-Ready Production Tables, From Data Catalog to Evals](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/)
+*Towards Data Science · 2026-12-23 · 相關度 9.6 · 快速瀏覽*
 
-- **內容**：Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms
+- **內容**：Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI
 - **對你的意義**：你的既有強項；把它連到 AI 情境（feature/embedding pipeline）就是你的差異化。
 - **今天可以做**：花 10 分鐘掃過原文，把「資料工程 / 平台」相關的關鍵字記進學習清單。
-- **原文標題**：5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads
-- `#資料工程 / 平台`
+- **原文標題**：7 Steps to AI-Ready Production Tables, From Data Catalog to Evals
+- `#資料工程 / 平台` `#系統設計 / 大廠實戰`
 
-## 🗂️ 存起來參考（1）
+### [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/)
+*Towards Data Science · 2026-12-23 · 相關度 7.41 · 快速瀏覽*
+
+- **內容**：A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers
+- **對你的意義**：轉職路上的直接彈藥：學習資源、面試題型與技能盤點。
+- **今天可以做**：花 10 分鐘掃過原文，把「職涯 / 學習路徑」相關的關鍵字記進學習清單。
+- **原文標題**：How to Share Claude Dashboards With Row-Level Security on Google Cloud
+- `#職涯 / 學習路徑`
+
+### [Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/)
+*AWS Machine Learning Blog · 2026-12-22 · 相關度 7.4 · 快速瀏覽*
+
+- **內容**：The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore
+- `#LLM 應用 / RAG / Agent`
+
+### [Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/)
+*Google Research Blog · 2026-12-22 · 相關度 7.03 · 快速瀏覽*
+
+- **內容**：Machine Intelligence
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：Embedding-free topic discovery in Google Shopping
+- `#LLM 應用 / RAG / Agent`
+
+## 🗂️ 存起來參考（2）
 
 *之後需要時再回頭看*
 
-### [How I’m Actually Using Claude Duet (With $500 in Weekly Credits)](https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/)
-*Analytics Vidhya · 2026-12-22 · 相關度 5.06 · 存參考*
+### [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)
+*Simon Willison's Weblog · 2026-12-23 · 相關度 6.86 · 存參考*
 
-- **內容**：Most AI assistants wait for you to type
-- **對你的意義**：打底用：了解模型能力邊界，才知道系統該怎麼設計。
-- **今天可以做**：花 10 分鐘掃過原文，把「模型基礎 / 研究」相關的關鍵字記進學習清單。
-- **原文標題**：How I’m Actually Using Claude Duet (With $500 in Weekly Credits)
-- `#模型基礎 / 研究`
+- **內容**：When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic
+- **對你的意義**：可以直接寫進履歷與面試故事的實戰案例，補上你缺的「AI 系統設計」語彙。
+- **今天可以做**：花 10 分鐘掃過原文，把「系統設計 / 大廠實戰」相關的關鍵字記進學習清單。
+- **原文標題**：Quoting Boris Cherny
+- `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
+
+### [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation)
+*KDnuggets · 2026-12-22 · 相關度 6.43 · 存參考*
+
+- **內容**：Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their busi
+- **對你的意義**：與 AI / Data 產業動態相關。
+- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
+- **原文標題**：AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples
+- `#未分類`
 
 ## 🎯 今天的 30 分鐘學習計畫
 
@@ -148,8 +148,8 @@
 
 ---
 
-掃描 1024 篇，收錄 14 篇。來源分布：TechOrange 科技報橘 × 3、Towards Data Science × 2、Cloudflare Blog × 2、KDnuggets × 2、arXiv cs.LG (Machine Learning) × 1、GitHub Blog – AI & ML × 1、AWS Machine Learning Blog × 1、Maarten Grootendorst (Visual Guides) × 1、Analytics Vidhya × 1
+掃描 64 篇，收錄 14 篇。來源分布：AWS Machine Learning Blog × 4、TechOrange 科技報橘 × 4、KDnuggets × 2、Towards Data Science × 2、Google Research Blog × 1、Simon Willison's Weblog × 1
 
 > ⚠️ [Uber Engineering Blog](https://www.uber.com/en-US/blog/engineering/)：官方無 RSS（robots.txt 禁止 API 抓取），請人工瀏覽；同性質內容已由 Netflix / Meta / Pinterest / Airbnb 工程部落格補上。
 
-*由 ai-data-digest 於 2026-12-23 04:28 自動產生 · 摘要引擎：規則式*
+*由 ai-data-digest 於 2026-12-24 04:01 自動產生 · 摘要引擎：規則式*
