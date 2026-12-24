@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-24T04:01:41+08:00",
+ "updated": "2026-12-25T04:03:44+08:00",
  "seen": {
-  "https://techorange.com/2026/10/24/robotics-readiness-gap": "2026-10-25",
-  "https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90": "2026-10-25",
-  "https://towardsdatascience.com/how-to-add-guardrails-to-a-local-llm-agent": "2026-10-25",
-  "https://techorange.com/2026/10/23/sovereign-ai-2026": "2026-10-25",
-  "https://techorange.com/2026/10/23/1password-for-agents-ai": "2026-10-25",
-  "https://www.databricks.com/blog/built-agents-case-spark-declarative-pipelines": "2026-10-25",
-  "https://simonwillison.net/2026/Oct/23/quick-study-painter": "2026-10-25",
-  "https://techorange.com/2026/10/23/google-cloud-openai-gpt6-models": "2026-10-25",
-  "https://openai.com/index/decisions-api": "2026-10-25",
-  "https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163": "2026-10-25",
-  "https://openai.com/index/scaling-storage-one-billion-users-part-two": "2026-10-25",
-  "https://www.kdnuggets.com/5-free-ai-coding-agents-you-should-try-in-2026": "2026-10-25",
-  "https://www.kdnuggets.com/what-companies-actually-mean-when-they-say-they-want-ai-experience": "2026-10-25",
-  "https://towardsdatascience.com/python-315-has-a-new-profiler": "2026-10-25",
   "https://towardsdatascience.com/agentic-ai-in-production-why-your-agent-keeps-answering-after-its-tools-fail": "2026-10-26",
   "https://towardsdatascience.com/data-enablement-for-ai-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-26",
   "https://techorange.com/2026/10/25/taipei-taiwan-ai-city": "2026-10-26",
@@ -776,6 +762,20 @@
   "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": "2026-12-24",
   "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping": "2026-12-24",
   "https://simonwillison.net/2026/Dec/23/boris-cherny": "2026-12-24",
-  "https://www.kdnuggets.com/abacus-ai-for-business-automation": "2026-12-24"
+  "https://www.kdnuggets.com/abacus-ai-for-business-automation": "2026-12-24",
+  "https://arxiv.org/abs/2612.37849": "2026-12-25",
+  "https://techorange.com/2026/12/24/intel-china-ai-chips-foxconn-kawasaki-robotics": "2026-12-25",
+  "https://techorange.com/2026/12/24/cloudflare-ai-attack-response-surge": "2026-12-25",
+  "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents": "2026-12-25",
+  "https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack": "2026-12-25",
+  "https://blog.cloudflare.com/tepd-disaggregation": "2026-12-25",
+  "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": "2026-12-25",
+  "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models": "2026-12-25",
+  "https://simonwillison.net/2026/Dec/22/asgi-gzip": "2026-12-25",
+  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "2026-12-25",
+  "https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-25",
+  "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks": "2026-12-25",
+  "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30": "2026-12-25",
+  "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs": "2026-12-25"
  }
 }
