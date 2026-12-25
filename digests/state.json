@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-25T04:03:44+08:00",
+ "updated": "2026-12-26T03:57:52+08:00",
  "seen": {
-  "https://towardsdatascience.com/agentic-ai-in-production-why-your-agent-keeps-answering-after-its-tools-fail": "2026-10-26",
-  "https://towardsdatascience.com/data-enablement-for-ai-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-10-26",
-  "https://techorange.com/2026/10/25/taipei-taiwan-ai-city": "2026-10-26",
-  "https://www.analyticsvidhya.com/blog/2026/10/kimi-k3-1-pro-review": "2026-10-26",
-  "https://simonwillison.net/2026/Oct/24/battledrones": "2026-10-26",
-  "https://simonwillison.net/2026/Oct/23/kimi-k31-pro": "2026-10-26",
-  "https://blog.cloudflare.com/post-quantum-geo-key-manager": "2026-10-26",
-  "https://www.databricks.com/blog/real-time-energy-trading-and-analytics-databricks": "2026-10-26",
-  "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening": "2026-10-26",
   "https://www.kdnuggets.com/building-your-first-ai-agent-in-python-with-the-openai-agents-sdk": "2026-10-27",
   "https://aws.amazon.com/blogs/machine-learning/groundhog-day-for-ai-agents-prompt-caching-patterns-for-using-openai-models-on-amazon-bedrock": "2026-10-27",
   "https://www.databricks.com/blog/building-live-intelligence-databricks-ai-search-supports-streaming-tables-materialized-views": "2026-10-27",
@@ -776,6 +767,16 @@
   "https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-25",
   "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks": "2026-12-25",
   "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30": "2026-12-25",
-  "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs": "2026-12-25"
+  "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs": "2026-12-25",
+  "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts": "2026-12-26",
+  "https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants": "2026-12-26",
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": "2026-12-26",
+  "https://techorange.com/2026/12/24/mckinsey-ai-usage-surges-30x": "2026-12-26",
+  "https://techorange.com/2026/12/24/softbank-daiwa-humanoid-construction": "2026-12-26",
+  "https://techorange.com/2026/12/24/2027-digital-marketing-ai": "2026-12-26",
+  "https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review": "2026-12-26",
+  "https://simonwillison.net/2026/Dec/24/dbshare-town": "2026-12-26",
+  "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": "2026-12-26",
+  "https://simonwillison.net/2026/Dec/25/pelican-brass-band": "2026-12-26"
  }
 }
