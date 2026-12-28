@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-28T02:59:26+08:00",
+ "updated": "2026-12-29T07:52:57+08:00",
  "seen": {
-  "https://aws.amazon.com/blogs/machine-learning/building-an-agentic-ai-platform-on-amazon-bedrock-agentcore": "2026-10-29",
-  "https://techorange.com/2026/10/28/cohere-qwen38-alibaba-cloud-upload": "2026-10-29",
-  "https://arxiv.org/abs/2602.14635": "2026-10-29",
-  "https://techorange.com/2026/10/28/anthropic-hunger-beats-tenure-advice-junior-engineers": "2026-10-29",
-  "https://techorange.com/2026/10/28/foxconn-aiagent": "2026-10-29",
-  "https://techorange.com/2026/10/28/isabel-hou-sovereign-ai-agent-governance": "2026-10-29",
-  "https://towardsdatascience.com/your-rag-pipeline-is-missing-a-1994-algorithm": "2026-10-29",
-  "https://openai.com/index/legora": "2026-10-29",
-  "https://aws.amazon.com/blogs/machine-learning/distributed-training-with-ray-train-dlcs-and-efa-on-eks": "2026-10-29",
-  "https://towardsdatascience.com/building-and-visualising-kolmogorovarnold-networks": "2026-10-29",
-  "https://aws.amazon.com/blogs/machine-learning/accelerating-software-delivery-with-agentic-qa-automation-using-amazon-nova-act-part-3": "2026-10-29",
-  "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary": "2026-10-29",
-  "https://www.kdnuggets.com/can-this-open-source-model-beat-ai-detectors-lets-test-it-locally": "2026-10-29",
-  "https://www.kdnuggets.com/access-multiple-ai-models-in-your-python-apps-using-openrouter": "2026-10-29",
   "https://techorange.com/2026/10/29/google-tpu-oracle-ai-cloud": "2026-10-30",
   "https://techorange.com/2026/10/29/cloudmile-aiagent-aegis-2": "2026-10-30",
   "https://techorange.com/2026/10/29/google-gemini-4-carbon-cyber-defenders": "2026-10-30",
@@ -760,6 +746,20 @@
   "https://simonwillison.net/2026/Dec/27/hn-51072289": "2026-12-28",
   "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox": "2026-12-28",
   "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": "2026-12-28",
-  "https://simonwillison.net/2026/Dec/27/git-repos-static": "2026-12-28"
+  "https://simonwillison.net/2026/Dec/27/git-repos-static": "2026-12-28",
+  "https://techorange.com/2026/12/28/uk-employment-tribunal-ai-prompts": "2026-12-29",
+  "https://techorange.com/2026/12/28/adopting-ai": "2026-12-29",
+  "https://techorange.com/2026/12/28/kawasaki-ceo-humanoids-mass-production": "2026-12-29",
+  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "2026-12-29",
+  "https://techorange.com/2026/12/28/https-techorange-com-trc-tri-temc-solomon-vicone-intel": "2026-12-29",
+  "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents": "2026-12-29",
+  "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4": "2026-12-29",
+  "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": "2026-12-29",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "2026-12-29",
+  "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": "2026-12-29",
+  "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price": "2026-12-29",
+  "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign": "2026-12-29",
+  "https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2": "2026-12-29",
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": "2026-12-29"
  }
 }
