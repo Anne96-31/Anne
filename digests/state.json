@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-29T07:52:57+08:00",
+ "updated": "2026-12-30T05:24:26+08:00",
  "seen": {
-  "https://techorange.com/2026/10/29/google-tpu-oracle-ai-cloud": "2026-10-30",
-  "https://techorange.com/2026/10/29/cloudmile-aiagent-aegis-2": "2026-10-30",
-  "https://techorange.com/2026/10/29/google-gemini-4-carbon-cyber-defenders": "2026-10-30",
-  "https://www.analyticsvidhya.com/blog/2026/10/fde-vs-ai-engineer-roles-skills": "2026-10-30",
-  "https://techorange.com/2026/10/28/agent-costs-will-rise": "2026-10-30",
-  "https://aws.amazon.com/blogs/machine-learning/accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-and-sagemaker-hyperpod-eks": "2026-10-30",
-  "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world": "2026-10-30",
-  "https://openai.com/index/how-we-detect-frontier-model-misalignment": "2026-10-30",
-  "https://aws.amazon.com/blogs/machine-learning/how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway": "2026-10-30",
-  "https://aws.amazon.com/blogs/machine-learning/building-intent-driven-ui-testing-with-amazon-nova-act": "2026-10-30",
-  "https://aws.amazon.com/blogs/machine-learning/build-a-repeatable-php-to-java-migration-engine-with-kiro": "2026-10-30",
-  "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation": "2026-10-30",
-  "https://towardsdatascience.com/what-is-harness-engineering-a-hands-on-introduction": "2026-10-30",
-  "https://towardsdatascience.com/how-to-make-ai-work-for-end-to-end-business-processes": "2026-10-30",
   "https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks": "2026-10-31",
   "https://www.kdnuggets.com/the-ai-skills-that-actually-show-up-in-job-postings-right-now": "2026-10-31",
   "https://www.kdnuggets.com/vibe-coding-a-classic-game-building-breakout-step-by-step-with-an-ai-assistant": "2026-10-31",
@@ -760,6 +746,20 @@
   "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price": "2026-12-29",
   "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign": "2026-12-29",
   "https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2": "2026-12-29",
-  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": "2026-12-29"
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": "2026-12-29",
+  "https://techorange.com/2026/12/29/ai-startup-project-hatcher-x-sparklabs-taiwan": "2026-12-30",
+  "https://techorange.com/2026/12/29/lee-feng-chien-2027-frontier-decision-models": "2026-12-30",
+  "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook": "2026-12-30",
+  "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally": "2026-12-30",
+  "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring": "2026-12-30",
+  "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct": "2026-12-30",
+  "https://techorange.com/2026/12/29/disney-adobe-ai": "2026-12-30",
+  "https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation": "2026-12-30",
+  "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "2026-12-30",
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": "2026-12-30",
+  "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": "2026-12-30",
+  "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge": "2026-12-30",
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": "2026-12-30",
+  "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data": "2026-12-30"
  }
 }
