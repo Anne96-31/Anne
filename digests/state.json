@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-30T05:24:26+08:00",
+ "updated": "2026-12-31T07:42:05+08:00",
  "seen": {
-  "https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks": "2026-10-31",
-  "https://www.kdnuggets.com/the-ai-skills-that-actually-show-up-in-job-postings-right-now": "2026-10-31",
-  "https://www.kdnuggets.com/vibe-coding-a-classic-game-building-breakout-step-by-step-with-an-ai-assistant": "2026-10-31",
-  "https://techorange.com/2026/10/29/stablecoin-ai-agent-bank-deposit": "2026-10-31",
-  "https://techorange.com/2026/10/30/wireless-sensing-edge-ai-next": "2026-10-31",
-  "https://techorange.com/2026/10/30/unilevers-multi-agent-creating-customer-value-global-scale": "2026-10-31",
-  "https://towardsdatascience.com/your-agents-tools-can-make-decisions-too": "2026-10-31",
-  "https://www.analyticsvidhya.com/blog/2026/10/harness2-improving-ai-agent-performance": "2026-10-31",
-  "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding": "2026-10-31",
-  "https://simonwillison.net/2026/Oct/29/ben-hylak": "2026-10-31",
-  "https://aws.amazon.com/blogs/machine-learning/how-worldwide-express-automated-freight-exceptions-with-amazon-bedrock": "2026-10-31",
-  "https://simonwillison.net/2026/Oct/29/api-credits": "2026-10-31",
-  "https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us": "2026-10-31",
-  "https://towardsdatascience.com/claude-code-mods-custom-hooks-to-fix-my-biggest-ai-coding-frustrations": "2026-10-31",
   "https://techorange.com/2026/10/31/private-cloud-outlook": "2026-11-01",
   "https://towardsdatascience.com/i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-believed-me": "2026-11-01",
   "https://aws.amazon.com/blogs/machine-learning/preview-web-apps-live-as-your-coding-agent-builds-them-with-amazon-bedrock-agentcore-runtime": "2026-11-01",
@@ -760,6 +746,20 @@
   "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": "2026-12-30",
   "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge": "2026-12-30",
   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": "2026-12-30",
-  "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data": "2026-12-30"
+  "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data": "2026-12-30",
+  "https://techorange.com/2026/12/30/china-takes-first-step-on-ai-law": "2026-12-31",
+  "https://techorange.com/2026/12/30/amd-ai-developer-day-adi-taione-opensource4you": "2026-12-31",
+  "https://techorange.com/2026/12/30/ai-cheaper-to-use-pricier-to-build-2027": "2026-12-31",
+  "https://www.analyticsvidhya.com/blog/2026/12/visual-guide-rag-architectures": "2026-12-31",
+  "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026": "2026-12-31",
+  "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": "2026-12-31",
+  "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": "2026-12-31",
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "2026-12-31",
+  "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861": "2026-12-31",
+  "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru": "2026-12-31",
+  "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding": "2026-12-31",
+  "https://towardsdatascience.com/affine-transformations-and-homography-explained": "2026-12-31",
+  "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2026-12-31",
+  "https://simonwillison.net/2026/Dec/30/helen-toner": "2026-12-31"
  }
 }
