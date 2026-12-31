@@ -1,155 +1,146 @@
-# AI & Data 每日摘要 2026-12-31（四）
+# AI & Data 每日摘要 2027-01-01（五）
 
-> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 14 篇，主題集中在 LLM 應用 / RAG / Agent、系統設計 / 大廠實戰、工具 / 開源專案。建議先看標記為「必讀」的項目。
+> （規則式整理：Claude 摘要未啟用或呼叫失敗）今天共收錄 13 篇，主題集中在 系統設計 / 大廠實戰、LLM 應用 / RAG / Agent、推論 / 部署 / 效能。建議先看標記為「必讀」的項目。
 
-## 🔥 今日必讀（5）
+## 🔥 今日必讀（4）
 
 *直接補上你轉職缺的能力*
 
-### [中國首部全面性 AI 法草案送審！「關鍵 AI」設特別規定，開源模型責任歸屬待釐清](https://techorange.com/2026/12/30/china-takes-first-step-on-ai-law/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-30 · 相關度 17.51 · 必讀*
+### [美國晶片管制法案生效前夕，中國摩爾線程推 S6000：稱算力達前代三倍，量產時程未定](https://techorange.com/2026/12/31/moore-threads-launches-s6000-gpu/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-31 · 相關度 15.66 · 必讀*
 
-- **內容**：中國首部全面性 AI 法案，12 月 28 日送交全國人大常委會初審。官方通訊社《新華社》公布的摘要顯示，草案共 6 章 81 條，將建立涵蓋 AI 全生命週期的安全風險防治體系，並對未履行安全義務、導致安全風險或嚴重後果等情形，明定法律責任。 《Decrypt》指出，中國境外有數百萬人使用中國 AI 模型，但模型被下載之後，原開發者還要負多少責任，目前沒有
+- **內容**：美國新一輪對中晶片管制法案，預計 1 月 1 日成為法律。就在三天前，中國 GPU 業者摩爾線程（Moore Threads）端出新一代 AI 訓練晶片 MTT S6000，主打 NVIDIA 的國產替代方案。 公司稱，S6000 的 AI 算力是前代 S5000 的三倍，規劃中的十萬卡級叢集，技術上更可支援 10 兆級參數模型訓練。然而，這款晶片還沒有帶來
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：中國首部全面性 AI 法草案送審！「關鍵 AI」設特別規定，開源模型責任歸屬待釐清
-- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
-
-### [AMD AI Developer Day 集結產官學與開源社群，拆解企業 AI 落地與降本增效全端解方](https://techorange.com/2026/12/30/amd-ai-developer-day-adi-taione-opensource4you/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-30 · 相關度 17.48 · 必讀*
-
-- **內容**：日前在政大公企中心舉行的「2026 AMD AI Developer Day」，以「從 AI 趨勢到企業 AI 落地」為主軸，本次活動由數位發展部數位產業署（數產署）指導、AMD 主辦、台北市電腦公會執行。數產署署長林俊秀在開場致詞時指出，AI 要從導入走到實際應用，核心關鍵在於「算力」與「軟體生態系」，活動也沿著這兩條主線，集結 AMD 技術團隊、開源社群
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：AMD AI Developer Day 集結產官學與開源社群，拆解企業 AI 落地與降本增效全端解方
+- **原文標題**：美國晶片管制法案生效前夕，中國摩爾線程推 S6000：稱算力達前代三倍，量產時程未定
 - `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
 
-### [GPU 租金恐再翻倍、AI 用起來卻更便宜：投資人看 2027 年，前沿實驗室定價權將面臨考驗](https://techorange.com/2026/12/30/ai-cheaper-to-use-pricier-to-build-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
-*TechOrange 科技報橘 · 2026-12-30 · 相關度 17.19 · 必讀*
+### [韓國發布 AI 代理個資指南：用戶按了批准，業者仍有保護義務，不能轉嫁責任](https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-30 · 相關度 14.99 · 必讀*
 
-- **內容**：《TechCrunch》12/29 整理 7 位 AI 投資人與創辦人對 2027 年的預測，看法集中在一組矛盾：AI 用起來會更便宜，蓋起來卻更貴。深科技創投 Deep33 管理合夥人兼共同創辦人 Lior Prosor 預測，三件事會同時發生：AI 雲端整併、AI 晶片持續短缺，以及即使 GPU 租金偏高，每 token（模型處理文字的計價單位）的成本仍
+- **內容**：韓國個人情報保護委員會（Personal Information Protection Commission，下稱韓國個資委）於 12/28 發布《代理型 AI 個資處理指南》，回應 AI 代理（AI agent）普及後浮上檯面的責任問題：代理替用戶訂房、購物時自行查詢、傳送個資，出了錯該由誰負責？韓國個資委在新聞稿中指出，Pickle、Meta 的 Mus
+- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
+- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
+- **原文標題**：韓國發布 AI 代理個資指南：用戶按了批准，業者仍有保護義務，不能轉嫁責任
+- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#系統設計 / 大廠實戰`
+
+### [Google Cloud 資料上雲 4 大挑戰怎麼解？CloudMile 萬里雲工程師分享實戰心得！](https://techorange.com/2026/12/30/cloudmile-fde-bigquery-autoscaling-dataform/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-30 · 相關度 14.87 · 必讀*
+
+- **內容**：現在很多大公司和銀行，行銷名單累積的越來越多，原本放在公司機房的舊系統根本跑不動，每天光是同步和處理資料就很花時間，只要行銷團隊想做客群分眾、分析歷史交易或產出名單，舊系統的算力就吃不消，所以這幾年大家紛紛把行銷資料搬上雲端。 大家可能會覺得「把資料搬上雲很簡單」，買了雲端服務、把資料匯進去跑出結果就結束了，但把資料搬上去往往是最簡單的一步，真正重要的是正式
 - **對你的意義**：同時涵蓋資料工程與 AI 系統，正好是你從 DE 跨到 AI Engineer 的橋樑。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：GPU 租金恐再翻倍、AI 用起來卻更便宜：投資人看 2027 年，前沿實驗室定價權將面臨考驗
-- `#LLM 應用 / RAG / Agent` `#推論 / 部署 / 效能` `#資料工程 / 平台`
+- **今天可以做**：花 10 分鐘掃過原文，把「評估 / LLMOps / 上線監控」相關的關鍵字記進學習清單。
+- **原文標題**：Google Cloud 資料上雲 4 大挑戰怎麼解？CloudMile 萬里雲工程師分享實戰心得！
+- `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能` `#資料工程 / 平台`
 
-### [A Visual Guide to 8 RAG Architectures](https://www.analyticsvidhya.com/blog/2026/12/visual-guide-rag-architectures/)
-*Analytics Vidhya · 2026-12-30 · 相關度 13.76 · 必讀*
+### [【當 AI 寫程式比人還快】工程師的新價值：判斷該做什麼、哪裡能走捷徑、哪裡不能](https://techorange.com/2026/12/30/developer-survey/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss)
+*TechOrange 科技報橘 · 2026-12-30 · 相關度 11.3 · 必讀*
 
-- **內容**：Retrieval-augmented generation (RAG) helps large language models (LLMs) generate answers using information retrieved from external knowledge sources
+- **內容**：AI 程式設計工具普及後，做出一個能運作的軟體原型變得前所未有容易。但能運作的軟體，不等於經過工程設計、能長久使用的產品。開發門檻降低後，工程人員的價值也正從寫程式，轉向判斷與把關。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《2027 趨勢觀察報告》，看懂推論算力、一次性軟體與 AI-first 流程的 2027 關鍵趨勢。 開發門檻降低，原型
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：A Visual Guide to 8 RAG Architectures
-- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
+- **原文標題**：【當 AI 寫程式比人還快】工程師的新價值：判斷該做什麼、哪裡能走捷徑、哪裡不能
+- `#LLM 應用 / RAG / Agent` `#評估 / LLMOps / 上線監控` `#推論 / 部署 / 效能`
 
-### [The Prompt Engineering Toolkit Every Data Scientist Needs in 2026](https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026)
-*KDnuggets · 2026-12-30 · 相關度 10.84 · 必讀*
-
-- **內容**：From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：The Prompt Engineering Toolkit Every Data Scientist Needs in 2026
-- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰` `#工具 / 開源專案`
-
-## 👀 值得快速瀏覽（4）
+## 👀 值得快速瀏覽（2）
 
 *掃過標題與重點即可*
 
-### [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)
-*AWS Machine Learning Blog · 2026-12-30 · 相關度 9.92 · 快速瀏覽*
+### [Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs](https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/)
+*Towards Data Science · 2026-12-31 · 相關度 9.66 · 快速瀏覽*
 
-- **內容**：Learn how Dropbox used AWS Quick to automate product launch readiness
-- **對你的意義**：你的既有強項；把它連到 AI 情境（feature/embedding pipeline）就是你的差異化。
-- **今天可以做**：花 10 分鐘掃過原文，把「資料工程 / 平台」相關的關鍵字記進學習清單。
-- **原文標題**：Dropbox transforms product launch process with AWS Quick
-- `#資料工程 / 平台` `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
+- **內容**：Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge
+- **對你的意義**：打底用：了解模型能力邊界，才知道系統該怎麼設計。
+- **今天可以做**：花 10 分鐘掃過原文，把「模型基礎 / 研究」相關的關鍵字記進學習清單。
+- **原文標題**：Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs
+- `#模型基礎 / 研究` `#職涯 / 學習路徑`
 
-### [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/)
-*AWS Machine Learning Blog · 2026-12-30 · 相關度 9.36 · 快速瀏覽*
+### [DEW 2027 - Trends & Predictions](https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions)
+*Data Engineering Weekly · 2026-12-31 · 相關度 7.16 · 快速瀏覽*
 
-- **內容**：Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：How Senpex built a logistics MCP server on Amazon Bedrock AgentCore
-- `#LLM 應用 / RAG / Agent` `#系統設計 / 大廠實戰`
+- **內容**：From 2026’s unforgiving AI agents to 2027’s shifts in data modeling, infrastructure, and decision engineering—a roadmap for what to learn next
+- **對你的意義**：可以直接寫進履歷與面試故事的實戰案例，補上你缺的「AI 系統設計」語彙。
+- **今天可以做**：花 10 分鐘掃過原文，把「系統設計 / 大廠實戰」相關的關鍵字記進學習清單。
+- **原文標題**：DEW 2027 - Trends & Predictions
+- `#系統設計 / 大廠實戰` `#職涯 / 學習路徑`
 
-### [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
-*AWS Machine Learning Blog · 2026-12-30 · 相關度 8.89 · 快速瀏覽*
-
-- **內容**：Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters
-- **對你的意義**：AI Engineer 與 DS 的分水嶺：模型跑得動、跑得快、跑得便宜。
-- **今天可以做**：花 10 分鐘掃過原文，把「推論 / 部署 / 效能」相關的關鍵字記進學習清單。
-- **原文標題**：Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters
-- `#推論 / 部署 / 效能` `#職涯 / 學習路徑`
-
-### [LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861](https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/)
-*Towards Data Science · 2026-12-30 · 相關度 8.2 · 快速瀏覽*
-
-- **內容**：Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most
-- **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
-- **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861
-- `#LLM 應用 / RAG / Agent`
-
-## 🗂️ 存起來參考（5）
+## 🗂️ 存起來參考（7）
 
 *之後需要時再回頭看*
 
-### [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/)
-*AWS Machine Learning Blog · 2026-12-30 · 相關度 5.95 · 存參考*
+### [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
+*Hugging Face Blog · 2026-12-30 · 相關度 6.53 · 存參考*
 
-- **內容**：Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026
+- **內容**：（此來源未提供摘要，請點連結閱讀原文）
 - **對你的意義**：這是 AI Engineer 日常在做的事：把模型接上你的資料與工具，做成可用的產品。
 - **今天可以做**：花 10 分鐘掃過原文，把「LLM 應用 / RAG / Agent」相關的關鍵字記進學習清單。
-- **原文標題**：From first sign-in to working app: AWS Quick User Group – Bengaluru
-- `#LLM 應用 / RAG / Agent` `#工具 / 開源專案`
+- **原文標題**：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
+- `#LLM 應用 / RAG / Agent`
 
-### [The 2027 Tech Stack for Vibe Coding](https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding)
-*KDnuggets · 2026-12-30 · 相關度 5.91 · 存參考*
+### [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/)
+*AWS Machine Learning Blog · 2026-12-31 · 相關度 5.04 · 存參考*
 
-- **內容**：Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer and two starter stacks for deve
-- **對你的意義**：轉職路上的直接彈藥：學習資源、面試題型與技能盤點。
-- **今天可以做**：花 10 分鐘掃過原文，把「職涯 / 學習路徑」相關的關鍵字記進學習清單。
-- **原文標題**：The 2027 Tech Stack for Vibe Coding
-- `#職涯 / 學習路徑`
+- **內容**：Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying 
+- **對你的意義**：可以直接寫進履歷與面試故事的實戰案例，補上你缺的「AI 系統設計」語彙。
+- **今天可以做**：花 10 分鐘掃過原文，把「系統設計 / 大廠實戰」相關的關鍵字記進學習清單。
+- **原文標題**：Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform
+- `#系統設計 / 大廠實戰`
 
-### [Affine Transformations and Homography, Explained](https://towardsdatascience.com/affine-transformations-and-homography-explained/)
-*Towards Data Science · 2026-12-30 · 相關度 5.0 · 存參考*
+### [Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026](https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026)
+*KDnuggets · 2026-12-31 · 相關度 5.0 · 存參考*
 
-- **內容**：A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix The post Affine Transformations and Homography, Explained appeared firs
+- **內容**：Here are the 10 articles you read the most this year, plus 10 more that came close.
 - **對你的意義**：與 AI / Data 產業動態相關。
 - **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：Affine Transformations and Homography, Explained
+- **原文標題**：Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026
 - `#未分類`
 
-### [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/)
-*GitHub Blog – AI & ML · 2026-12-30 · 相關度 4.43 · 存參考*
+### [Top 10 Most Downloaded Open-Weight Model Repositories of 2026](https://www.analyticsvidhya.com/blog/2026/12/top-open-weight-model-repositories-2026/)
+*Analytics Vidhya · 2026-12-31 · 相關度 4.5 · 存參考*
 
-- **內容**：Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork
-- **對你的意義**：工具更新；挑一兩個實際裝起來玩，比讀十篇文章有效。
-- **今天可以做**：花 10 分鐘掃過原文，把「工具 / 開源專案」相關的關鍵字記進學習清單。
-- **原文標題**：Coding agents, automation, and Git under the hood: Top blog posts of 2026
-- `#工具 / 開源專案`
-
-### [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)
-*Simon Willison's Weblog · 2026-12-30 · 相關度 4.2 · 存參考*
-
-- **內容**：If Google's model weights were not stolen, they should make that crystal clear immediately
+- **內容**：If three people package the same model for three different runtimes, which one gets the download? On Hugging Face, each repository gets its own counter
 - **對你的意義**：與 AI / Data 產業動態相關。
 - **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
-- **原文標題**：Quoting Helen Toner
+- **原文標題**：Top 10 Most Downloaded Open-Weight Model Repositories of 2026
+- `#未分類`
+
+### [Creating your own luck in the tech industry with swyx](https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech)
+*The Pragmatic Engineer · 2026-12-30 · 相關度 3.6 · 存參考*
+
+- **內容**：Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunit
+- **對你的意義**：與 AI / Data 產業動態相關。
+- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
+- **原文標題**：Creating your own luck in the tech industry with swyx
+- `#未分類`
+
+### [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
+*Simon Willison's Weblog · 2026-12-30 · 相關度 3.39 · 存參考*
+
+- **內容**：Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis
+- **對你的意義**：與 AI / Data 產業動態相關。
+- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
+- **原文標題**：Jarvis
+- `#未分類`
+
+### [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)
+*Simon Willison's Weblog · 2026-12-30 · 相關度 3.38 · 存參考*
+
+- **內容**：I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties
+- **對你的意義**：與 AI / Data 產業動態相關。
+- **今天可以做**：花 10 分鐘掃過原文，把「未分類」相關的關鍵字記進學習清單。
+- **原文標題**：Quoting Amos Wenger
 - `#未分類`
 
 ## 🎯 今天的 30 分鐘學習計畫
 
-1. 挑一篇「LLM 應用 / RAG / Agent」相關文章精讀，並用自己的話寫 5 行筆記。
+1. 挑一篇「系統設計 / 大廠實戰」相關文章精讀，並用自己的話寫 5 行筆記。
 2. 把文章中出現、你沒實作過的工具挑一個，跑一次官方 quickstart。
 3. 對照你現在維護的 pipeline，寫下一個可以導入 AI 的具體切入點。
 
 ---
 
-掃描 46 篇，收錄 14 篇。來源分布：AWS Machine Learning Blog × 4、TechOrange 科技報橘 × 3、KDnuggets × 2、Towards Data Science × 2、Analytics Vidhya × 1、GitHub Blog – AI & ML × 1、Simon Willison's Weblog × 1
+掃描 40 篇，收錄 13 篇。來源分布：TechOrange 科技報橘 × 4、Simon Willison's Weblog × 2、Towards Data Science × 1、Data Engineering Weekly × 1、Hugging Face Blog × 1、AWS Machine Learning Blog × 1、KDnuggets × 1、Analytics Vidhya × 1、The Pragmatic Engineer × 1
 
 > ⚠️ [Uber Engineering Blog](https://www.uber.com/en-US/blog/engineering/)：官方無 RSS（robots.txt 禁止 API 抓取），請人工瀏覽；同性質內容已由 Netflix / Meta / Pinterest / Airbnb 工程部落格補上。
 
-*由 ai-data-digest 於 2026-12-31 07:41 自動產生 · 摘要引擎：規則式*
+*由 ai-data-digest 於 2027-01-01 04:58 自動產生 · 摘要引擎：規則式*

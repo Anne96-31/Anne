@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-31T07:42:05+08:00",
+ "updated": "2027-01-01T04:58:49+08:00",
  "seen": {
-  "https://techorange.com/2026/10/31/private-cloud-outlook": "2026-11-01",
-  "https://towardsdatascience.com/i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-believed-me": "2026-11-01",
-  "https://aws.amazon.com/blogs/machine-learning/preview-web-apps-live-as-your-coding-agent-builds-them-with-amazon-bedrock-agentcore-runtime": "2026-11-01",
-  "https://www.kdnuggets.com/silent-data-errors-that-survive-every-cleaning-pipeline": "2026-11-01",
-  "https://aws.amazon.com/blogs/machine-learning/managing-amazon-bedrock-costs-end-to-end-a-playbook-for-finops-and-platform-teams": "2026-11-01",
-  "https://towardsdatascience.com/how-to-build-bug-free-applications-with-claude-code": "2026-11-01",
-  "https://techorange.com/2026/10/30/mistral-large-4-open-weights-cybersecurity": "2026-11-01",
-  "https://techorange.com/2026/10/30/deat-tpass": "2026-11-01",
-  "https://techorange.com/2026/10/30/ai-model-fatigue-in-china": "2026-11-01",
-  "https://www.analyticsvidhya.com/blog/2026/10/gelu-activation-function-explained": "2026-11-01",
-  "https://www.databricks.com/blog/wealth-management-client-onboarding-needs-more-ai": "2026-11-01",
-  "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence": "2026-11-01",
-  "https://simonwillison.net/2026/Oct/30/nesformer": "2026-11-01",
-  "https://www.databricks.com/blog/databricks-and-sap-unleash-end-end-data-ai-capabilities-level-enterprise-ai-transformation": "2026-11-01",
   "https://towardsdatascience.com/the-enterprise-context-layer-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-11-02",
   "https://www.databricks.com/blog/lakebase-branching-cicd-lessons-100-pr-databases": "2026-11-02",
   "https://simonwillison.net/2026/Oct/31/datasette-llm": "2026-11-02",
@@ -760,6 +746,19 @@
   "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding": "2026-12-31",
   "https://towardsdatascience.com/affine-transformations-and-homography-explained": "2026-12-31",
   "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2026-12-31",
-  "https://simonwillison.net/2026/Dec/30/helen-toner": "2026-12-31"
+  "https://simonwillison.net/2026/Dec/30/helen-toner": "2026-12-31",
+  "https://techorange.com/2026/12/31/moore-threads-launches-s6000-gpu": "2027-01-01",
+  "https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide": "2027-01-01",
+  "https://techorange.com/2026/12/30/cloudmile-fde-bigquery-autoscaling-dataform": "2027-01-01",
+  "https://techorange.com/2026/12/30/developer-survey": "2027-01-01",
+  "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus": "2027-01-01",
+  "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions": "2027-01-01",
+  "https://huggingface.co/blog/agentic-resource-discovery": "2027-01-01",
+  "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform": "2027-01-01",
+  "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026": "2027-01-01",
+  "https://www.analyticsvidhya.com/blog/2026/12/top-open-weight-model-repositories-2026": "2027-01-01",
+  "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech": "2027-01-01",
+  "https://simonwillison.net/2026/Dec/30/jarvis": "2027-01-01",
+  "https://simonwillison.net/2026/Dec/30/amos-wenger": "2027-01-01"
  }
 }
