@@ -1,15 +1,6 @@
 {
- "updated": "2027-01-01T04:58:49+08:00",
+ "updated": "2027-01-02T05:24:28+08:00",
  "seen": {
-  "https://towardsdatascience.com/the-enterprise-context-layer-a-practitioners-guide-to-6-advanced-architectural-patterns": "2026-11-02",
-  "https://www.databricks.com/blog/lakebase-branching-cicd-lessons-100-pr-databases": "2026-11-02",
-  "https://simonwillison.net/2026/Oct/31/datasette-llm": "2026-11-02",
-  "https://towardsdatascience.com/fix-the-image-not-the-prompt": "2026-11-02",
-  "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts": "2026-11-02",
-  "https://towardsdatascience.com/a-neural-network-learned-to-read-digits-from-pure-noise": "2026-11-02",
-  "https://towardsdatascience.com/we-taught-ai-to-answer-questions-who-taught-it-to-change-its-mind": "2026-11-02",
-  "https://simonwillison.net/2026/Nov/1/kyle-kingsbury": "2026-11-02",
-  "https://www.databricks.com/blog/deliberate-decisions-and-enterprise-ai-value": "2026-11-02",
   "https://arxiv.org/abs/2604.26103": "2026-11-03",
   "https://techorange.com/2026/11/03/mclaren-ai-agent": "2026-11-03",
   "https://techorange.com/2026/11/02/ai-powered-solo-founders": "2026-11-03",
@@ -759,6 +750,15 @@
   "https://www.analyticsvidhya.com/blog/2026/12/top-open-weight-model-repositories-2026": "2027-01-01",
   "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech": "2027-01-01",
   "https://simonwillison.net/2026/Dec/30/jarvis": "2027-01-01",
-  "https://simonwillison.net/2026/Dec/30/amos-wenger": "2027-01-01"
+  "https://simonwillison.net/2026/Dec/30/amos-wenger": "2027-01-01",
+  "https://techorange.com/2027/01/01/techorange-2027-trends-report-highlight": "2027-01-02",
+  "https://techorange.com/2026/12/31/compute-pod": "2027-01-02",
+  "https://techorange.com/2026/12/31/microsoft-ai-ceo-15-predictions-for-2027": "2027-01-02",
+  "https://techorange.com/2026/12/31/south-korea-humanoid-robot-safety-guidelines": "2027-01-02",
+  "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027": "2027-01-02",
+  "https://www.analyticsvidhya.com/blog/2027/01/popular-frontier-ai-models-2026": "2027-01-02",
+  "https://simonwillison.net/2026/Dec/31/unkernel": "2027-01-02",
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-02",
+  "https://simonwillison.net/2027/Jan/1/ben-collins": "2027-01-02"
  }
 }
