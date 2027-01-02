@@ -1,20 +1,6 @@
 {
- "updated": "2027-01-02T05:24:28+08:00",
+ "updated": "2027-01-03T03:31:59+08:00",
  "seen": {
-  "https://arxiv.org/abs/2604.26103": "2026-11-03",
-  "https://techorange.com/2026/11/03/mclaren-ai-agent": "2026-11-03",
-  "https://techorange.com/2026/11/02/ai-powered-solo-founders": "2026-11-03",
-  "https://techorange.com/2026/11/02/elite-cloud-mixroute-smart-routing": "2026-11-03",
-  "https://techorange.com/2026/11/02/mediatek-ai-asic-google-foxconn-tpu": "2026-11-03",
-  "https://aws.amazon.com/blogs/machine-learning/build-efficient-agents-with-knowledge-distillation-on-amazon-sagemaker-ai": "2026-11-03",
-  "https://aws.amazon.com/blogs/machine-learning/how-circle-k-accelerated-devops-incident-triage-to-under-15-minutes-with-amazon-bedrock": "2026-11-03",
-  "https://aws.amazon.com/blogs/machine-learning/agentic-engineering-intelligence-with-amazon-nova-multimodal-embeddings-and-amazon-bedrock-agentcore": "2026-11-03",
-  "https://blog.cloudflare.com/dns-targeted-zone-builds": "2026-11-03",
-  "https://towardsdatascience.com/let-decision-models-watch-your-agents": "2026-11-03",
-  "https://towardsdatascience.com/our-ai-has-an-invisible-footprint-lets-see-how-to-measure-it": "2026-11-03",
-  "https://www.kdnuggets.com/5-ai-certifications-worth-paying-for-in-2026-and-which-to-skip": "2026-11-03",
-  "https://openai.com/index/qodo-codex-plugin": "2026-11-03",
-  "https://www.kdnuggets.com/running-llms-locally-does-not-mean-your-data-is-safe-what-coheres-study-reveals": "2026-11-03",
   "https://www.ssp.sh/blog/humans-write-less-code": "2026-11-04",
   "https://techorange.com/2026/11/03/tutor-intelligence-series-b-robot-labor-by-the-hour": "2026-11-04",
   "https://aws.amazon.com/blogs/machine-learning/building-ultra-low-latency-voice-ai-applications-on-aws": "2026-11-04",
@@ -759,6 +745,12 @@
   "https://www.analyticsvidhya.com/blog/2027/01/popular-frontier-ai-models-2026": "2027-01-02",
   "https://simonwillison.net/2026/Dec/31/unkernel": "2027-01-02",
   "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-02",
-  "https://simonwillison.net/2027/Jan/1/ben-collins": "2027-01-02"
+  "https://simonwillison.net/2027/Jan/1/ben-collins": "2027-01-02",
+  "https://techorange.com/2027/01/02/2027-manufacturing-industry": "2027-01-03",
+  "https://www.kdnuggets.com/the-claude-code-starter-kit-for-2027-skills-hooks-and-mcp-servers-worth-installing": "2027-01-03",
+  "https://towardsdatascience.com/i-gave-claude-a-crop-simulator-via-mcp-and-tested-it-with-93-evals": "2027-01-03",
+  "https://www.ssp.sh/blog/duckdb-2-0-use-cases-revisited": "2027-01-03",
+  "https://simonwillison.net/2027/Jan/2/trivial": "2027-01-03",
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms": "2027-01-03"
  }
 }
